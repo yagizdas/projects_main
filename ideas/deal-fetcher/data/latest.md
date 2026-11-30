@@ -221,15 +221,13 @@ Broccoli | aus Spanien oder Italien, Klasse I, Stück | 1,11 €
 miree Frischkäsezubereitung | versch. Sorten und Fettstufen, 135g - 150g | 0,99 € | 135 g
 Weihenstephan Tafelbutter oder Die Streichzarte | versch. Sorten, 250g | 1,19 € | 250 g
 
-## Lidl · 22.11.–12.12.
+## Lidl · 22.11.–05.12.
 Bohrlochfülle (Verschlussfix) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
 Frischebox (STAR BOX) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
 Wasserhahn-Entkalker (KALK BUSTER) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
 
-## Lidl · 29.11.–12.12.
-Alsace Pinot Blanc Collection Prestige (Jean Cornelius) | HINWEIS: NUR ONLINE VERFÜGBAR Elsass AOC 0.75 l | 5,99 € | 0,75 l | 7,99/l
-Giro Primitivo Puglia vegan (Fantini) | HINWEIS: NUR ONLINE VERFÜGBAR IGP 0.75 l | 7,99 € | 0,75 l | 10,65/l
-Rosa dei Frati (Cà Dei Frati) | HINWEIS: NUR ONLINE VERFÜGBAR Je 0,75 l | 12,95 € | 0,75 l | 17,27/l
+## Lidl · 29.11.–05.12.
+Mixbecher (TURBO-TWISTER) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
 
 ## Lidl · 30.11.–05.12.
 7-Zonen Geltouch-Matratzentopper Surf 100 (Hn8 Schlafsysteme) | Details im Prospekt | 109,00 € | 1 Stk | 109,00/Stk
@@ -243,6 +241,7 @@ Antipasti Creme (Ergüllü) | Versch. Sorten. Gekühlt. Je 125/200 g | 1,99 € 
 Apfelmus (Odenwald) | Je 720 ml | 1,79 € | 720 ml | 2,49/l
 Apfeltasche (Lidl Backshop) | HINWEIS: MIT LIDL PLUS APP Je 3 Stück. Normalpreis: 2.07 | 1,38 € | 3 × 1 Stk | 0,46/Stk
 Australische Lammfilets (Deluxe) | Versch. Sorten. Tiefgefroren. Je 400 g | 12,99 € | 400 g | 32,48/kg
+Bambus-Herdabdeckplatte (SilverCrest) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
 Bengalische Handfackel (Weco Feuerwerk) | Details im Prospekt | 2,49 € | 1 Stk | 2,49/Stk
 Bengalische Handfackel (Weco Feuerwerk) | Details im Prospekt | 4,99 € | 5 × 1 Stk | 1,00/Stk
 Bergbauern Käse (Bergader) | Versch. Sorten. Gekühlt. Je 250 g | 2,99 € | 250 g | 11,96/kg
@@ -250,7 +249,6 @@ Berliner mit Marillenfüllung (Lidl Backshop) | Je 450 g | 2,29 € | 450 g | 5,
 Bicolor Croissant (Deluxe) | Mit Kakaofüllung. Je Stück | 0,79 € | 1 Stk | 0,79/Stk
 Bio-Käse | Am Stück. Versch. Sorten. Gekühlt. Ca. 209 g | 3,09 € | 209 g | 14,78/kg
 Bio-Käse | HINWEIS: MIT LIDL PLUS APP Am Stück. Versch. Sorten. Gekühlt. Je 200 g, Normalpreis: 2.29 | 1,89 € | 200 g | 9,45/kg
-Bohrlochfülle (Verschlussfix) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
 Brotlaib Backform (Zenker) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
 Butter- & Schokolade-Mürbegebäck (Favorina) | Versch. Motive. Je 750 g | 4,79 € | 750 g | 6,39/kg
 Butter-Croissant (Lidl Backshop) | Je 3 Stück. | 0,98 € | 3 × 1 Stk | 0,33/Stk
@@ -284,7 +282,6 @@ Extra Butter XXL (Kerrygold) | Versch. Sorten. Gekühlt. Je 400 g | 1,99 € | 4
 Fassadenfarbe Plus (Baufix) | Details im Prospekt | 36,99 € | 10 l | 3,70/l
 Flaschen-Organizer (Bottle Stack) | Details im Prospekt | 6,99 € | 2 × 1 Stk | 3,50/Stk
 Fleckenreiniger (Philips) | Details im Prospekt | 129,00 € | 1 Stk | 129,00/Stk
-Frischebox (STAR BOX) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
 Frischhalte­dosen-Set (SilverCrest) | Details im Prospekt | 5,99 € | 3 × 1 Stk | 2,00/Stk
 Frischkäse Der Sahnige (Milbona) | HINWEIS: MIT LIDL PLUS APP Gekühlt. Je 300 g Normalpreis: 1.69 | 1,39 € | 300 g | 4,63/kg
 Fruchtgummi (Katjes) | Versch. Sorten. Je 210/195 g | 0,89 € | 195 g | 4,24/kg
@@ -296,7 +293,7 @@ Gefüllte Feine Kugeln (Favorina) | Mit Milch- oder Haselnusscreme. Je 1 kg | 6,
 Geschirrset 16-tlg. (SilverCrest) | Details im Prospekt | 59,99 € | 16 × 1 Stk | 3,75/Stk
 Glaspanel Heizgerät TGH 2000 B4 (Tronic) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
 Gnocchi XXL (Bürger) | Versch. Sorten. Gekühlt. Je 1 kg | 3,49 € | 1 kg | 3,49/kg
-Gouda (Milbona) | jung In Scheiben. Gekühlt. 48 % Fett i. Tr. Je 600 g | 2,89 € | 600 g | 4,82/kg
+Gouda (Milbona) | In Scheiben. Gekühlt. Je 600 g | 2,89 € | 600 g | 4,82/kg
 Gouda Holland (Milbona) | Jung. Am Stück. 51 % Fett i. Tr. Gekühlt. Je 450 g | 2,79 € | 450 g | 6,20/kg
 Gourmet-Salami (Deluxe) | Versch. Sorten. Gekühlt. Je 250 g | 4,99 € | 250 g | 19,96/kg
 Gourmet-Salami (Deluxe) | Versch. Sorten. Gekühlt. Je 80 g | 1,99 € | 80 g | 24,88/kg
@@ -473,7 +470,6 @@ Visco-Topper (Emma) | Details im Prospekt | 89,99 € | 1 Stk | 89,99/Stk
 Wabenpapier-Weihnachtsbaum (Livarno Home) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
 Waffel Sandwich-Eis (Bon Gelati) | versch. Sorten. Tiefgefroren. Je 720 ml | 1,59 € | 720 ml | 2,21/l
 Walnusskerne (Alesto) | Naturbelassen. Je 200 g | 1,49 € | 200 g | 7,45/kg
-Wasserhahn-Entkalker (KALK BUSTER) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
 Wasserkessel (SilverCrest) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
 Weicher Torroneriegel (Deluxe) | Versch. Sorten. Je 100 g | 1,99 € | 100 g | 19,90/kg
 Weichspüler (Softlan) | Versch. Sorten. Je 2,25 l | 2,59 € | 2,25 l | 1,15/l
@@ -665,8 +661,8 @@ Gläser 2er-Set (Harry Potter) | Details im Prospekt | 1,99 € | 1 Stk | 1,99/S
 Gourmetbrötchen (Bäckerkrönung) | je 480 g | 1,99 € | 480 g | 4,15/kg
 Grana Padano (San Fabio) | Gerieben, je 150 g oder Flakes, je 125 g | 2,79 € | 150 g | 18,60/kg
 Grüne Bohnen (Best Moments) | Extrafein, je 530 g, Abtropfgewicht = 280 g | 1,69 € | 530 g | 6,04/kg
+Gulasch (Best Moments) | Versch. Sorten, je 400 g | 3,99 € | 400 g | 9,97/kg
 Gulaschsuppe (Best Moments) | je 400 g | 1,99 € | 400 g | 4,97/kg
-Gulaschsuppe (Best Moments) | Versch. Sorten, je 400 g | 3,99 € | 400 g | 9,97/kg
 Gurke (Marktliebe) | Kl. I, je Stück | 0,66 € | 1 Stk | 0,66/Stk
 Hähnchenbrustfilet XXL | Haltungsform 2, je 1.200-g-Packung | 9,99 € | 1,200 g | 8,33/kg
 Joghurt mit der Ecke (Müller) | Versch. Sorten, je 150 g | 0,33 € | 150 g | 2,20/kg
@@ -1056,7 +1052,7 @@ Goldene Kiwi (Jingold) | Italien: Kl. I, je St. | 0,59 € | 1 Stk | 0,59/Stk
 Gourmet Frühstück Fruchtaufstrich (Mövenpick) | versch. Sorten, je 250-g-Glas | 2,22 € | 250 g | 8,88/kg
 Gourmet Schinkenplatte (Ponnath) | oder Delikater Prosciutto Cotto je 150-g-Pckg. | 2,29 € | 150 g | 15,27/kg
 Granatapfel | Kl. I, je St. | 1,29 € | 1 Stk | 1,29/Stk
-Grillhähnchen (Herta) | HINWEIS: MIT APP 0,20 € REWE BONUS je 100-g-Pckg. oder Knacki je 200-g-Pckg. | 1,69 € · App 0,20 | 100 g | 16,90/kg
+Grillhähnchen (Herta) | HINWEIS: MIT APP 0,20 € REWE BONUS je 100-g-Pckg. oder Knacki je 210-g-Pckg. | 1,69 € · App 0,20 | 100 g | 16,90/kg
 Grünkohl | je 500-g-Pckg. | 1,79 € | 500 g | 3,58/kg
 Gutsrotwurst (Steinhaus) | je 100 g | 1,39 € | 100 g | 13,90/kg
 Hackepeter (Vinzenzmurr) | frisch durchgedreht, nach Familienrezept abgeschmeckt 100 g. SB-verpackt 360 g-Pck. | 1,29 € | 100 g | 12,90/kg
