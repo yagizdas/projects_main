@@ -2,7 +2,7 @@ name: Fetch grocery deals
 
 on:
   schedule:
-    - cron: "0 11 * * 0"
+    - cron: "17 4 * * 0" # Sun ~05:17 Berlin (winter); early so GitHub delays still finish before the 17:42 Deal radar email
   workflow_dispatch:
 
 permissions:
