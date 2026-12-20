@@ -1,1218 +1,1118 @@
-## ALDI SÜD · 14.12.–19.12.
-1000-Teile-Puzzle (Schmidt Spiele) | Details im Prospekt | 4,99 € | 1000 × 1 Stk | 0,00/Stk
-Actimel XXL (Danone) | Versch. Sorten; je 12 x 100 g = 1,2-kg-Packung | 2,79 € | 100 g | 2,32/kg
-Activia XXL (Danone) | Versch. Sorten; je 8 x 115 g = 920-g-Packung | 2,88 € | 115 g | 3,13/kg
-Alpensalz XXL (Bad Reichenhaller) | 1-kg-Packung | 0,99 € | 1 kg | 0,99/kg
-Asia Sauce (Flying Goose Brand) | Versch. Sorten; je 455-ml-Flasche | 2,99 € | 455 ml | 6,57/l | statt 4,49
-Avocado | Ursprung: siehe Etikett; Klasse: I; Stück | 0,75 € | 1 Stk | 0,75/Stk
-Back-Kuchen (Meine Kuchenwelt) | Versch. Sorten; je 1,25-kg-Packung | 5,19 € | 1,25 kg | 4,15/kg
-Backfisch Stäbchen XXL (Golden Seafood) | oder Fischstäbchen 100 % Filet; je 30 Stück, je 810- bzw. 900-g-Packung | 4,99 € | 900 g | 5,54/kg
-Backfisch XXL (Golden Seafood) | In Panade; 560-g-Packung | 4,99 € | 560 g | 8,91/kg
-Barista Crema (Jacobs) | 1-kg-Packung | 12,99 € | 1 kg | 12,99/kg
-Bergbauern Käse XXL (Bergader) | Versch. Sorten; je 250-g-Packung | 2,49 € | 250 g | 9,96/kg
-Bio Tomatensauce (Nur Nur Natur) | Versch. Sorten; je 325-ml-Glas | 1,99 € | 325 ml | 6,12/l
-Bio-Apfelsaft (Nur Nur Natur) | 0,75-l-Flasche | 1,99 € | 0,75 l | 2,65/l
-Bio-Bergbauern-Weichkäse (Nur Nur Natur) | Versch. Sorten; je 200-g-Packung | 3,69 € | 200 g | 18,45/kg
-Bio-Dinkel-Spaghetti (Nur Nur Natur) | 500-g-Packung | 1,45 € | 500 g | 2,90/kg
-Bio-Dinkelmehl (Nur Nur Natur) | Versch. Sorten; 1-kg-Packung | 1,25 € | 1 kg | 1,25/kg
-Bio-Fruchtmus (Nur Nur Natur) | Versch. Sorten; je 360-g-Glas | 0,89 € | 360 g | 2,47/kg | statt 1,15
-Bio-Haferflocken (Nur Nur Natur) | 500-g-Packung | 0,85 € | 500 g | 1,70/kg
-Bio-Heumilchkäse (Nur Nur Natur) | Versch. Sorten; je 150-g-Packung | 2,29 € | 150 g | 15,27/kg
-Bio-Karotten (Nur Nur Natur) | Ursprung: Deutschland; Klasse: I; 1-kg-Beutel, Naturland | 1,11 € | 1 kg | 1,11/kg
-Bio-Milch (Nur Nur Natur) | 3,8 % Fett; 1-l-Packung | 1,45 € | 1 l | 1,45/l
-Bio-Oliven (Nur Nur Natur) | Versch. Sorten; mariniert; je 175-g-Glas | 2,99 € | 175 g | 17,09/kg
-Bio-Reibekäse (Nur Nur Natur) | Versch. Sorten; je 150-g-Packung | 1,89 € | 150 g | 12,60/kg
-Bio-Roggenvollkorn-Sauerteigbrot (Nur Nur Natur) | 500 g | 2,19 € | 500 g | 4,38/kg
-Bio-Rotkohl (Nur Nur Natur) | oder -Sauerkraut Je 550-g-Glas; Abtropfgewicht 520 g | 1,49 € | 550 g | 2,87/kg
-Bio-Speisekartoffeln (Nur Nur Natur) | festkochend Ursprung: Deutschland; 1,5-kg-Netz, Naturland | 1,69 € | 1,5 kg | 1,13/kg
-Bio-Steak (Bio Smiley) | Vom Rind; versch. Sorten und Gewichte; z. B. 255 g | 5,99 € | 255 g | 23,49/kg | statt 7,52
-Bluey Soundbuch | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Bourbon-Vanille-Eis (Mucci) | 2,5-l-Schale | 3,29 € | 2,5 l | 1,32/l
-Bratformen (Crofton) | Details im Prospekt | 4,99 € | 2 × 1 Stk | 2,50/Stk
-Brotaufstrich (Brunch) | Versch. Sorten; je 185-g-Packung | 0,99 € | 185 g | 5,35/kg | statt 1,89
-Caffè Crema & Aroma (Barissimo) | Ganze Bohnen; 1-kg-Packung | 10,99 € | 1 kg | 10,99/kg
-Cashewkerne (Farmer naturals) | 200-g-Packung | 2,00 € | 200 g | 10,00/kg | statt 2,49
-Cashewkerne XXL Vegan (ALDI) | Geröstet und gesalzen; 500-g-Packung | 5,49 € | 500 g | 10,98/kg
-Cerealien (Kellogg's) | Versch. Sorten; je 400- bzw. 420-g-Packung | 2,49 € | 420 g | 6,23/kg | statt 4,49
-Champagne Premier Cru Cuvée Prestige (Veuve Monsigny) | Brut Frankreich; 0,75-l-Flasche | 18,99 € | 0,75 l | 25,32/l
-Chardonnay (Francois Noblecour) | Methode Traditionnelle Brut Frankreich; 1,5-l-Flasche | 9,99 € | 1,5 l | 6,66/l
-Classic 3-in-1 Sticks (Jacobs) | je 112-g-Packung | 1,99 € | 112 g | 17,77/kg
-Cornichons (Hengstenberg) | Versch. Sorten; je 370-ml-Glas; Abtropfgewicht 180 bzw. 190 g | 1,59 € | 370 ml | 8,37/kg
-Cremissimo (Langnese) | Versch. Sorten; je 825- bzw. 900-ml-Schale | 1,49 € | 900 ml | 1,66/l | statt 3,99
-Crème à la Cuisine (Milsani) | Versch. Sorten; je 250-ml-Flasche | 0,69 € | 250 ml | 2,76/l | statt 0,89
-Damen Filz-Hausschuhe (Up2Fashion) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Damen Hoodie (Up2Fashion) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Damen Jogginghose (Up2Fashion) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Datteltomaten | Ursprung: siehe Etikett; Klasse: I; 500-g-Packung | 1,39 € | 500 g | 2,78/kg | statt 1,65
-Delikatess-Lachsschinken (Gut Drei Eichen) | Vom Schwein; 150-g-Packung | 2,00 € | 150 g | 13,33/kg | statt 2,29
-Dip! (Chio) | 200-ml-Glas | 1,49 € | 200 ml | 7,45/l
-Duplo (Ferrero) | 327,6-g-Packung, | 3,79 € | 327,6 g | 11,55/kg
-Délice-Pralinen (Moser Roth) | Versch. Sorten; je 140-g-Packung | 2,00 € | 140 g | 14,29/kg | statt 2,49
-Elektronischer Technik-Bausatz (Toylino) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
-Exit Kids Das Spiel (Kosmos) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Family Cappuccino (Barissimo) | Versch. Sorten; je 2 x 500-g-Dose = 1 kg Einzelpreis 3.49 | 4,99 € | 500 g | 4,99/kg | statt 6,98
-Feine Kuchenstücke (Meine Kuchenwelt) | Versch. Sorten; je 600-g-Packung | 3,49 € | 600 g | 5,82/kg
-Feinkost Süss-Sauer-Sauce (Develey) | 250-ml-Flasche | 1,29 € | 250 ml | 5,16/l
-Fertiggericht XXL (Frosta) | Versch. Sorten; je 800-g-Packung | 3,99 € | 800 g | 4,99/kg
-Fleece- Loungewear­ Set (Up2Fashion) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Fortnite Cable Guys | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Frische Milch (Bärenmarke) | 3,5 % bzw. 1,5 % Fett; je 1-l-Packung | 0,88 € | 1 l | 0,88/l
-Frischhaltedosen-Set 3-tlg. (Crofton) | Details im Prospekt | 4,99 € | 3 × 1 Stk | 1,66/Stk
-Frischkäsezubereitung (Philadelphia) | Versch. Sorten; je 150-, 175- bzw. 195-g-Packung | 0,85 € | 195 g | 5,67/kg | statt 2,29
-Fruchtgummi (Sweet Land) | Versch. Sorten; je 350-g-Packung | 1,00 € | 350 g | 2,86/kg | statt 1,29
-Fruchtgummi XXL (Haribo) | 500-g-Packung | 2,99 € | 500 g | 5,98/kg
-Fruchtsaftgetränke (Pfanner) | Versch. Sorten; je 1-l-Packung | 1,29 € | 1 l | 1,29/l
-Garnelen XXL (Golden Seafood) | Mit aufgeschnittener Schale; ohne Kopf; Nettogewicht = Abtropfgewicht = 720 g | 7,99 € | 720 g | 11,10/kg
-Gemischtes Hackfleisch XXL (Meine Metzgerei) | Aus 50 % Rindfleisch und 50 % Schweinefleisch; 1-kg-Packung | 6,99 € | 1 kg | 6,99/kg
-Genießer-Teller (Wiltmann) | Versch. Sorten; je 80-g-Packung | 0,99 € | 80 g | 12,38/kg | statt 2,29
-Geschirrtücher (Crofton) | Details im Prospekt | 2,99 € | 3 × 1 Stk | 1,00/Stk
-Gesellschaftsspiel (Schmidt Spiele) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Gold (Jacobs) | 200-g-Glas | 6,49 € | 200 g | 32,45/kg
-Granola vegan (Bio Smiley) | Versch. Sorten; je 2 x 500-g-Packung = 1 kg Einzelpreis 3.45 | 4,99 € | 500 g | 4,99/kg | statt 6,90
-Grobe Bratwurst (Meine Metzgerei) | Vom Schwein; 400-g-Packung | 2,29 € | 400 g | 5,72/kg | statt 2,79
-Heringsfilets XXL (Nadler) | Versch. Sorten; je 700-g-Glas; Abtropfgewicht 350 g | 3,49 € | 700 g | 9,97/kg
-Herren Flanell-Pyjama (Up2Fashion) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Himbeeren (All Seasons) | 500-g-Packung | 4,00 € | 500 g | 8,00/kg | statt 4,99
-Hähnchen Brustfiletteilstücke XXL (Meine Metzgerei) | 1,5-kg-Packung | 11,99 € | 1,5 kg | 7,99/kg
-Hähnchen-Brustfilet Teilstück XXL (Meine Metzgerei) | 800-g-Packung | 8,29 € | 800 g | 10,36/kg | statt 9,49
-Hähnchen-Innenfilets (Meine Metzgerei) | 400-g-Packung | 3,59 € | 400 g | 8,97/kg | statt 4,99
-Hähnchen-Schenkel XXL (Meine Metzgerei) | 2-kg-Packung | 6,79 € | 2 kg | 3,40/kg | statt 8,49
-Intensiv Maschinenreiniger 5in1 (Somat) | mit Power & Pearls, 250-ml-Flasche; 5in1-Maschinenreiniger ohne extra Spülgang, 3 Tabs, 57-g-Packung; All in 1 Extra, 5… | 11,99 € | 250 ml | 47,96/l
-Irischer Steaknacken (Taste of British Isles) | Vom Rind; versch. Gewichte, z. B. 1000 g | 14,99 € | 1000 g | 14,99/kg
-Joghurt mit der Ecke (Müller) | Versch. Sorten; je 113-, 140- bzw. 150-g-Becher | 0,33 € | 150 g | 2,92/kg | statt 0,89
-Junge Ente (Jack’s Farm) | HKL A; mit Innereien; 2,4-kg-Packung | 10,49 € | 2,4 kg | 4,37/kg | statt 13,99
-Junge Ente (Gourmet Finest Cuisine) | HKL A; ohne Innereien; versch. Gewichte, z. B. 2000 g | 5,99 € | 2000 g | 3,00/kg
-Kabanos (Houdek) | oder Knabber Spaß Versch. Sorten; je 150-, 180- bzw. 200-g-Packung | 2,39 € | 200 g | 15,93/kg
-Kaffee Mild XXL (Barissimo) | Mahlkaffee; 4 x 250 g = 1-kg-Packung | 9,99 € | 250 g | 9,99/kg
-Kaffee-Pads (Barissimo) | Versch. Sorten, je 20 x 7 g = 140-g-Packung | 2,39 € | 7 g | 17,07/kg
-Kaffeekapseln Lungo Crema (Barissimo) | 20 x 5,5 g = 110-g-Packung | 3,99 € | 5,5 g | 36,27/kg
-Kartenspiel (Mattel Games) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Kasländer (Milsani) | Versch. Sorten; je 175-g-Packung | 1,45 € | 175 g | 8,29/kg | statt 1,85
-Kasseler-Lachs (Meine Metzgerei) | Vom Schwein; versch. Gewichte, z. B. 512 g | 3,99 € | 512 g | 7,79/kg | statt 4,86
-Kekse XXL Pack (Lotus Biscoff) | 18 x 2 Stück; 279-g-Packung | 1,79 € | 279 g | 6,42/kg
-Kesselchips XXL vegan (Sun Snacks) | Versch. Sorten; je 180-g-Packung | 1,19 € | 180 g | 6,61/kg
-Kinder Antirutsch-Socken 2er Pack (Lily & Dan) | Details im Prospekt | 2,49 € | 2 × 1 Stk | 1,25/Stk
-Kinder Bueno Big Pack (Ferrero) | 215-g-Packung | 2,99 € | 215 g | 13,91/kg
-Kinder Pyjama (Lily & Dan) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Knoblauch (Le Gusto) | 90-g-Streuer | 0,59 € | 90 g | 6,56/kg | statt 0,95
-Knödel (Landfreude) | Versch. Sorten; je 266-g-Packung | 1,19 € | 266 g | 4,47/kg
-Kochmesser (Gehring) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Kokosnussmilch (Asia Green Garden) | Versch. Sorten; je 12 x 400-ml-Dose = 4,8 l Einzelpreis 1.19 | 10,71 € | 400 ml | 2,23/l | statt 14,28
-Konfitüre (Bonne Maman) | Versch. Sorten; je 370-g-Glas | 2,49 € | 370 g | 6,73/kg
-Korn & Schoko (Choceur) | Versch. Sorten; je 9 Stück; je 166,5-g-Packung | 1,59 € | 166,5 g | 9,58/kg | statt 1,99
-Krönung (Jacobs) | Mahlkaffee; 500-g-Packung | 4,99 € | 500 g | 9,98/kg | statt 9,99
-Lachsfilet-Portionen XXL (Golden Seafood) | Mit Haut; 4 x 125 g = 500-g-Packung | 7,49 € | 125 g | 14,98/kg
-Lamm­-Medaillons XXL (Meine Metzgerei) | In Kräutermarinade; versch. Gewichte, z. B. 499 g | 9,99 € | 499 g | 20,02/kg
-Leibniz Butterkekse (Bahlsen) | Versch. Sorten; je 200-g-Packung | 1,00 € | 200 g | 5,00/kg | statt 1,99
-Ländertee (Meßmer) | Versch. Sorten; je 20 Beutel; je 50-g-Packung | 1,59 € | 50 g | 31,80/kg
-Löslicher Kaffee Gold (Barissimo) | 200-g-Glas | 5,49 € | 200 g | 27,45/kg
-Mahlkaffee Gold (Barissimo) | 500-g-Packung | 5,49 € | 500 g | 10,98/kg
-Mandelknacker (Choceur) | oder Nussknacker Versch. Sorten; je 100-g-Packung | 0,99 € | 100 g | 9,90/kg | statt 1,19
-Maoam Kaubonbons XXL (Haribo) | Joymixx Berries; 400-g-Packung | 2,49 € | 400 g | 6,23/kg
-Mayonnaise (Delikato) | 500-ml-Flasche | 1,29 € | 500 ml | 2,58/l | statt 1,69
-Medjoul Datteln (ALDI) | 1-kg-Packung | 7,99 € | 1 kg | 7,99/kg
-Meerrettich (Kochs) | 135-g-Glas | 1,49 € | 135 g | 11,04/kg
-Merci (Storck) | Versch. Sorten; je 200-g-Packung | 2,79 € | 200 g | 13,95/kg | statt 3,69
-Messerschärfer (Crofton) | Details im Prospekt | 1,99 € | 1 Stk | 1,99/Stk
-Miracel Whip Salatcreme (Kraft) | Versch. Sorten; je 500-ml-Glas | 1,29 € | 500 ml | 2,58/l | statt 2,65
-Mon Chéri (Ferrero) | 157-g-Packung | 2,39 € | 157 g | 15,22/kg | statt 3,99
-Multivitaminsaft (rio d'oro) | Versch. Sorten; je 1-l-Flasche Auch im 6er-Pack erhältlich | 0,99 € | 1 l | 0,99/l | statt 1,39
-Natürliches Mineralwasser (Volvic) | 1,5-l-Flasche; zzgl. Pfand 0.25 Auch als 6er-Pack erhältlich | 0,55 € | 1,5 l | 0,37/l | statt 1,35
-Nic Nac’s XL Fun Pack (Lorenz) | Versch. Sorten; je 170-g-Packung | 1,99 € | 170 g | 11,71/kg
-Ofenhandschuhe (Crofton) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Orangen | Ursprung: Spanien; Klasse: I; 2-kg-Netz; | 2,22 € | 2 kg | 1,11/kg
-Original Taste (Coca-Cola) | Fanta, Sprite® oder Mezzo Mix Teilweise koffeinhaltig; versch. Sorten; je 1,25-l-Flasche zzgl. Pfand 0.25 | 0,79 € | 1,25 l | 0,63/l
-Paprika (Le Gusto) | 60-g-Streuer | 0,49 € | 60 g | 8,17/kg | statt 0,89
-Pasta al Bronzo (Cucina) | Versch. Sorten; je 500-g-Packung | 1,00 € | 500 g | 2,00/kg | statt 1,29
-Pasta-Sauce (Le Gusto) | Versch. Sorten; je 3 x 500-g-Glas = 1,5 kg | 3,00 € | 500 g | 2,00/kg | statt 5,07
-Pesto (Cucina) | Versch. Sorten; 12 x 190-g-Glas = 2,28 kg Einzelpreis 0.99 KAUFE 9 + 3 GRATIS | 8,91 € | 190 g | 3,91/kg | statt 11,88
-Pflanzen Creme (Bellasan) | 500-ml-Flasche | 1,19 € | 500 ml | 2,38/l | statt 1,55
-Piccolinis (Original Wagner) | 270-g-Packung, | 1,66 € | 270 g | 6,15/kg | statt 3,69
-Pop Vinylfigur (Funko) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Premium Artefact Holz-Puzzle | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Premium Küchenreibe (Crofton) | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
-Premium-Küchenhelfer (Crofton) | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Prosciutto Cotto XXL (Cucina) | Vom Schwein; 240-g-Packung | 1,99 € | 240 g | 8,29/kg
-Puten Hacksteaks (Meine Metzgerei) | 720-g-Packung | 4,49 € | 720 g | 6,24/kg
-Puten-Schnitzel (Meine Metzgerei) | 1-kg-Packung | 7,99 € | 1 kg | 7,99/kg
-Puten­schnitzel Wiener Art (Meine Metzgerei) | 500-g-Packung | 4,99 € | 500 g | 9,98/kg | statt 5,99
-Raclette Käse (Gourmet Finest Cuisine) | Versch. Sorten; je 200-g-Packung | 2,15 € | 200 g | 10,75/kg | statt 2,39
-Raclettekäse (Emmi) | 300-g-Packung | 3,99 € | 300 g | 13,30/kg
-Rahmspinat (All Seasons) | 450-g-Packung | 0,59 € | 450 g | 1,31/kg | statt 0,89
-Reibekäse XXL (Kerrygold) | Versch. Sorten; je 230-g-Packung | 2,79 € | 230 g | 12,13/kg
-Rinder-Gulasch (Meine Metzgerei) | Vom Rind; 500-g-Packung | 6,69 € | 500 g | 13,38/kg | statt 7,79
-Rinder-Rouladen XXL (Meine Metzgerei) | Vom Rind; flüssig gewürzt; versch. Gewichte, z. B. 1000 g | 14,99 € | 1000 g | 14,99/kg
-Räucherlachs XXL (Almare) | 300-g-Packung | 5,99 € | 300 g | 19,97/kg
-Sahne Joghurt (Zott) | Versch. Sorten; je 140-g-Becher | 0,35 € | 140 g | 2,50/kg
-Sahneschnitten (Meine Kuchenwelt) | Versch. Sorten; je 350-, 450- bzw. 500-g-Packung | 3,49 € | 500 g | 9,97/kg
-Schafskäse (Salakis) | 180-g-Packung | 1,79 € | 180 g | 9,94/kg
-Scheibenkäse (Leerdammer) | Versch. Sorten; je 125-, 130- bzw. 140-g-Packung | 1,19 € | 140 g | 9,52/kg | statt 2,69
-Schlagsahne (Milsani) | 30 % Fett; 200-g-Packung | 0,69 € | 200 g | 3,45/kg | statt 0,89
-Schweine-Gulasch  XXL (Meine Metzgerei) | 1-kg-Packung | 4,99 € | 1 kg | 4,99/kg
-Servietten (Kokett) | Details im Prospekt | 0,79 € | 40 × 1 Stk | 0,02/Stk | statt 0,99
-Silvester-Süßigkeiten (Choceur) | ab 0.99, 24g - 38g. Versch. Sorten, z. B. Marzipan-Hufeisen; 30-g-Packung | 0,99 € | 24 g | 26,05/kg
-Ski-Unterhemd (Crane) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Sommerliche Antipasti (King's Crown) | Versch. Sorten; je 650- bzw. 670-g-Glas; Abtropfgewicht (650-g-Glas) 360 g | 3,19 € | 670 g | 8,86/kg
-Speisezwiebeln | gelb Ursprung: Deutschland; Klasse: II; 1,5-kg-Netz | 1,39 € | 1,5 kg | 0,93/kg
-Sprühsahne (Milsani) | 250-ml-Dose | 2,29 € | 250 ml | 9,16/l
-Steinofen-Baguette vegan XXL (Goldähren) | 300-g-Packung | 1,19 € | 300 g | 3,97/kg
-Steinofen-Pizza (Original Wagner) | 350-g-Packung | 1,49 € | 350 g | 4,26/kg | statt 3,49
-Streichzart XXL (Meggle) | Versch. Sorten; je 400-g-Packung | 1,99 € | 400 g | 4,97/kg
-Strudel (Meine Kuchenwelt) | Versch. Sorten; je 500- bzw. 600-g-Packung | 2,19 € | 600 g | 3,65/kg
-Studentenfutter Vegan XXL (Farmer naturals) | 500-g-Packung | 3,99 € | 500 g | 7,98/kg
-SunGold Kiwi (Zespri) | Ursprung: Italien; Klasse: I; Stück | 0,59 € | 1 kg | 0,59/kg
-Thunfisch (Almare) | Mit Gemüse in Dressing; 185-g-Dose | 1,00 € | 185 g | 5,41/kg | statt 1,29
-Titan-Plasma-Pfanne (Crofton) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
-Titanium-Pfanne 24 cm (Crofton) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Toffifee Weihnachten XXL (Storck) | 3 x 125 g = 375-g Packung | 3,49 € | 125 g | 9,31/kg
-Tomatenmark (King's Crown) | 2 x 200-g-Tube = 400 g Einzelpreis 0.89 | 1,39 € | 200 g | 3,47/kg | statt 1,79
-Tortillas (Chio) | Versch. Sorten, je 110-g-Packung | 0,99 € | 110 g | 9,00/kg
-Unser Bester (Barissimo) | Mahlkaffee; 2 x 250 g = 500-g-Packung | 5,99 € | 250 g | 11,98/kg
-Vegane Pfannen-Vielfalt (Rügenwalder Mühle) | Versch. Sorten; je 180-g-Packung | 2,22 € | 180 g | 12,33/kg | statt 3,29
-Vitalis Müsli (Dr. Oetker) | Versch. Sorten; je 380-g- bzw. 400-g-Packung | 2,49 € | 380 g | 6,55/kg
-Vitel Tonnè (Gourmet Finest Cuisine) | Rindfleisch in Thunfischsauce; 160-g-Packung | 3,00 € | 160 g | 18,75/kg | statt 3,99
-Walnusskerne XXL Vegan (Farmer naturals) | 500-g-Packung | 4,99 € | 500 g | 9,98/kg
-Wintervogelfutter | Versch. Sorten; je 2,5- bzw. 2,7-kg Eimer | 4,00 € | 2,7 kg | 1,60/kg | statt 6,99
+## ALDI SÜD · 21.12.–24.12.
+Almighurt Joghurt (Ehrmann) | Versch. Sorten; je 150-g-Becher | 0,29 € | 150 g | 1,93/kg | statt 0,89
+Alpen­frischkäse (Almette) | Versch. Sorten; je 150-g-Becher | 0,99 € | 150 g | 6,60/kg
+Back-Camembert (Alpenhain) | Versch. Sorten; je 200-g-Packung | 1,99 € | 200 g | 9,95/kg
+Bacon (Gut Drei Eichen) | Vom Schwein; 150-g-Packung | 1,39 € | 150 g | 9,27/kg | statt 2,19
+Barista (Melitta) | Ganze Bohnen; versch. Sorten; je 1-kg-Packung | 10,99 € | 1 kg | 10,99/kg
+Bio Weißburgunder Réserve (Stefan Bietighöfer) | 2025 Pfalz; trocken; 0,75-l-Flasche | 5,99 € | 0,75 l | 7,99/l
+Bio-Knusperriegel vegan (Bio Smiley) | 3 x 75 g = 225-g-Packung Einzelpreis 1.19 | 2,49 € | 75 g | 11,07/kg
+Bistro Baguettes (Dr. Oetker) | Versch. Sorten; je 4 x 125 g = 500-g-Packung | 2,49 € | 125 g | 4,98/kg | statt 4,39
+Brokkoli | Ursprung: Spanien/ Italien; Klasse: I; 500-g-Packung | 0,99 € | 500 g | 1,98/kg
+Buffet Kochschinken (Güldenhof) | Versch. Sorten; je 150-g-Packung | 1,59 € | 150 g | 10,60/kg | statt 1,99
+Champignons | braun Ursprung: siehe Etikett; Klasse: I; 400-g Schale | 1,89 € | 400 g | 4,72/kg | statt 2,19
+Champignons (King's Crown) | In Scheiben; 280-g Glas; Abtropfgewicht 170 g | 0,79 € | 280 g | 4,65/kg | statt 0,99
+Charcuterie-Brett (Crofton) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Chardonnay (Francois Noblecour) | Frankreich; brut; 0,375-l-Flasche | 4,99 € | 0,375 l | 13,31/l
+Cheesecakes (Mondelez) | Versch. Sorten; je 2 x 80 g = 160- bzw. 2 x 85 g = 170-g-Packung | 2,39 € | 80 g | 14,94/kg | statt 2,99
+Chicken-Nuggets XXL (Meine Metzgerei) | Mit Curry- und Süß Sauer-Dip; 1-kg-Packung | 4,99 € | 1 kg | 4,99/kg | statt 5,99
+Chips (Pringles) | Versch. Sorten; je 185-g-Dose | 1,33 € | 185 g | 7,19/kg | statt 2,79
+Cocktail-Shaker (Crofton) | Details im Prospekt | 3,49 € | 1 Stk | 3,49/Stk
+Cola (Coca-Cola) | Fanta, Sprite oder Mezzo Mix Teilweise koffeinhaltig; versch. Sorten; je 1,25-l-Flasche zzgl. Pfand 0.25 | 0,79 € | 1,25 l | 0,63/l
+Comic Taschenbuch | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Cremant de Loire (Marquis de Beaucel) | oder Bordeaux Frankreich; brut; 0,75-l-Flasche | 6,49 € | 0,75 l | 8,65/l
+Crunchips XXL (Lorenz) | Versch. Sorten; je 220-g-Tüte | 1,79 € | 220 g | 8,14/kg
+Crème fraîche (Milsani) | oder leicht3 30 % bzw. 15 % Fett; versch. Sorten; je 200-g-Becher | 0,69 € | 200 g | 3,45/kg | statt 0,99
+Damen Hybridhandschuhe (Crane) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Damen Socken 7er-Pack (Up2Fashion) | Details im Prospekt | 6,99 € | 7 × 1 Stk | 1,00/Stk
+Damen Softshell-Mantel (Crane) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Damen-Laufjacke (Crane) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Damen-Minislips (Up2Fashion) | Details im Prospekt | 4,99 € | 2 × 1 Stk | 2,50/Stk
+Der kleine Runde (Bergader) | oder Bavaria blu Versch. Sorten; je 150-g-Packung | 1,44 € | 150 g | 9,60/kg | statt 1,79
+Eisschale (Mövenpick) | Versch. Sorten; je 800- bzw. 850-ml Packung | 1,49 € | 850 ml | 1,75/l | statt 3,99
+Erdnussflips (Sun Snacks) | 200-g-Tüte | 0,59 € | 200 g | 2,95/kg | statt 0,79
+Espresso Classico (Barissimo) | oder Caffè Gustoso Ganze Bohnen; je 1-kg-Packung | 7,99 € | 1 kg | 7,99/kg | statt 8,99
+Feinfisch Trio (Gourmet Finest Cuisine) | Wild-, Räucher- und Graved Lachs; 3 x 80 g = 240-g-Packung | 6,99 € | 80 g | 29,13/kg
+Feldsalat | Ursprung: Deutschland/Frankreich/ Italien; Klasse: I; 150-g-Schale | 0,95 € | 150 g | 6,33/kg | statt 1,19
+Festtags-Pute (Gourmet Finest Cuisine) | Grillfertig; HKL A; versch. Gewichte, z. B. 3503 g für 27.99 kg | 7,99 € | 3503 g | 7,99/kg
+Finello (Arla) | Versch. Sorten; je 150-g-Packung | 1,29 € | 150 g | 8,60/kg
+Fleeceshirt (Crane) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Foglia Primitivo Puglia | 2025 IGT Italien; halbtrocken; 0,75-l-Flasche | 4,99 € | 0,75 l | 6,65/l
+Fondueschale vom Rind (Meine Metzgerei) | Vom Rind; flüssig gewürzt; 500-g Packung | 6,99 € | 500 g | 13,98/kg
+Frischkäsezubereitung (Bresso) | Versch. Sorten; je 150-g-Becher | 0,99 € | 150 g | 6,60/kg | statt 2,39
+Friulano Friuli (Ca’Dei Brittj) | 2025 Italien; trocken; 0,75-l-Flasche | 3,99 € | 0,75 l | 5,32/l
+Fruchtgummi (Haribo) | Versch. Sorten; je 175- bzw. 200-g Packung | 1,19 € | 200 g | 5,95/kg
+Gans (Gourmet Finest Cuisine) | frisch Mit Innereien; HKL A; versch. Gewichte, z. B. 4600 g für 45.95 kg | 9,99 € | 4600 g | 9,99/kg
+Gemüse (All Seasons) | Versch. Sorten; je 1-kg-Packung | 1,65 € | 1 kg | 1,65/kg | statt 2,39
+Geräucherte Lachsforelle (Gourmet Finest Cuisine) | Ganz; ausgenommen; versch. Gewichte, z. B. 727 g | 7,99 € | 727 g | 10,99/kg
+Gewürzbutter-Baguette Vegetarisch (Wonnemeyer) | Versch. Sorten; je 175-g-Packung | 0,69 € | 175 g | 3,94/kg | statt 0,99
+Gläser (Crofton) | Details im Prospekt | 4,99 € | 4 × 1 Stk | 1,25/Stk
+Grand Dessert (Ehrmann) | Versch. Sorten; je 190-g-Becher | 0,44 € | 190 g | 2,32/kg
+Gurke | Ursprung: Spanien/ Marokko/Griechenland; Klasse: I; Stück | 0,66 € | 1 Stk | 0,66/Stk
+H-Milch (Weihenstephan) | 3,5 % Fett; 1-l-Packung | 0,95 € | 1 l | 0,95/l | statt 1,59
+Herren Langarmshirt (Up2Fashion) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Herren Lange Unterhosen 2er-Set (Up2Fashion) | Details im Prospekt | 7,99 € | 2 × 1 Stk | 4,00/Stk
+Herren Nahtloses Tanktop (Up2Fashion) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Holz Wackelturm | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Hähnchen Raclette Platte (Meine Metzgerei) | 400-g-Packung | 3,99 € | 400 g | 9,97/kg
+Hähnchen-Brustfilets (Meine Metzgerei) | 600-g-Packung | 4,99 € | 600 g | 8,32/kg | statt 6,79
+Irisches Rindersteak (Taste of British Isles) | Versch. Sorten und Gewichte, z. B. 249 g | 5,99 € | 249 g | 24,06/kg | statt 7,47
+Junge Ente (Gourmet Finest Cuisine) | HKL A; ohne Innereien; versch. Gewichte, z. B. 2000 g für 11.98 | 5,79 € | 2000 g | 5,79/kg
+Kabeljau-Rückenfiletportionen XXL (Golden Seafood) | Ohne Haut; praktisch grätenfrei; 2 x 250 g = 500-g-Packung | 10,99 € | 250 g | 21,98/kg
+Kalbsfilet (Gourmet Finest Cuisine) | Gewürzt; versch. Sorten und Gewichte, z. B. 499 g | 13,49 € | 499 g | 27,03/kg
+Karotten | Ursprung: Deutschland; Klasse: I; 2-kg-Beutel | 0,99 € | 2 kg | 0,49/kg | statt 1,69
+Kasseler Minutensteaks (Meine Metzgerei) | Vom Schwein; 400-g Packung | 3,39 € | 400 g | 8,47/kg | statt 3,99
+Kessel Chips (Funny Frisch) | Versch. Sorten; je 120-g-Tüte | 1,49 € | 120 g | 12,42/kg
+Kinder Kuschelschlafsack (Novitesse) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
+Kinder Maxi King (Ferrero) | 3 x 35 g = 105-g-Packung | 1,11 € | 35 g | 10,57/kg
+Kinder Strumpfhosen (Lily & Dan) | Details im Prospekt | 5,99 € | 2 × 1 Stk | 3,00/Stk
+Kinder-Socken 5er Pack (Lily & Dan) | Details im Prospekt | 1,99 € | 5 × 1 Stk | 0,40/Stk
+Knoppers Goodies (Storck) | oder Minis Je 180- bzw. 200-g Packung | 1,79 € | 200 g | 8,95/kg | statt 2,49
+Knödel (Pfanni) | und Püree Versch. Sorten; je 200- bzw. 243-g Packung | 1,49 € | 243 g | 7,45/kg
+Kraftgel (Pril) | oder Sensitive Versch. Sorten; je 450-ml-Flasche | 1,29 € | 450 ml | 2,87/l
+Käsescheiben (Grünländer) | Versch. Sorten; je 156-g-Packung | 1,49 € | 156 g | 9,55/kg | statt 2,99
+Lachsfiletportionen XXL (Golden Seafood) | Mit Haut; 8 x 125 g = 1-kg-Packung | 15,99 € | 125 g | 15,99/kg
+Lammkarree In Kräutermarinade (Gourmet Finest Cuisine) | In Kräutermarinade; versch. Gewichte, z. B. 499 g | 17,49 € | 499 g | 35,05/kg
+Laugenstange (Meine Backwelt) | Besonders soft, ideal als Snack oder zum Belegen; je Stück | 0,25 € | 1 Stk | 0,25/Stk | statt 0,39
+Linsenchips (Sun Snacks) | Versch. Sorten; je 90-g-Packung | 0,69 € | 90 g | 7,67/kg | statt 0,79
+Macadamia vegan (Farmer's Snack) | Geröstet und gesalzen; 125-g-Packung | 2,19 € | 125 g | 17,52/kg | statt 2,49
+Mandarinen | Ursprung: siehe Etikett; Klasse: I; 1-kg-Netz | 1,59 € | 1 kg | 1,59/kg
+Marinierte Garnelen (Golden Seafood) | Mariniert; versch. Sorten; je 200-g Packung | 2,89 € | 200 g | 14,45/kg | statt 3,79
+Merci Lovelies (Storck) | Versch. Sorten; je 185-g-Packung | 2,49 € | 185 g | 13,46/kg | statt 3,49
+Milch Reis (Müller) | Versch. Sorten; je 200-g-Becher | 0,39 € | 200 g | 1,95/kg
+Mini Rolls (Babybel) | Versch. Sorten; je 6 x 20 g = 120-g-Netz | 1,79 € | 20 g | 14,92/kg | statt 2,89
+Mixed Pickles Vegan (King's Crown) | oder Silberzwiebeln Je 670-g-Glas; Abtropfgewicht 360 g | 1,79 € | 670 g | 4,97/kg
+Mozzarella (Cheestrings) | schnittfest; 4 x 20 g = 80-g-Packung | 1,79 € | 20 g | 22,38/kg
+Musik Partyspiel Hitster (Jumbo) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Nachtlicht (Casalux) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Naturjoghurt (Weihenstephan) | 3,5 % oder 1,5 % Fett; je 500 g-Becher | 0,88 € | 500 g | 1,76/kg
+Neonlicht-Schild (Casalux) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Nutella Nuss-Nougat-Creme XXL (Ferrero) | 75 g gratis; 825-g-Glas | 2,99 € | 75 g | 3,62/kg | statt 5,79
+OLD AMSTERDAM Scheibenkäse XXL (Westland) | Versch. Sorten; je 205-, 225- bzw. 245-g Packung | 3,49 € | 245 g | 17,02/kg
+Oliven (King's Crown) | Versch. Sorten; je 320-g-Glas; Abtropfgewicht 160 bzw. 170 g | 0,89 € | 320 g | 5,24/kg | statt 1,29
+Orangensaft (Valensina) | 1-l-Flasche; zzgl. Pfand 0.25 | 1,29 € | 1 l | 1,29/l | statt 2,49
+Pacific Prawns (Costa) | Versch. Sorten; je 215- bzw. 275-g Packung | 6,99 € | 275 g | 25,42/kg
+Paprika Rot | Ursprung: siehe Etikett; Klasse: I; 500-g-Packung | 1,59 € | 500 g | 3,18/kg
+Paradies Creme (Dr. Oetker) | Versch. Sorten; je 66- bzw. 70-g | 0,65 € | 70 g | 9,29/kg | statt 1,29
+Passierte Tomaten (King's Crown) | 500-g-Packung | 0,49 € | 500 g | 0,98/kg | statt 0,65
+Play-Doh Knetmasse (Hasbro) | Details im Prospekt | 4,99 € | 7,34/kg
+Premium Müsli (Golden Bridge) | Versch. Sorten; je 2 x 500-g Packung = 1 kg Einzelpreis 2.79 | 3,99 € | 500 g | 3,99/kg
+Premium-Papier Tischdekoration (Kokett) | Details im Prospekt | 2,99 € | 16 × 1 Stk | 0,19/Stk
+Primitivo Puglia | IGT Italien; halbtrocken; 6 x 0,75-l-Flasche = 4,5-l-Karton Einzelpreis 2.29 | 9,16 € | 0,75 l | 2,04/l | statt 13,74
+Primitivo Rosato Leggermente Appassite | IGT Italien; halbtrocken; 0,75-l-Flasche | 3,99 € | 0,75 l | 5,32/l
+Prinzen Rolle Kakao (DeBeukelaer) | 400-g-Packung | 1,39 € | 400 g | 3,47/kg | statt 2,59
+Puten-Rollbraten (Meine Metzgerei) | Gewürzt; mit Paprika Putenhackfleisch-Zwiebel Füllung; 900-g-Packung | 5,39 € | 900 g | 5,99/kg | statt 6,49
+Raclette Käse (Roi de Trefle) | 400-g-Packung | 3,29 € | 400 g | 8,22/kg | statt 3,99
+Raclette-Platte (Meine Metzgerei) | Vom Schwein und Rind; flüssig gewürzt; 500-g-Packung | 5,99 € | 500 g | 11,98/kg
+Rahmjoghurt (Weihenstephan) | Versch. Sorten; je 150-g-Becher | 0,49 € | 150 g | 3,27/kg
+Riesengarnelenschwänze (Golden Seafood) | Versch. Sorten; je 225- bzw. 250-g Packung | 2,59 € | 250 g | 11,51/kg | statt 2,99
+Riesling | QbA Rheinhessen oder Pfalz; feinherb; 6 x 1-l-Flasche = 6-l-Karton; Einzelpreis 2.79 | 11,16 € | 1 l | 1,86/l | statt 16,74
+Rinder Sauerbraten (Meine Metzgerei) | Vom Rind; nach traditionellem Rezept eingelegt; versch. Gewichte, z. B. 687 g | 10,99 € | 687 g | 16,00/kg | statt 13,73
+Ring-Salami (Aoste) | 225-g-Packung | 3,79 € | 225 g | 16,84/kg
+Rosé (Côtes Catalanes) | 2025 IGP Frankreich; trocken; 0,75-l-Flasche | 4,79 € | 0,75 l | 6,39/l
+Rote Bete vegan (King's Crown) | 670-g-Glas; Abtropfgewicht 430 g | 0,85 € | 670 g | 1,98/kg | statt 1,09
+Rotkohl | lose Ursprung: Deutschland; Klasse: I | 0,77 € | 1 kg | 0,77/kg
+Rotkohl Vegan (King's Crown) | oder Apfel-Rotkohl Je 400-g-Packung | 0,69 € | 400 g | 1,72/kg | statt 0,89
+Rustikales Baguette (Meine Backwelt) | 250 g | 0,49 € | 250 g | 1,96/kg | statt 0,65
+Räucherlachs (Almare) | 200-g-Packung | 3,59 € | 200 g | 17,95/kg | statt 4,29
+Salami XXL (Gut Drei Eichen) | Vom Schwein; 240-g Packung | 1,39 € | 240 g | 5,79/kg
+Salami-Chips (Landbeck) | Vom Schwein; versch. Sorten; je 100-g Packung | 1,89 € | 100 g | 18,90/kg
+Salatschale Vegan (Wonnemeyer) | Versch. Sorten; je 1-kg-Eimer | 1,79 € | 1 kg | 1,79/kg | statt 2,29
+Schlagsahne (Milsani) | 30 % Fett; 200-g Becher | 0,69 € | 200 g | 3,45/kg | statt 0,89
+Schoko Knusper Riegel (Choceur) | 10 x 18 g = 180-g Packung | 1,79 € | 18 g | 9,94/kg | statt 2,29
+Schokolade (Feastables MrBeast) | Versch. Sorten; je 60-g-Tafel | 1,79 € | 60 g | 29,83/kg
+Schokolade (Moser Roth) | Versch. Sorten; je 125-g-Packung | 1,69 € | 125 g | 13,52/kg | statt 2,19
+Schweine-Nackenbraten (Meine Metzgerei) | Vom Schwein, ohne Knochen; versch. Gewichte, z. B. 1270 g für 7.99 | 6,29 € | 1270 g | 6,29/kg | statt 7,99
+Schweinefilet (Meine Metzgerei) | Flüssig gewürzt; versch. Gewichte, z. B. 526 g | 3,99 € | 526 g | 7,59/kg
+Secco (Ravini) | talien; versch. Sorten; je 0,2-l-Dose; zzgl. Pfand 0.25 | 0,79 € | 0,2 l | 3,95/l
+Snack-Hits (Lorenz) | 280-g-Packung | 2,49 € | 280 g | 8,89/kg
+Sonnenmais vegan (King's Crown) | 340-g-Dose; Abtropfgewicht 285 g | 0,69 € | 340 g | 2,42/kg | statt 0,89
+Speisekartoffeln Drillinge (Kleine Schätze) | Ursprung: siehe Etikett; 1-kg-Schale | 1,39 € | 1 kg | 1,39/kg | statt 1,69
+Spezi (Paulaner) | Versch. Sorten; je 12 x 0,33 l = 3,96-l-Packung zzgl. Pfand 12 x 0.25 = 3.00 | 7,99 € | 0,33 l | 2,02/l
+Stickado (Aoste) | je 60- bzw. 70-g-Packung | 1,79 € | 70 g | 25,57/kg
+Toffifee XXL (Storck) | 4 + 1 gratis; 5 x 125 g = 625-g-Packung | 4,99 € | 125 g | 7,98/kg
+Toscana Vermentino (Costellore) | IGT Italien; trocken; 0,75-l-Flasche | 6,99 € | 0,75 l | 9,32/l
+U. S. Rinder Braten (Gourmet Finest Cuisine) | Gewürzt; aus der Semerrolle; versch. Gewichte, z. B. 1000 g | 19,99 € | 1000 g | 19,99/kg
+Ungarische Salami (Landbeck) | Vom Schwein; 400-g-Packung | 4,69 € | 400 g | 11,72/kg
+Unsere Goldstücke 6 Dinkelbrötchen (Coppenrath & Wiese) | 420-g-Packung | 1,79 € | 420 g | 4,26/kg | statt 3,49
+Valencia (Bonito Gusto) | 2025 DOP Spanien; halbtrocken; 0,75-l-Flasche | 3,99 € | 0,75 l | 5,32/l
+Viennetta Eis Vanilla (Langnese) | 650-ml-Packung | 1,49 € | 650 ml | 2,29/l
+Walnussbrötchen (Meine Backwelt) | Weizensauerteig; mit Walnüssen; je Stück | 0,39 € | 1 Stk | 0,39/Stk | statt 0,55
+Walnusskerne (Farmer naturals) | 200-g-Packung | 1,99 € | 200 g | 9,95/kg | statt 2,49
+Wiener Würstchen XXL (Gut Drei Eichen) | Vom Schwein; 10 Stück; 600-g Packung | 3,39 € | 600 g | 5,65/kg
 XXL-Puten Geschnetzeltes (Meine Metzgerei) | 800-g-Packung | 6,99 € | 800 g | 8,74/kg
-Zarte Scheiben (Roi de Trefle) | Versch. Sorten; je 200-g-Packung | 1,99 € | 200 g | 9,95/kg | statt 2,89
 
-## ALDI SÜD · 17.12.–19.12.
-2-in-1-Taschenbuch | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-3D-Puzzle-Ball (Ravensburger) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Bademantel (Mexx) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
-Badematte (Mexx) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-DIY-Kreativset (SPLAT PLANET) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-DIY-Miniaturwelt (SPLAT PLANET) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Duschtuch (Mexx) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Handtücher (Mexx) | Details im Prospekt | 9,99 € | 2 × 1 Stk | 5,00/Stk
-Haustierdecke (Cachet & Romeo) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
-Haustiermatte (Cachet & Romeo) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Isolier-Gläser (Crofton) | Details im Prospekt | 4,99 € | 2 × 1 Stk | 2,50/Stk
-Isolierkanne (Crofton) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Kaffeebereiter (Crofton) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Katzenkratzbrett (Cachet) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-LED-Deckenpanel (Casalux) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Lesehilfe | Details im Prospekt | 3,49 € | 1 Stk | 3,49/Stk
-Mini-Waffeleisen (Ambiano) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Nackenstützkissen (Emma Essentials) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Orthopädisches Hundebett (Romeo) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Premium Filet-Snacks (Romeo) | Versch. Sorten; je 500-g-Packung | 4,99 € | 500 g | 9,98/kg
-Rätselbuch | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
-Vogelfutterstation (Belavi) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Vorratsdosen (Crofton) | Details im Prospekt | 2,29 € | 1 Stk | 2,29/Stk
-Wasserkocher (Ambiano) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Weihnachts-Hundepullover (Romeo) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Wild Roots Snacks (Romeo) | Versch. Sorten; je 400-g-Packung | 5,99 € | 400 g | 14,97/kg
-Wildvogelfutter | oder -Snacks Versch. Sorten; für alle frei lebenden Vogelarten geeignet; je 140-, 300- bzw. 1000-g-Packung bzw. 2 Stück | 2,49 € | 1000 g | 8,30/kg
+## ALDI SÜD · 23.12.–24.12.
+Alkaline-Batterien (Activ Energy) | Details im Prospekt | 7,49 € | 50 × 1 Stk | 0,15/Stk
+Damen Frottee-Pyjama (Up2Fashion) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Damen Outdoor-Strickjacke (Adventuridge) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Damen Plüschkleid (Up2Fashion) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Damen-Socken 2 Paar (Up2Fashion) | Details im Prospekt | 3,99 € | 2 × 1 Stk | 2,00/Stk
+Damen-Thermostiefel (Up2Fashion) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Energiespar-Zubehör (Workzone) | Details im Prospekt | 1,29 € | 1 Stk | 1,29/Stk
+Gewebereparaturband (Workzone) | Details im Prospekt | 2,49 € | 1 Stk | 2,49/Stk
+Gummies (Multinorm) | Nahrungsergänzungsmittel; versch. Sorten; je 60 Stück; je 120-g Packung | 3,95 € | 120 g | 32,92/kg
+Herren Rollkragenpullover (Up2Fashion) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Hustenreizstiller Heißgetränk (Multinorm) | oder Halstabletten Medizinprodukt; je 36 Halstabletten; 20 Tabletten oder 20 Sticks; je 36-, 90- bzw. 100-g-Packung | 2,79 € | 100 g | 0,14/Stk
+Lammfell­sohlen (Up2Fashion) | Details im Prospekt | 1,99 € | 1 Stk | 1,99/Stk
+LED-Leuchtmittel (Casalux) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
+LED-Mütze (Topcraft Arbeitsbekleidung) | Details im Prospekt | 2,49 € | 1 Stk | 2,49/Stk
+Multi-Schmierfett-Spray (Workzone) | Details im Prospekt | 1,99 € | 3,98/l
+Multivitamin Kautabletten (Multinorm) | Magnesiumoder Calcium+ Vitamin-D3- Kautabletten Nahrungsergänzungsmittel¹; je 60, 120 bzw. 90 Kautabletten; je 90-, 132… | 4,49 € | 162 g | 0,05/Stk
+Muskel­pflege (Multinorm) | oder Schmerzgel Versch. Sorten; mit ätherischen Ölen; Medizinprodukt bzw. Kosmetikum; je 100- bzw. 250-ml-Tube bzw. -Fl… | 3,15 € | 250 ml | 31,50/l
+Sensor-Messgerät (Ferrex) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Transporthilfe (Workzone) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Wiederaufladbare  Batterien (Activ Energy) | Details im Prospekt | 7,99 € | 8 × 1 Stk | 1,00/Stk
+Wollschal (Up2Fashion) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
+Wärmetherapie (SOS) | Medizinprodukt; versch. Sorten; zur Schmerzlinderung, z. B. bei Muskel- und Gelenkschmerzen; je Packung | 6,49 € | 1 Stk | 6,49/Stk
 
-## ALDI SÜD · 19.12.–19.12.
-Haustier Weihnachts-Set (Cachet & Romeo) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Haustier-Accessoires (Romeo) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
-Plüsch-Haustierbett (Cachet & Romeo) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+## ALDI SÜD · 23.12.–25.12.
+Herren Jeans (Up2Fashion) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
 
-## EDEKA · 14.12.–19.12.
-Andechser  Natur Bio Joghurt | versch. Sorten und Fettstufen, 500g; durchschnittl. Normalpreis: bis zu € 1,99, 1kg = bis zu € 3,38 | 500 g
-Barilla  Pasta | versch. Ausformungen, 500g | 0,79 € | 500 g
-Barilla  Pesto oder Pastasauce | versch. Sorten, 190g - 400g | 1,99 € | 190 g
-Coca-Cola  Cola oder Limonade | versch. Sorten, teilweise koffeinhaltig, 12x 1l (zzgl. € 3,30 Pfand) | 9,99 € | 1 l
-EDEKA Bio Zitronen | aus Spanien oder Italien, Klasse II, 500g | 1,11 € | 500 g
-EDEKA Herzstücke Riesenorangen | Sorte, siehe Etikett, aus Spanien oder Griechenland, Klasse I, 2kg | 3,33 € | 2 kg
-Emmi  An der Bedientheke: Emmi Maxx* | versch. Sorten und Fettstufen, 100g | 2,49 € | 100 g
-Eszet  Schnitten | versch. Sorten, 75g; durchschnittl. Normalpreis: € 1,69, 1kg = € 22,53 | 75 g
-GUT&GÜNSTIG Tafeltrauben hell | aus der Republik Südafrika oder Namibia, kernlos, Klasse I, 500g | 1,99 € | 500 g
-Lavazza Caffè Crema oder Espresso | versch. Sorten, ganze Bohnen, 1kg | 11,99 € | 1 kg
-Mandarinen oder Clementinen | aus Spanien oder Griechenland, Klasse I, 2,3kg | 3,99 € | 2,3 kg
-Meggle  Feine Butter oder Streichzart | versch. Sorten, 250g | 0,99 € | 250 g
-Melitta Kaffee | versch. Sorten, gemahlen, 500g - 550g | 5,99 € | 500 g
-Milram  Käsescheiben oder Reibekäse | versch. Sorten und Fettstufen, 125g - 150g | 1,49 € | 125 g
-Mövenpick  Eis | tiefgefroren, versch. Sorten, 850ml - 900ml | 1,69 € | 850 ml
-Mövenpick  Feinjoghurt | versch. Sorten, 150g; durchschnittl. Normalpreis: 0,99, 1kg = € 6,60 | 150 g
+## EDEKA · 21.12.–26.12.
+albi  Fruchtsaft oder Nektar | versch. Sorten, 1l | 1,29 € | 1 l
+Arla Buko Frischkäse | versch. Sorten, 200g | 0,88 € | 200 g
+Coca-Cola  Cola* oder Limonade | versch. Sorten, 1,25l (zzgl. € 0,25 Pfand) | 0,89 € | 1,25 l
+Dallmayr  Prodomo | gemahlener Bohnenkaffee, versch. Sorten, vakuumverpackt, 500g | 5,99 € | 500 g
+EDEKA Bio Blütenhonig | versch. Sorten, 500g; durchschnittl. Normalpreis: € 3,75; 1kg = € 7,50 | 500 g
+EDEKA Bio Speisemöhren | aus Deutschland, oder Dänemark, Klasse II, 1kg | 1,49 € | 1 kg
+EDEKA Herzstücke Mango | aus Brasilien, genussreif, Klasse I, Stück | 1,99 €
+EDEKA Herzstücke Mini Pflaumentomaten | aus Marokko, Klasse I, 3x 250g; Umgerechneter Einzelpreis: € 1,00 Einzelpreis: € 1,49, 1kg = € 5,96 | 3,00 € | 250 g
+EDEKA Herzstücke Weihnachtlicher Floristenstrauß | mittelgroß, Bund | 9,99 €
+Emmi  An der Bedientheke: Kaltbach Käse* | versch. Sorten und Fettstufen, z.B. Der Cremig-Würzige, 56% Fett i. Tr., 100g | 2,69 € | 100 g
+Freixenet  Carta Premium Sparkling Wine | versch. Sorten, 0,75l | 3,69 € | 0,75 l
+GUT&GÜNSTIG Dinkelmehl | Type 630, 1kg; durchschnittl. Normalpreis: € 1,09 | 1 kg
+GUT&GÜNSTIG Thunfischfilets | in eigenem Saft & Aufguss, 195g (Abtropfgewicht: 150g) oder in Sonnenblumenöl, 195g; durchschnittl. Normalpreis: € 1,29… | 195 g
+GUT&GÜNSTIG Weizenmehl | Type 405, 1kg; durchschnittl. Normalpreis: 0,59 | 1 kg
+Kühne  Rotkohl | versch. Sorten, z.B. Traditionsrezept, 680g (Abtropfgewicht: 650g) | 1,11 € | 680 g
+Leerdammer  Scheiben- oder Reibekäse | versch. Sorten und Fettstufen, 100g - 160g | 1,29 € | 100 g
+Melitta  Bella Crema | versch. Sorten, ganze Bohnen, 0,75kg - 1,1kg | 10,99 € | 0,75 kg
+Orchideen Multiflora | 2 Trieber im 12cm Kulturtopf, in Weihnachtspotcover, Stück | 9,99 €
+Pringles  Stapelchips | versch. Sorten, z.B. Sour Cream & Onion, 185g | 1,59 € | 185 g
+Zespri  Kiwi Jumbo SunGold | aus Italien oder Griechenland, Klasse I, Stück | 1,00 €
 
-## EDEKA · 17.12.–19.12.
-Arla Kærgården  Streichzart | versch. Sorten, 200g | 1,39 € | 200 g
-GUT&GÜNSTIG Eisbergsalat | aus Spanien oder Griechenland, Klasse I, Stück | 0,88 €
+## EDEKA · 23.12.–23.12.
+EDEKA Herzstücke Tafeläpfel "Magic Star" | aus Deutschland, Klasse I, 1kg | 1 kg
 
-## Lidl · 11.11.–19.12.
-Flaschen-Organizer (Bottle Stack) | Details im Prospekt | 6,99 € | 2 × 1 Stk | 3,50/Stk
-Wärmereflektierende Wandfarbe (EVOLOXX) | Details im Prospekt | 89,99 € | 4 l | 20,00/l
+## Lidl · 29.11.–24.12.
+Mixbecher (TURBO-TWISTER) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
 
-## Lidl · 11.12.–24.12.
-Bohrlochfülle (Verschlussfix) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Flaschen-Organizer (Bottle Stack) | Details im Prospekt | 6,99 € | 2 × 1 Stk | 3,50/Stk
-Frischebox (STAR BOX) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+## Lidl · 06.12.–24.12.
 Geruchsabsorber (Smell Shield) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
 Hundehalsband (FlexGrip) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Mixbecher (TURBO-TWISTER) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Wasserhahn-Entkalker (KALK BUSTER) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
+
+## Lidl · 11.12.–24.12.
+Flaschen-Organizer (Bottle Stack) | Details im Prospekt | 6,99 € | 2 × 1 Stk | 3,50/Stk
 Wärmereflektierende Wandfarbe (EVOLOXX) | Details im Prospekt | 89,99 € | 4 l | 20,00/l
 
 ## Lidl · 13.12.–24.12.
+Silikon-Eiswürfelform-Set (IceQ) | Details im Prospekt | 7,99 € | 4 × 1 Stk | 2,00/Stk
+Vorratsdose (MehlMaster) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+
+## Lidl · 13.12.–26.12.
 Rioja Gran Reserva I (Faustino) | HINWEIS: NUR ONLINE VERFÜGBAR DOCa, trocken Rioja/Spanien Je 0,75 l | 14,99 € | 0,75 l | 14,99/l
 
-## Lidl · 14.12.–19.12.
-6 Goldene Teeblumen (Deluxe) | Mit heißem Wasser übergießen. Je 6 Stk | 7,99 € | 6 × 1 Stk | 1,33/Stk
-7­ Zonen ­Gelschaum­ Matratzentopper Gel-Feeling (f.a.n.) | Details im Prospekt | 99,99 € | 1 Stk | 99,99/Stk
-ABC-Pulver-Feuerlöscher FEX-1506 (Smartwares) | Details im Prospekt | 19,99 € | 6 kg | 3,33/kg
-Abschließbarer Fenstergriff | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Age Beauty Tagescreme (Cien) | Mit Manuka Honig. Je 50 ml | 3,95 € | 50 ml | 79,00/l
-Aluguss-Bräter (SilverCrest) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
-Amaryllis im Steinguttopf | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Antipastiteller (Chef Select) | Griechischer Art. Gekühlt. Je 560 g | 7,99 € | 560 g | 14,27/kg
-Antipasto (Deluxe) | Salumi Piacentini DOP Gekühlt. Je 100 g | 2,99 € | 100 g | 29,90/kg
-Apple-Cherry (Robby Bubble) | Je 0,75 l | 2,49 € | 0,75 l | 3,32/l
-Argentinische Rotgarnelen (Deluxe) | HINWEIS: MIT LIDL PLUS APP MSC Roh, in Schale. Tiefgefroren. Je 2 kg. Normalpreis: 22.99 | 19,99 € | 2 kg | 9,99/kg
-Aschesauger (Parkside) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Babyschale Aton B2 i-Size (Cybex) | Details im Prospekt | 149,00 € | 1 Stk | 149,00/Stk
-Backkäse (Milbona) | HINWEIS: MIT LIDL PLUS APP Mit Dip. Versch. Sorten. Gekühlt. Je 300/350 g, Normalpreis: 2.99 | 2,19 € | 350 g | 6,26/kg
-Basisstation Base One (Cybex) | Details im Prospekt | 89,99 € | 1 Stk | 89,99/Stk
-Batterien (Philips) | AA/AAA Je 20 Stück | 3,15 € | 20 × 1 Stk | 0,16/Stk
-Bi-Elastic Jersey Spannbettlaken (s.Oliver) | Details im Prospekt – Preis variiert je nach Größe und Variante | 9,99 € | 1 Stk | 9,99/Stk
-Bio Käse am Stück (Milbona) | HINWEIS: MIT LIDL PLUS APP, BIOLAND Versch. Sorten. Gekühlt. Je 200 g Normalpreis: 2.29 | 1,89 € | 200 g | 9,45/kg
-Bio-Käsescheiben (Milbona) | BIOLAND, Versch. Sorten. Gekühlt. Je 200 g | 1,69 € | 200 g | 8,45/kg
-Birnen-Feigen-Haselnuss-Baguette (Deluxe) | Je 400 g | 1,99 € | 400 g | 4,97/kg
-Biscoff Original Karamellgebäck XXL (Lotus) | Je 18x 15,5 g | 1,99 € | 15,5 g | 6,91/kg
-Bit- und Schraubendreher-Set 37 tlg. (Parkside) | Details im Prospekt | 6,99 € | 37 × 1 Stk | 0,19/Stk
-Blanc (Lillet) | Je 0,75 l | 10,99 € | 0,75 l | 14,65/l
-Bohr- und Meißelhammer (Parkside) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
-Bohrerschärfgerät PBSG 92 A1 (Parkside) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Bohrlochfülle (Verschlussfix) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Brioche-Croissant mit Cremefüllung (Lidl Backshop) | Je Stück | 0,99 € | 1 Stk | 0,99/Stk
-Brotkasten (SilverCrest) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Buffetwärmer (SilverCrest) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Bunte Vielfalt (Ritter Sport) | HINWEIS: MIT LIDL PLUS APP 0.79 € Versch. Sorten. Je 100 g | 0,95 € · App 0,79 | 100 g | 9,50/kg
-Buttercroissant (Lidl Backshop) | HINWEIS: MIT LIDL PLUS APP Je 3 Stück Normalpreis: 1.47 | 0,98 € | 3 × 1 Stk | 0,33/Stk
-Butterkäse (Milbona) | In Scheiben. Gekühlt. 45 % Fett i.Tr. Je 400 g | 1,99 € | 400 g | 4,97/kg
-Büffelburrata (Deluxe) | Gekühlt. Je 125 g | 1,99 € | 125 g | 15,92/kg
-Caffè Ganze Bohnen (Lavazza) | HINWEIS: MIT LIDL PLUS APP 11.49 € Je 1 kg | 12,88 € · App 11,49 | 1 kg | 12,88/kg
-Cannoli (Deluxe) | Versch. Sorten. Gekühlt. Je 170 g | 2,99 € | 170 g | 17,59/kg
-Cappuccino (Nescafé) | Latte Versch. Sorten. Je 125/144/140/147 g | 2,49 € | 147 g | 19,92/kg
-Carpaccio (Deluxe) | Vom Rind. Mit Parmigiano Reggiano g.U. und nativem Olivenöl extra. Gekühlt. Je 120 g | 3,99 € | 120 g | 33,25/kg
-Cell Intense (Cien) | Versch. Sorten. Je 50 ml | 5,95 € | 50 ml | 119,00/l
-Cheddar (Milbona) | Versch. Sorten. Mind. 9/12 Monate gereift. Gekühlt. Je 175/200 g | 1,59 € | 200 g | 9,09/kg
-Chipsfrisch (Funny Frisch) | Versch. Sorten. Je 250 g | 1,79 € | 250 g | 7,16/kg
-Christrose | Details im Prospekt | 3,49 € | 1 Stk | 3,49/Stk
-Cola (Coca-Cola) | FANTA/ SPRITE/ MEZZO MIX Teilweise koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand | 0,79 € | 1,25 l | 0,63/l
-Cremedusche (Cien) | Versch. Sorten. Je 300 ml; | 1,25 € | 300 ml | 4,17/l
-Cremissimo Eis (Langnese) | Versch. Sorten. Tiefgefroren. Je 1,3 l/825/900 ml | 1,49 € | 1,3 l | 1,66/l
-Crème Brûlée (Deluxe) | Gekühlt. Je 2x 100 g | 1,99 € | 100 g | 9,95/kg
-Cutter-Set 33-tlg. (Parkside) | Details im Prospekt | 2,99 € | 33 × 1 Stk | 0,09/Stk
-Damen Strickkleid (Esmara) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Damen Super-Skinny-Fit-Jeans (Esmara) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Damen-Soft-Shaping-Panty (Esmara) | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Dampfgar-Aufsatz (SilverCrest) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-DELUXE Auto-Lufterfrischer (Sansibar) | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Deluxe Camembert (Sansibar) | Aus Büffelmilch. Gekühlt. Je 250 g | 4,99 € | 250 g | 19,96/kg
-Deluxe Ganzer Sommertrüffel (Sansibar) | Je 40 g Abtropfgewicht: 25 g | 7,99 € | 40 g | 319,60/kg
-Deluxe Lachsspezialitäte (Sansibar) | Versch. Sorten. Gekühlt. Je 123/150 g | 3,99 € | 150 g | 32,44/kg
-Deluxe Manuka Honig (Sansibar) | Aus Neuseeland. Je 250 g | 19,99 € | 250 g | 79,96/kg
-Deluxe Oliven (Sansibar) | Versch. Sorten. Gekühlt. Je 150 g | 1,99 € | 150 g | 13,27/kg
-Deluxe Prickelndes Gold (Sansibar) | Mit feinem Blattgold. Je 0,75 l | 8,99 € | 0,75 l | 11,99/l
-Deluxe Räucherlachs Ländertrio (Sansibar) | In Scheiben. Mit Lachs aus Norwegen, Schottland und Island. Gekühlt. Je 240 g; | 6,99 € | 240 g | 29,13/kg
-Deluxe Tapas Garnelen (Sansibar) | ASC Versch. Sorten. Gekühlt. Je 100 g | 1,99 € | 100 g | 19,90/kg
-Deutschländer Würstchen (Meica) | Je 2x 660 g Abtropfgewicht: 2x 330 g | 6,99 € | 660 g | 10,59/kg
-Die 100% Pflanzliche (Rama) | Je 725 g. Standardpackung: 400 g | 1,79 € | 725 g | 2,47/kg
-Digitale Küchenwaage (SilverCrest) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Doppelschlitz-Toaster (SilverCrest) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
-Doppelzonen-Heißluftfritteuse SHFDDR 2600 C2 (SilverCrest) | Details im Prospekt | 69,99 € | 1 Stk | 69,99/Stk
-Doritos Chips (Lay's) | Versch. Sorten. Je 132 g | 1,11 € | 132 g | 8,41/kg
-Dänische Geräucherte Lachsforelle (Deluxe) | ASC ­Versch. Sorten. Gekühlt. Je 300 g | 8,99 € | 300 g | 29,97/kg
-EasyHeat Wickeltisch Wärmestrahler (reer) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
-Einhebel-Küchenarmatur (Livarno Home) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
-Eisbergsalat | Ursprung: Spanien Klasse I Je Stück | 0,89 € | 1 Stk | 0,89/Stk
-Emaille-Aromabräter (SilverCrest) | Details im Prospekt | 14,99 € | 2 × 1 Stk | 7,50/Stk
-Energy Drink (Red Bull) | Versch. Sorten. Taurin- und koffeinhaltig. Je 0,25 l zzgl. 0.25 Pfand | 0,99 € | 0,25 l | 3,96/l
-Erdnüsse (Ültje) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 180 g. Normalpreis: 2.49 | 1,49 € | 180 g | 8,28/kg
-Espressomaschine SEMR 1400 B1 (SilverCrest) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
-Excellence Caps (Somat) | /Tabs Versch. Sorten. Je 75/84/ 92 Stück | 11,99 € | 75 × 1 Stk | 0,16/Stk
-Feinmechanikerzangen-Set 5-tlg. (Parkside) | Details im Prospekt | 4,99 € | 5 × 1 Stk | 1,00/Stk
-Fischstäbchen XXL (Iglo) | oder Filegro XXL Tiefgefroren. Je 480/728/840 g | 4,44 € | 840 g | 6,10/kg
-Fliesen-Werkzeugkoffer (Parkside) | Details im Prospekt | 39,99 € | 9 × 1 Stk | 4,44/Stk
-Flüssigseife (Cien) | Versch. Sorten. Je 500 ml | 1,99 € | 500 ml | 3,98/l
-Flüssigwaschmittel XXL (Coral) | Versch. Sorten. Je 60 WL | 9,99 € | 60 × 1 Stk | 0,17/Stk
-Folienrollen für Vakuumierer (SilverCrest) | Details im Prospekt | 5,99 € | 5 × 1 Stk | 1,20/Stk
-Fondue-Raclettegrill-Kombination (SilverCrest) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
-Frischebox (STAR BOX) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Frischkäsebecher (Milbona) | Versch. Sorten. Gekühlt. Je 200 g | 1,19 € | 200 g | 5,95/kg
-Fromapac Käseplatte | Französische Mit 2 Marmeladen. Gekühlt. Je 650 g | 14,99 € | 650 g | 23,06/kg
-Fruchtgummi XXL (Haribo) | Versch. Sorten. Je 340/300 g | 1,29 € | 300 g | 3,79/kg
-Funktionspuppe Piccolina (Bayer Design) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
-Ganzer gekochter Hummer (Deluxe) | MSC in Salzwasser. Tiefgefroren. Je 325 g | 9,99 € | 325 g | 30,74/kg
-Garnelen (Deluxe) | MSC Mit Schale, gekocht. Tiefgefroren. Je 1 kg Abtropfgewicht: 900 g | 8,99 € | 1 kg | 8,99/kg
-Gemüse (Freshona) | Versch. Sorten. Tiefge froren. Je 750 g | 1,99 € | 750 g | 2,65/kg
-Geruchsabsorber (Smell Shield) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Gorgonzola (Milbona) | DOP Versch. Sorten. Gekühlt. Je 200 g | 2,49 € | 200 g | 12,45/kg
-Gourmet Festtagspastete (Max & Mila's World) | Alleinfuttermittel für ausgewachsene Hunde. Versch. Sorten. Je 400 g | 1,15 € | 400 g | 2,87/kg
-Gourmet Getrocknete Filets (Max & Mila's World) | Versch. Sorten. Je 250 g | 2,95 € | 250 g | 11,80/kg
-Gourmet Knusprige Kroketten (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel für ausgewachsene Hunde. Je 3 kg Normalpreis: 7.45 | 6,69 € | 3 kg | 2,23/kg
-Gourmet Weichkäse (Deluxe) | Gefüllt in versch. Sorten. Gekühlt. Je 195 g | 2,79 € | 195 g | 18,60/kg
-Granatapfel | Ursprung: Türkei/ Spanien Klasse I Je Stück | 0,89 € | 1 Stk | 0,89/Stk
-Griechisches Natives Olivenöl Extra Chania Kritis (Deluxe) | g.g.A. In Amphorenflasche. Je 500 ml; | 6,99 € | 500 ml | 13,98/l
-Grobe Bratwurst XXL (Metzgerfrisch) | Vom Schwein, roh, gewürzt. Je 1,2 kg, Standardpackung: 400 g | 4,99 € | 1,2 kg | 4,16/kg
-Gyoza (Deluxe) | Versch. Sorten. Je 154/170 g | 2,99 € | 170 g | 17,59/kg
-Haltbare Schlagsahne (Milbona) | HINWEIS: MIT LIDL PLUS APP Mind. 30 % Fett. Je 200 g, Normalpreis: 0.89 | 0,59 € | 200 g | 2,95/kg
-Handmixer SHM 400 H1 (SilverCrest) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Hand­gefertigte Schokolade (Deluxe) | Versch. Sorten. Je 100 g | 2,99 € | 100 g | 29,90/kg
-Hausgemachter Ajvar (Deluxe) | Versch. Sorten. Je 530 g | 4,99 € | 530 g | 9,42/kg
-Herren Arbeitssocken 5 Paar (Parkside) | Details im Prospekt | 4,99 € | 5 × 1 Stk | 1,00/Stk
-Herren-Fleecejacke (Parkside) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Herzhafte Häppchen (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel für ausgewachsene Katzen. In Gelee. Versch. Sorten. Je 415 g | 0,79 € | 415 g | 1,90/kg
-Herzogin-Kartoffeln (Deluxe) | Tiefgefroren. Je 600 g | 1,69 € | 600 g | 2,82/kg
-Hirtenkäse (Patros) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 180/150 g. Normalpreis: 3.29 | 1,99 € | 150 g | 11,06/kg
-Holländischer Ziegenkäse (Milbona) | In Scheiben. 50 % Fett i. Tr. Versch. Sorten. Gekühlt. Je 125/150 g | 2,19 € | 150 g | 14,60/kg
-Holz Spielesammlung (Lupilu) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
-Holzeisenbahn Spieltisch (Lupilu) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Hundehalsband (FlexGrip) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Hundesnack (Max & Mila's World) | Versch. Sorten. Je 200 g | 3,11 € | 200 g | 15,55/kg
-Hähnchen Unterkeulen XXL (Metzgerfrisch) | HKL A. Je 1,5 kg; Standard packung: 600 g | 6,66 € | 1,5 kg | 4,44/kg
-Hähnchen-Brustfilet XXL (Metzgerfrisch) | Teilstücke. Je 2 kg | 16,49 € | 2 kg | 8,24/kg
-Hähnchenbrust Buffet (Gutfried) | Versch. Sorten. Gekühlt. Je 80 g | 1,29 € | 80 g | 16,13/kg
-Hähnchenflügel XXL (Metzgerfrisch) | HINWEIS: MIT LIDL PLUS APP Je 1,1 kg, Normalpreis: 5.49 | 4,49 € | 1,1 kg | 4,08/kg
-Ice Cream (Snickers) | oder MARS/TWIX Ice Cream Tiefgefroren. Je 603,6/ 594/517,2 ml | 5,49 € | 517,2 ml | 9,09/l
-Isländischer Räucherlachs (Deluxe) | ASC Gekühlt. Je 100 g | 2,59 € | 100 g | 25,90/kg
-Jacquard-Tischdeckenset (Livarno Living) | Details im Prospekt | 9,99 € | 2 × 1 Stk | 5,00/Stk
-Joghurt mit der Ecke (Müller) | Versch. Sorten. Gekühlt. Je 113/135/140/150 g | 0,29 € | 150 g | 1,93/kg
-Junge Hafermastgans (Chef Select) | Mit Innereien. HKL A. Tiefgefroren. Je 4,2 kg | 37,99 € | 4,2 kg | 9,05/kg
-Kaffee Auslese (Melitta) | Versch. Sorten. Je 500 g | 4,99 € | 500 g | 9,98/kg
-Kaffeemaschine (SilverCrest) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Kakao Haselnuss Berliner (Lidl Backshop) | Je 10x 75 g | 3,99 € | 75 g | 5,32/kg
-Kapp-Gehrungssäge PKS 1500 C4 (Parkside) | Details im Prospekt | 54,99 € | 1 Stk | 54,99/Stk
-Kartoffelgratin Mozzarella & Tomate (Chef Select) | Tiefgefroren. Je 400 g | 2,99 € | 400 g | 7,48/kg
-Kashkaval Käse (Milbona) | Gekühlt. Je 750 g | 3,99 € | 750 g | 5,32/kg
-Kinder Cards (Ferrero) | Je 128 g | 2,29 € | 128 g | 17,89/kg
-Kinder Maxi King (Ferrero) | Gekühlt. Je 3x 35 g | 1,59 € | 35 g | 15,14/kg
-Kinder Milchschnitte (Ferrero) | Pingui Gekühlt. Je 260 g | 3,29 € | 260 g | 12,65/kg
-Kinderautositz (osann) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+## Lidl · 20.12.–02.01.
+Fine Calvados (Deribaucourt) | HINWEIS: NUR ONLINE VERFÜGBAR je 0.7 l | 12,99 € | 0,7 l | 18,56/l
+Grappa Riserva 10 Jahre (Ghirlanda) | HINWEIS: NUR ONLINE VERFÜGBAR Je 0,5 l | 14,99 € | 0,5 l | 29,98/l
+Mavrodaphne Patras POP | Je 0,75 l; | 5,99 € | 0,75 l | 7,99/l
+Primitivo Salento | 2025 IGP je 0.75 l | 4,89 € | 0,75 l | 6,52/l
+Ronchedone Rosso (Cà Dei Frati) | 2022 IGT je 0.75 l | 17,95 € | 0,75 l | 23,93/l
+
+## Lidl · 21.12.–24.12.
+1-2-3 Frites Original (McCain) | Tiefgefroren. Je 1,5 kg | 2,99 € | 1,5 kg | 1,99/kg
+2 Super-Soft-Kopfkissen (John Cotton) | Details im Prospekt | 19,99 € | 2 × 1 Stk | 9,99/Stk
+3-Kammer-Kopfkissen (Fjödur) | Details im Prospekt – Preis variiert je nach Größe und Variante | 24,99 € | 1 Stk | 24,99/Stk
+4-in-1-Eiscrememaschine (SilverCrest) | Details im Prospekt | 99,99 € | 1 Stk | 99,99/Stk
+4-Jahreszeiten-Daunendecke (Fjödur) | Details im Prospekt – Preis variiert je nach Größe und Variante | 109,00 € | 1 Stk | 109,00/Stk
+Air Fryer Pizza (Fryzza) | Versch. Sorten. Tiefgefroren. Je 260/320/340 g | 2,99 € | 340 g | 11,50/kg
+Aloe Vera-Ganzjahresdecke (Emma) | Details im Prospekt – Preis variiert je nach Größe und Variante | 24,99 € | 1 Stk | 24,99/Stk
+Aluguss Kochtopf 24cm (SilverCrest) | Details im Prospekt | 15,99 € | 1 Stk | 15,99/Stk
+Aluguss Schmorpfanne 28cm (SilverCrest) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Aluguss-Pfanne 24 cm (SilverCrest) | Details im Prospekt – Preis variiert je nach Größe und Variante | 9,99 € | 1 Stk | 9,99/Stk
+Ananas | HINWEIS: MIT LIDL PLUS APP lose Ursprung: Costa Rica/ Ecuador Klasse I Normalpreis: 1.49 | 1,29 € | 1 kg | 1,29/kg
+Ananas-Scheiben (Freshona) | Im eigenen Saft. Je 850 ml Abtropfgewicht: 490 g | 1,59 € | 850 ml | 3,24/kg
+Antipasti (Chef Select) | Versch. Sorten. Gekühlt. Je 150 g | 1,99 € | 150 g | 13,27/kg
+Antipasticreme (Chef Select) | Versch. Sorten. Gekühlt. Je 150 g | 2,09 € | 150 g | 13,93/kg
+Aperitifglas-Set 2-tlg. (Ritzenhoff) | Details im Prospekt | 14,99 € | 2 × 1 Stk | 7,50/Stk
+Apfeltasche (Lidl Backshop) | HINWEIS: MIT LIDL PLUS APP Je 3 Stück. Normalpreis: 2.07 | 1,38 € | 3 × 1 Stk | 0,46/Stk
+Austern-Trilogie (Deluxe) | Herkunft: Irland, Frankreich, Niederlande. Gekühlt. 12 Stück | 16,99 € | 12 × 1 Stk | 1,42/Stk
+Australische Lammkeule (Deluxe) | Vom Merino Lamm, mit Knochen. Gekühlt. Ca. 1,8–2,5 kg kg | 12,99 € | 2,5 kg | 12,99/kg
+Backform (Original Kaiser) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
+Bad-Hochschrank Corfu (Livarno Home) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
+Bad-Seitenschrank (Livarno Home) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
+Bad-Seitenschrank Corfu (Livarno Home) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
+Bauernbaguette (Lidl Backshop) | HINWEIS: MIT LIDL PLUS APP Je 300 g. Normalpreis: 0.79 | 0,59 € | 300 g | 1,97/kg
+Bauerngurken | Ursprung: Spanien/Marokko Klasse I Je 750 g | 2,49 € | 750 g | 3,32/kg
+BBQ Saucen (Bull's  Eye) | Versch. Sorten. Je 300 ml | 1,99 € | 300 ml | 6,63/l
+Bicolor Brioche Croissant (Deluxe) | Mit Himbeer füllung. Je Stück | 0,99 € | 1 Stk | 0,99/Stk
+Bistro Baguette (Dr. Oetker) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Tiefgefroren. Je 500 g. Normalpreis: 4.38 | 2,79 € | 500 g | 5,58/kg
+Bockwurst (Dulano) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 500 g Normalpreis: 3.49 | 2,79 € | 500 g | 5,58/kg
+Bockwurst (Dulano) | HINWEIS: MIT LIDL PLUS APP Gekühlt. Je 500 g Normalpreis: 3.89 | 2,99 € | 500 g | 5,98/kg
+Boujee Choc Berries Balls (Dovgan) | Versch. Sorten. Tiefgefroren. Je 140 g | 2,99 € | 140 g | 21,36/kg
+Brot XXL (Block House) | Versch. Sorten. Gekühlt. Je 250/254 g | 1,99 € | 254 g | 7,96/kg
+Brotaufstrich (Popp) | Versch. Sorten. Gekühlt. Je 250 g. Standardpackung: 150 g | 1,89 € | 250 g | 7,56/kg
+Carré Gourmet (Président) | oder Snack Versch. Sorten. Gekühlt. Je 180/200 g | 1,99 € | 200 g | 11,06/kg
+Coffee Pads XXL (Senseo) | Versch. Sorten. Je 333 g | 5,55 € | 333 g | 16,67/kg
+Cola (Coca-Cola) | Koffeinhaltig. Versch. Sorten. Je 12x 0,5 l. Standardpackung: 0,5 l | 9,99 € | 0,5 l | 1,67/l
+Collezione (Barilla) | HINWEIS: MIT LIDL PLUS APP 1.11 € Versch. Sorten. Je 500 g | 1,29 € · App 1,11 | 500 g | 2,58/kg
+Crema d'Oro (Dallmayr) | Je 1 kg | 11,99 € | 1 kg | 11,99/kg
+Dattel-Cherrytomaten | Ursprung: Spanien/ Marokko/Türkei Klasse I Je 500 g | 1,35 € | 500 g | 2,70/kg
+Dekokissen (Livarno Home) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
+Delikatess Geflügel-Wiener (Dulano) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 300 g Normalpreis: 2.49 | 2,19 € | 300 g | 7,30/kg
+Delikatess Mini-Wiener (Dulano) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 320 g Normalpreis: 2.39 | 1,89 € | 320 g | 5,91/kg
+Delikatess Wiener Würstchen (Dulano) | HINWEIS: MIT LIDL PLUS APP Gekühlt. Je 400 g Normalpreis: 2.89 | 2,29 € | 400 g | 5,72/kg
+Delikatess Wiener Würstchen (Dulano) | HINWEIS: MIT LIDL PLUS APP Gekühlt. Je 1 kg; Normalpreis: 6.49 | 5,29 € | 1 kg | 5,29/kg
+Der Grosse Bauer Joghurt (Bauer) | Versch. Sorten. Gekühlt. Je 250/225 g | 0,35 € | 225 g | 1,40/kg
+Dip (Chef Select) | Versch. Sorten. Gekühlt. Je 150/175 g | 1,59 € | 175 g | 10,60/kg
+Dipschalen-Set  5 tlg. (SilverCrest) | Details im Prospekt | 9,99 € | 5 × 1 Stk | 2,00/Stk
+Doppelschlitz-Toaster STKW 870 A1 (SilverCrest) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Edelstahl-Topf-Set Provence 5-tlg. (WMF) | Details im Prospekt | 99,99 € | 5 × 1 Stk | 20,00/Stk
+Eis (Mövenpick) | Je 800/850/ 900 ml | 1,49 € | 900 ml | 1,66/l
+Eis-Croissant (Bon Gelati) | Versch. Sorten. Tiefgefroren. Je 2x 100 g | 2,99 € | 100 g | 14,95/kg
+Eiswürfelmaschine (SilverCrest) | Details im Prospekt | 149,00 € | 1 Stk | 149,00/Stk
+Elektrisches Fondue (SilverCrest) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Elektrisches Fondue SFE 1500 E4 (SilverCrest) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Energy-Drink (Rockstar) | Versch. Sorten. Taurin- und koffeinhaltig. Je 0,5 l zzgl. 0.25 Pfand | 0,88 € | 0,5 l | 1,76/l
+Entsafter HR1832/00 (Philips) | Details im Prospekt | 44,99 € | 1 Stk | 44,99/Stk
+Esszimmertisch (Livarno Home) | Details im Prospekt | 79,99 € | 1 Stk | 79,99/Stk
+Etagere (SilverCrest) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
+Faltbare Frischhaltedosen 4er-Set (SilverCrest) | Details im Prospekt | 9,99 € | 4 × 1 Stk | 2,50/Stk
+Feldsalat | HINWEIS: MIT LIDL PLUS APP Ursprung: Italien/Frankreich Klasse I Je 150 g; Normalpreis: 1.19 | 0,95 € | 150 g | 6,33/kg
+Fertiggerichte (Iglo) | Versch. Sorten. Tiefgefroren. Je 425/450 g | 2,99 € | 450 g | 7,04/kg
+Festtags-Pute (Metzgerfrisch) | HKL A. Ca. 3–4 kg kg | 6,99 € | 4 kg | 6,99/kg
+Filet am Stück (Deluxe) | Vom neuseeländischen Weiderind. Gekühlt. Ca. 1 kg 1 kg | 29,99 € | 1 kg | 29,99/kg
+Fischstäbchen XXL (Nordsee) | Tiefgefroren. Je 900 g | 4,99 € | 900 g | 5,54/kg
+Frischkäse XXL (Exquisa) | Versch. Sorten. Gekühlt. Je 300 g Standardpackung: 200 g | 1,59 € | 300 g | 5,30/kg
+Galiamelone | Ursprung: Brasilien/ Costa Rica Klasse I kg | 1,99 € | 1 kg | 1,99/kg
+Gemüsesalate (Chef Select) | Versch. Sorten. Gekühlt. Je 400 g | 1,59 € | 400 g | 3,98/kg
+Gesellschaftsspiel (Schmidt Spiele) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Gewürzgurken Auslese (Freshona) | Je 720 ml; Abtropfgewicht: 360 g | 0,99 € | 720 ml | 2,75/kg
+Gewürzketchup (Hela) | Versch. Sorten. Je 300 ml | 1,49 € | 300 ml | 4,97/l
+Gewürzmühlen (Kotanyi) | Versch. Sorten. Je 20/33/35/36/ 45/48/50/88/92 g | 1,79 € | 92 g | 19,46/kg
+Glas-Frischhaltedosen 3 tlg. (SilverCrest) | Details im Prospekt | 7,99 € | 3 × 1 Stk | 2,66/Stk
+Gläser-Set (Leonardo) | Details im Prospekt | 14,99 € | 6 × 1 Stk | 2,50/Stk
+Glücksfeder | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Gold (Nescafé) | Versch. Sorten. Je 200 g | 5,79 € | 200 g | 28,95/kg
+Gourmet Streifen (Max & Mila's World) | Versch. Sorten. Je 150 g | 2,49 € | 150 g | 16,60/kg
+Gourmet-Salami (Deluxe) | Versch. Sorten. Gekühlt. Je 80 g | 1,79 € | 80 g | 22,38/kg
+Grünpflanzen | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Guacamole Vegan (Deluxe) | Versch. Sorten. Gekühlt. Je 150 g | 1,99 € | 150 g | 13,27/kg
+Hackfleisch Gemischt XXL (Metzgerfrisch) | Je 1,5 kg | 7,49 € | 1,5 kg | 4,99/kg
+Hafermastgans | HKL A. Mit Innereien. Gekühlt. Ca. 3,6–6 kg kg-Preis | 9,99 € | 6 kg | 9,99/kg
+Haltbare Fettarme Milch (Milbona) | 1,5 % Fett. Je 12 x 1 l | 8,00 € | 1 l | 0,67/l
+Heißluftfritteuse CP158-AF-RXB Premium (Cosori) | Details im Prospekt | 89,99 € | 1 Stk | 89,99/Stk
+Heißluftfritteuse NA321/00 (Philips) | Details im Prospekt | 89,99 € | 1 Stk | 89,99/Stk
+Herzhafte Filets in Sauce (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel für ausgewachsene Katzen. Versch. Sorten. Je 12x 85 g Normalpreis: 3.45 | 2,99 € | 85 g | 2,93/kg
+Herzhafte Pastete (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel für ausgewachsene Hunde. Versch. Sorten. Je 800 g Normalpreis: 1.59 | 1,39 € | 800 g | 1,74/kg
+Herzhafte Salate Vegetarisch (Chef Select) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 1 kg/900 g Normalpreis: 2.29/2.54 | 1,79 € | 1 kg | 1,79/kg
+Himbeeren | Ursprung: Marokko/Portugal Klasse I Je 125 g | 1,79 € | 125 g | 14,32/kg
+Honigpomelo | HINWEIS: MIT LIDL PLUS APP 1.79 € RoteHonig- pomelo Ursprung: China Klasse I kg | 1,99 € · App 1,79 | 1 kg | 1,99/kg
+Hähnchen-Brustfilet (Metzgerfrisch) | Teilstücke. Je 600 g | 4,99 € | 600 g | 8,32/kg
+Hähnchen-Oberkeulen (Metzgerfrisch) | HINWEIS: MIT LIDL PLUS APP HKL A. Je 600 g Normalpreis: 3.49 | 2,22 € | 600 g | 3,70/kg
+Hähnchen-Raclette XXL (Metzgerfrisch) | Gekühlt. Je 800 g | 7,49 € | 800 g | 9,36/kg
+Isolierbecher Travel Mug (emsa) | Details im Prospekt | 16,99 € | 1 Stk | 16,99/Stk
+Junge Ente | HKL A. Ohne Innereien. Gekühlt. Ca. 1,7–2,6 kg kg-Preis | 5,49 € | 2,6 kg | 5,49/kg
+Kaffeemaschine Café Gaia HD7544 (Philips) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
+Kaffeevollautomat EA81P0 (Krups) | Details im Prospekt | 229,00 € | 1 Stk | 229,00/Stk
+Kaffeevollautomat EP 8024/00 (Philips) | Details im Prospekt | 219,00 € | 1 Stk | 219,00/Stk
+Kartenspiel Hitster Bayern 1 (Jumbo) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
+Katzenstreu (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Je 6 l Normalpreis: 3.95 | 3,55 € | 6 l | 0,59/l
+Kidney Bohnen (Freshona) | Je 425 ml; Abtropfgewicht: 360 g | 0,55 € | 425 ml | 1,53/kg
+Kinder Country (Ferrero) | Je 376 g. Standardpackung: 211,5 g | 4,89 € | 376 g | 13,01/kg
+Kinder Crispy (Nestlé) | Je 170 g | 2,99 € | 170 g | 17,59/kg
+Kinder Happy Hippo (Ferrero) | Versch. Sorten. Je 103,5 g | 1,99 € | 103,5 g | 19,13/kg
+Kinder Milchschnitte (Ferrero) | oder Pingui Gekühlt. Je 180/196g | 2,39 € | 196 g | 13,28/kg
+Kinder Premium Winter Funktionsstrümpfe (Crivit) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Kinder Schoko-Bons (Ferrero) | Je 200 g | 3,29 € | 200 g | 16,45/kg
+Kinder Schokolade (Ferrero) | oder Yogurette Je 100 g | 1,29 € | 100 g | 12,90/kg
+Kinder Seamless-Funktionsunterwäsche 2 tlg. (Crivit) | Details im Prospekt | 9,99 € | 2 × 1 Stk | 5,00/Stk
+Kinder Winterstiefel (Crivit) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Kinder-Skihose (Crivit Pro) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+KInder-Skijacke (Crivit Pro) | Details im Prospekt | 16,99 € | 1 Stk | 16,99/Stk
 Kinderbuch Shappulus | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Kiwi Gold (Zespri) | Ursprung: Italien Klasse I; Je 4 Stück | 1,99 € | 4 × 1 Stk | 0,50/Stk
-Klapptritt (Parkside) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Kohlenmonoxid Melder FGA-1305 (Smartwares) | Details im Prospekt | 11,99 € | 1 Stk | 11,99/Stk
-Kombi-Puppenwagen-Set Xeo (Bayer Design) | Details im Prospekt | 59,99 € | 1 Stk | 59,99/Stk
-Korean Gesichtsmasken (Abib) | Versch. Sorten. Je 35 g | 2,99 € | 35 g | 85,43/l
-Kreuzlinienlaser mit Stativ PKLL 10 B4 (Parkside) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
-Käse (Milbona) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. 45/48 % Fett i. Tr. Gekühlt. Je 150 g; Normalpreis: 0.99 | 0,88 € | 150 g | 5,87/kg
-Käse für den Ofen (Milbona) | Versch. Sorten. Gekühlt. Je 180 g | 1,99 € | 180 g | 11,06/kg
-Küchenmaschine SKML 600 D2 (SilverCrest) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
-Küchentücher XXL (Floralys) | 2­lagig. Je 512 Blatt, 8 Rollen | 3,99 € | 8 × 1 Stk | 0,50/Stk
-Lachs in Blätterteig (Deluxe) | Versch. Sorten. Tiefgefroren. Je 700 g | 7,99 € | 700 g | 11,41/kg
-Lachsfilet (Deluxe) | ASC Isländisches Versch. Sorten. Tiefgefroren. Je 300 g. | 5,99 € | 300 g | 19,97/kg
-Lachsseite | Norwegische Mit Haut. Aufgetaut. Ca. 1 kg | 13,29 € | 1 kg | 13,29/kg
-Lammfilets (Deluxe) | Vom Merino-Lamm. Gekühlt. Ca. 372 g | 13,39 € | 372 g | 35,99/kg
-LED-Arbeitsstrahler (Parkside) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-LED-Außenstrahler (Livarno Home) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
-LED-Handleuchte (Parkside) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-LED-Strahler mit Powerbank-Funktion PBSL 5000 B2 (Parkside) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Macarons (Deluxe) | in Geschenkbox Versch. Sorten. Gekühlt. Je 126 g | 3,99 € | 126 g | 31,67/kg
-Macarons Tiefkühlt (Deluxe) | Tiefgefroren. Je 36x 13 g | 9,99 € | 13 g | 21,35/kg
-Maler-Set 10tlg. (Parkside) | Details im Prospekt | 9,99 € | 10 × 1 Stk | 1,00/Stk
-Malerkreppband (3M) | Details im Prospekt | 3,99 € | 3 × 1 Stk | 1,33/Stk
-Malervlies (Parkside) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Manueller Fleischwolf (SilverCrest) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Manuka Honig (Deluxe) | Aus Neuseeland. Je 250 g | 16,99 € | 250 g | 67,96/kg
-Men EdP (G.Bellini) | Versch. Sorten. Je 75 ml | 3,75 € | 75 ml | 50,00/l
-Men Feuchtigkeitscreme (Cien) | Versch. Sorten. Je 50 ml | 2,35 € | 50 ml | 4,70/l
-Mini Rolls (Babybel) | Gekühlt. Je 300 g | 4,44 € | 300 g | 14,80/kg
-Mixbecher (TURBO-TWISTER) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Monsieur Cuisine compact SMCC 1100 A1 (SilverCrest) | Details im Prospekt | 199,00 € | 1 Stk | 199,00/Stk
-Mozzarella (Milbona) | Gekühlt. Je 200 g Abtropfgewicht: 125 g | 0,75 € | 200 g | 6,00/kg
-Muffins (Kuchenzauber) | Versch. Sorten. Je 360 g | 1,55 € | 360 g | 4,31/kg
-Multifunktions-Ölspray (WD-40) | Details im Prospekt | 3,99 € | 22,17/l
-Multifunktionsregal (Livarno Home) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Multizerkleinerer (SilverCrest) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Multizerkleinerer  SMZ 260 L5 (SilverCrest) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
-Möbeltransport-Set 14-tlg. (Parkside) | Details im Prospekt | 9,99 € | 14 × 1 Stk | 0,71/Stk
-Nass­ und Trockensauger PWD 25 C4 (Parkside) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
-Nutella (Ferrero) | Je 500 g | 3,99 € | 500 g | 7,98/kg
-Obazda Original (Alpenhain) | Versch. Sorten. Gekühlt. Je 125 g | 1,49 € | 125 g | 11,92/kg
-Octopusarme (Deluxe) | Gewürzt und gegart. Gekühlt. Je 250 g | 8,49 € | 250 g | 33,96/kg
-Oliven und Mediterranes Gemüse (Baresa) | Pikant, in Salzlake. Je 1700 ml; Abtropfgewicht: 900 g | 6,49 € | 1700 ml | 7,21/kg
-Orangen | Ursprung: Spanien Klasse I Je 2 kg | 2,22 € | 2 kg | 1,11/kg
-Original Irische Butter gesalzen (Kerrygold) | Je 250 g | 0,99 € | 250 g | 3,96/kg
-Oscietra Kaviar (Deluxe) | Gekühlt. Je 15 g | 12,99 € | 15 g | 866,00/kg
-Packband-Set 3-teilig (Parkside) | Details im Prospekt | 2,49 € | 3 × 1 Stk | 0,83/Stk
-Paprika Rot-Spitz | HINWEIS: MIT LIDL PLUS APP 1.79 € Ursprung: Ägypten/Türkei/Marokko Klasse I Je 500 g | 1,99 € · App 1,79 | 500 g | 3,98/kg
-Parfum Deodorant (Cien) | Versch. Sorten. Je 200 ml | 1,25 € | 200 ml | 6,25/l
-Parmigiano Reggiano (Milbona) | Über 12 Monate gereift. Gehobelt. Gekühlt. Je 125 g | 2,79 € | 125 g | 22,32/kg
-Pasta (Barilla) | HINWEIS: MIT LIDL PLUS APP 1.35 € je e 1 kg | 1,69 € · App 1,35 | 1 kg | 1,69/kg
-Pasta-Sauce (Barilla) | Versch. Sorten. Je 400 g | 1,79 € | 400 g | 4,47/kg
-Pellkartoffelsalat XXL (Homann) | Gekühlt. Je 1 kg | 2,99 € | 1 kg | 2,99/kg
-Performance Waschsauger (Parkside) | Details im Prospekt | 169,00 € | 1 Stk | 169,00/Stk
-Pesto (Barilla) | Je 190/195/200 g | 1,99 € | 200 g | 10,47/kg
-Piccolinis Salami (Original Wagner) | HINWEIS: MIT LIDL PLUS APP Tiefgefroren. Je 720 g. Normalpreis: 8.99 | 4,99 € | 720 g | 6,93/kg
-Picea-Bäumchen | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Pinsel-Set (Parkside) | Details im Prospekt | 7,99 € | 10 × 1 Stk | 0,80/Stk
-Platzsets (Livarno Home) | Details im Prospekt | 2,69 € | 4 × 1 Stk | 0,67/Stk
-Pom Bär (Funny Frisch) | Versch. Sorten. Je 75 g | 1,19 € | 75 g | 15,87/kg
-Pralinés Erdbeercrème (Milka) | HINWEIS: MIT LIDL PLUS APP 1.39 € Je 114 g | 1,49 € · App 1,39 | 114 g | 13,07/kg
-Premium Prinzessbohnen (Freshona) | Im Speckmantel. Tiefgefroren. Je 360 g | 3,99 € | 360 g | 11,08/kg
-Puppe (Baby Born) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Raclettekäse (Deluxe) | Versch. Sorten Je 200 g | 3,19 € | 200 g | 15,95/kg
-Ratschen-Bit-Set 81-teilig (Parkside) | Details im Prospekt | 12,99 € | 81 × 1 Stk | 0,16/Stk
-Rauchwarnmelder RM520 (Smartwares) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Rehkeule Tiefgefroren (Deluxe) | Ca. 800 g–1,5 kg | 15,99 € | 800 g | 19,99/kg
-Rinder-Minutensteaks (Metzgerfrisch) | HINWEIS: MIT LIDL PLUS APP Vom Jungbullen. Küchenfertig. Je 320 g; Normalpreis: 5.99 | 4,99 € | 320 g | 15,59/kg
-Roastbeef (Deluxe) | Am Stück. Vom irischen Weiderind. Gekühlt. Ca. 799 g–1,2 kg | 19,99 € | 799 g | 25,02/kg
-Saft (Hohes C) | Versch. Sorten. Je 1 l zzgl. 0.25 Pfand | 1,39 € | 1 l | 1,39/l
-Sahnejoghurt (Zott) | Versch. Sorten. Gekühlt. Je 140 g | 0,35 € | 140 g | 2,50/kg
-Salami mit Pistazien (Deluxe) | oder Olivensalami Gekühlt. Je 100 g | 2,49 € | 100 g | 24,90/kg
-Salzvariationen (Deluxe) | Je 136 g | 4,99 € | 136 g | 36,69/kg
-Sauce (Heinz) | Versch. Sorten. Je 220 ml | 1,49 € | 220 ml | 6,77/l
-Saucenbox (Kania) | Mit den Sorten Honig & Senf, Barbecue, Curry, Knob lauch und Cocktailsauce. Je 5x 130 ml | 4,99 € | 130 ml | 7,68/l
-Schlüssel-Aufbewahrungsbox (Abus) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Schmelzkäse (Milbona) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 200 g Normalpreis: 1.49 | 1,19 € | 200 g | 5,95/kg
-Schminkkopf Charlene Super Model (Bayer Design) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Kitchen Tools Elektrischer Dosenöffner (SilverCrest) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
+Kitchen Tools Induktions-Milchaufschäumer SIMAS 550 A1 (SilverCrest) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
+Knusper Kroketten (Harvest Basket) | Tiefgefroren. Je 1.5 kg, Standardpackung: 750 g | 2,49 € | 1,5 kg | 1,66/kg
+Knusprige Kroketten (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel für ausgewachsene Katzen. Versch. Sorten. Je 1 kg; Normalpreis: 2.19 | 1,95 € | 1 kg | 1,95/kg
+Kobe Entrecôte (Deluxe) | Vom japanischen Kobe-Wagyu-Rind. Ca. 100 g | 18,99 € | 100 g | 189,90/kg
+Kommode Hamburg (Livarno Home) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
+Kommode Hamburg (Livarno Home) | Details im Prospekt | 79,99 € | 1 Stk | 79,99/Stk
+Kopfkissen Aloe Vera (Emma) | Details im Prospekt – Preis variiert je nach Größe und Variante | 9,99 € | 1 Stk | 9,99/Stk
+Krakauer (Dulano) | HINWEIS: MIT LIDL PLUS APP oder Knacker Gekühlt. Je 1 kg Normalpreis: 6.49 | 4,99 € | 1 kg | 4,99/kg
+Krustenschinkenbraten (Deluxe) | Versch. Sorten. Gekühlt. Je 120 g | 1,99 € | 120 g | 16,58/kg
+Kräuterbutter Original (Meggle) | Gekühlt. Je 100 g | 1,49 € | 100 g | 14,90/kg
+Käselaugenstange (Lidl Backshop) | Je 3 Stück | 1,18 € | 3 × 1 Stk | 0,39/Stk
+Küchenbrenner (Nola) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Lachsforelle Geräuchert (Fischerstolz) | HINWEIS: MIT LIDL PLUS APP Ausgenommen, küchenfertig. Ca. 642 g Normalpreis: 11.99/kg | 4,99 € | 642 g | 7,77/kg
+Laminiergerät TLG 400 B3 (Tronic) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Lammlachse (Deluxe) | Vom australischen Merino-Lamm. Ca. 243 g | 8,99 € | 243 g | 37,00/kg
+Litschis | lose Ursprung: Madagaskar 100 g | 0,49 € | 100 g | 4,90/kg
+Maiskölbchen (Let‘s Party) | Je 370 ml | 0,99 € | 370 ml | 2,68/l
+Martinigläser 4er (SilverCrest) | Details im Prospekt | 4,99 € | 4 × 1 Stk | 1,25/Stk
+Mascarpone (Milbona) | Gekühlt. Je 500 g. Standardpackung: 250 g | 2,79 € | 500 g | 5,58/kg
+Maultaschen (Bürger) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 300/360 g. Normalpreis: 2.29 | 1,69 € | 360 g | 5,63/kg
+Medjoul Datteln | l Ursprung: Marokko/ Ägypten/ Jordanien Klasse I Je 1 kg | 9,99 € | 1 kg | 9,99/kg
+Meister Torte (Coppenrath & Wiese) | Versch. Sorten. Tiefgefroren. Je 600/605/620/ 640/650/800/1100/ 1200 g | 6,49 € | 1200 g | 10,82/kg
+Messer (Fiskars) | Details im Prospekt – Preis variiert je nach Größe und Variante | 5,99 € | 1 Stk | 5,99/Stk
+Milchaufschäumer SM 3588 (Severin) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
+Mini Cake (Boujee) | Versch. Sorten. Tiefgefroren. Je 110 g | 3,99 € | 110 g | 36,27/kg
+Mini Gourmet Festtagspastete (Max & Mila's World) | Alleinfuttermittel für ausgewachsene Hunde. Versch. Sorten. Je 150 g | 0,49 € | 150 g | 3,27/kg
+Mmmax  Schokolade (Milka) | Versch. Sorten. Je 135/138 g | 1,99 € | 138 g | 14,74/kg
+Momente Mousse (Dr. Oetker) | Versch. Sorten. Gekühlt. Je 100 g | 0,69 € | 100 g | 6,90/kg
+Mulino Bianco Gebäck (Barilla) | Versch. Sorten. Je 200/250 g | 2,22 € | 250 g | 11,10/kg
+Müllermilch (Müller) | HINWEIS: MIT LIDL PLUS APP 0.69 € Versch. Sorten. Gekühlt. Je 400 ml zzgl. 0.25 Pfand | 0,79 € · App 0,69 | 400 ml | 1,98/l
+Naturelle (Volvic) | HINWEIS: MIT LIDL PLUS APP 0.49 € Je 1,5 l zzgl. 0.25 Pfand | 0,59 € · App 0,49 | 1,5 l | 0,39/l
+Nektarinen | Ursprung: Chile/Südafrika Klasse I Je 500 g | 2,29 € | 500 g | 4,58/kg
+Norwegische Lachsseite | Mit Haut. Aufgetaut. Ca. 1 kg 1 kg | 12,99 € | 1 kg | 12,99/kg
+Ofen Raclette (Milbona) | Versch. Sorten. Gekühlt. Je 280 g | 4,49 € | 280 g | 16,04/kg
+Oliven (Baresa) | Ohne Stein. Versch. Sorten. Je 340g; Abtropfgewicht: 160/170 g | 0,99 € | 340 g | 6,19/kg
+Olivenvariationen (Deluxe) | Versch. Sorten. Gekühlt. Je 150 g | 1,79 € | 150 g | 11,93/kg
+Original Französische Käseplatte (Deluxe) | Gekühlt. Je 300 g | 5,99 € | 300 g | 19,97/kg
+Original Käsescheiben XXL (Leerdammer) | HINWEIS: MIT LIDL PLUS APP 2.39 € Je 260/225 g | 2,79 € · App 2,39 | 225 g | 10,73/kg
+Partykranz (Lidl Backshop) | Mit Körnern. Je 375 g | 1,49 € | 375 g | 3,97/kg
+Peanut (m&m's) | Je 363 g | 3,99 € | 363 g | 10,99/kg
+Pepsi Cola (Pepsi) | Koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand | 0,59 € | 1,25 l | 0,47/l
+Pizza-Backformen-Set (SilverCrest) | Details im Prospekt | 9,99 € | 3 × 1 Stk | 3,33/Stk
+Premium 4-Jahreszeiten-Bettdecke Life (Dunlopillo) | Details im Prospekt | 59,99 € | 1 Stk | 59,99/Stk
+Premium Edelstahlbräter (SilverCrest) | Details im Prospekt | 39,99 € | 1 Stk | 39,99/Stk
+Premium Kopfkissen Life (Dunlopillo) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
+Premium Winter-Bettdecke Life (Dunlopillo) | Details im Prospekt – Preis variiert je nach Größe und Variante | 39,99 € | 1 Stk | 39,99/Stk
+Premium-Abtropfgestell-Set (W5) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Premium-Hochleistungsstandmixer SHSM 1400 A1 (SilverCrest) | Details im Prospekt | 79,99 € | 1 Stk | 79,99/Stk
+Premium-Pfanne (SilverCrest) | Details im Prospekt – Preis variiert je nach Größe und Variante | 39,99 € | 1 Stk | 39,99/Stk
+Premium-Topf (SilverCrest) | Details im Prospekt – Preis variiert je nach Größe und Variante | 49,99 € | 1 Stk | 49,99/Stk
+Puten-Fonduefleisch (Metzgerfrisch) | Gekühlt. Je 500 g | 4,49 € | 500 g | 8,98/kg
+Raclette Scheiben (Emmi) | Versch. Sorten. Gekühlt. Je 150 g | 2,99 € | 150 g | 19,93/kg
+Raclette-Grill SRGA 350 C1 (SilverCrest) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
+Raclette-Grill SRGM 1500 C1 (SilverCrest) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Raclette-Käse (Le Rustique) | HINWEIS: MIT LIDL PLUS APP 3.99, Versch. Sorten. In Scheiben. Gekühlt. Je 400/360 g | 4,44 € | 360 g | 11,10/kg
+Raclette-Platte (Deluxe) | Filetsteaks vom Schwein und Rind. Küchenfertig. Je 300 g | 6,49 € | 300 g | 21,63/kg
+Raclettegrill (SilverCrest) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
+Raclettekäse (Milbona) | Classic In Scheiben. Gekühlt. Je 400 g | 3,49 € | 400 g | 8,72/kg
+Rapsöl (Rapsolia) | je 750 ml | 3,49 € | 750 ml | 4,65/l
+Regionaler Kartoffelsalat (Chef Select) | Versch. Sorten. Gekühlt. Je 250 g | 1,29 € | 250 g | 5,16/kg
+Rinder-Fonduefleisch (Metzgerfrisch) | Küchenfertig. Gekühlt. Je 500 g | 6,49 € | 500 g | 12,98/kg
+Roastbeef (Deluxe) | Am Stück. Vom irischen Weiderind. Ca. 800 g–1,2 kg | 19,99 € | 800 g | 24,99/kg
+Rohkostsalate (Chef Select) | Versch. Sorten. Gekühlt. Je 300/400 g | 1,49 € | 400 g | 4,97/kg
+Rollsharp Messerschärfer (Fiskars) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Romatomaten | Ursprung: Spanien/Belgien Klasse I Je 500 g | 0,99 € | 500 g | 1,98/kg
+Saug- und Wischroboter Q7 M5 (Roborock) | Details im Prospekt | 149,00 € | 1 Stk | 149,00/Stk
+Schafkäse (Gazi) | oder Ziegenkäse Mind. 50 % Fett i.Tr. In Salzlake. Gekühlt. Je 750 g; Abtropfgewicht: 400 g | 4,99 € | 750 g | 12,47/kg
+Schinken XXL (Herta) | Hähnchenschinken Versch. Sorten. Gekühlt. Je 140g | 1,99 € | 140 g | 14,21/kg
+Schmetterlingsorchidee | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
+Schoko-Vanille Hörnchen XXL (Bon Gelati) | Tiefgefroren. Je 8x 120 ml | 2,29 € | 120 ml | 2,39/l
+Schokoriegel (Twix) | HINWEIS: MIT LIDL PLUS APP 3.99 € Versch. Sorten Je 500/460 g | 4,44 € · App 3,99 | 460 g | 8,88/kg
 Schottischer Räucherlachs (Deluxe) | In Scheiben. Gekühlt. Je 300 g | 7,99 € | 300 g | 26,63/kg
-Schweinebauch | Mit Schwarte. Ca. 2,05 kg, kg | 3,99 € | 2,05 kg | 3,99/kg
 Schweizer Raclette Platte (Deluxe) | Pfeffer, Paprika und Natur. Gekühlt. Je 300 g | 3,49 € | 300 g | 11,63/kg
-Seidenknödel Vegan (Chef Select) | Gekühlt. Je 500 g | 1,59 € | 500 g | 3,18/kg
-SELECTION Leberpastete (Dulano) | Versch. Sorten. Gekühlt. Je 125 g | 1,79 € | 125 g | 14,32/kg
-Sicherheitskamera Tapo TC72 (TP-Link) | Details im Prospekt | 27,99 € | 1 Stk | 27,99/Stk
-Spa Moments Duschschaum (Cien) | Versch. Sorten. Je 200 ml | 2,45 € | 200 ml | 12,25/l
-Stabmixer-Set SSMS 600 G7 (SilverCrest) | Details im Prospekt | 16,99 € | 1 Stk | 16,99/Stk
-Stabmixer-Set SSMSR 600 A1 (SilverCrest) | Details im Prospekt | 16,99 € | 4 × 1 Stk | 4,25/Stk
-Steckschlüssel-Set (Parkside) | Details im Prospekt | 69,99 € | 216 × 1 Stk | 0,32/Stk
-Steckschlüssel-Satz (Parkside) | Details im Prospekt | 7,99 € | 38 × 1 Stk | 0,21/Stk
-Steirisches Kürbiskernöl (Deluxe) | g.g.A. Aus der Steiermark. Je 250 ml | 4,29 € | 250 ml | 17,16/l
-Stollen (Deluxe) | Versch. Sorten. Je 500 g | 4,99 € | 500 g | 9,98/kg
-Teleskop-Schublade (Livarno Home) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Toffee & Nuts (Mister Choc) | HINWEIS: MIT LIDL PLUS APP Je 125 g. Normalpreis: 1.39 | 1,11 € | 125 g | 8,88/kg
-Tomaten-Mix | HINWEIS: MIT LIDL PLUS APP 1.99 € Ursprung: Spanien/Marokko Klasse I Je 500 g | 2,49 € · App 1,99 | 500 g | 4,98/kg
-Torte (Deluxe) | Versch. Sorten. Je 500 g | 4,49 € | 500 g | 8,98/kg
-Transporthilfe mit Ziehgriff (Parkside) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Treppen-Sackkarre (Parkside) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
-Tête de Moine Rosetten (Deluxe) | Gekühlt. Je 100 g | 3,99 € | 100 g | 39,90/kg
-Türschutzgitter (Safety 1st) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Umzugskarton (Parkside) | Details im Prospekt | 1,99 € | 1 Stk | 1,99/Stk
-Universal-Wandfarbe (Alpina) | Details im Prospekt | 17,99 € | 11 l | 1,64/l
-Vierschlitz-Toaster (SilverCrest) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Wand- und Deckenfarbe (Alpina) | Details im Prospekt | 18,99 € | 2 l | 7,60/l
-Waschsauger PWS 20 F5 (Parkside) | Details im Prospekt | 79,99 € | 1 Stk | 79,99/Stk
+SELECTION Raclette-Speck (Dulano) | oder Tiroler Speck Gekühlt. Je 140 g | 2,79 € | 140 g | 19,93/kg
+Silberzwiebeln (Let‘s Party) | Mixed Pickles Je 300 g | 1,29 € | 300 g | 4,30/kg
+Sitzbank (Livarno Home) | Details im Prospekt – Preis variiert je nach Größe und Variante | 19,99 € | 1 Stk | 19,99/Stk
+Snack (Max & Mila's World) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 200 g Normalpreis: 3.99 | 3,59 € | 200 g | 17,95/kg
+Sonnenmais natursüß (Freshona) | Je 425 ml; Abtropfgewicht: 285 g | 0,79 € | 425 ml | 2,77/kg
+Spiel-Set Jungle Rock Slide (Paw Patrol) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
+Spielfigur (Hasbro) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Spielzelt (Lupilu) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Standmixer HR2041/41 (Philips) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Steckdosenleiste (Tronic) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Steckschlüssel-Set (Parkside) | Details im Prospekt | 39,99 € | 94 × 1 Stk | 0,43/Stk
+Stielkasserolle Kupfer 16 cm (SilverCrest) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
+Tablet V10E LTE 464 (Vale) | Details im Prospekt | 79,99 € | 1 Stk | 79,99/Stk
+Tafelschokolade (Milka) | HINWEIS: MIT LIDL PLUS APP 2.49 € Je 250/275/276/300 g | 2,49 € · App 2,49 | 300 g | 8,30/kg
+Tagesdecke (Livarno Home) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Teebereiter Assam (Bodum) | Details im Prospekt | 11,99 € | 1 Stk | 11,99/Stk
+Teppich (Livarno Home) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Tischgruppe Kira (byLiving) | Details im Prospekt | 279,00 € | 5 × 1 Stk | 55,80/Stk
+Trauben | Dunkle, kernlose Ursprung: Südafrika/ Brasilien/Peru Klasse I Je 500 g | 2,19 € | 500 g | 4,38/kg
+Trinkgenuss (Granini) | Versch. Sorten. Je 1 l zzgl. 0.25 Pfand | 1,69 € | 1 l | 1,69/l
+Veganes (Rügenwalder Mühle) | HINWEIS: MIT LIDL PLUS APP Vegetarisches Sortiment Versch. Sorten. Gekühlt. Je 180/190/ 200 g. Normalpreis: 3.29 | 2,49 € | 200 g | 13,83/kg
+Viennetta Eis (Langnese) | Versch. Sorten. Tiefgefroren. Je 650 ml | 1,69 € | 650 ml | 2,60/l
+Walnüsse | Grenoble, lose Ursprung: Frankreich Klasse I 100 g | 0,79 € | 100 g | 7,90/kg
+Walter Popps Beilagensalat (Popp) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Gekühlt. Je 400 g. Normalpreis: 2.49 | 1,49 € | 400 g | 3,72/kg
+Waschbecken-Unterschrank Corfu (Livarno Home) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Wasserkocher SWKW 3000 A1 (SilverCrest) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Weihnachtssterne Berliner mit Füllung | Je 4 x 78 g | 2,99 € | 78 g | 9,58/kg
+Weihnachtsstrauss | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Zaziki (Apostels) | Gekühlt. Je 500 g | 1,88 € | 500 g | 3,76/kg
+Zitronen | Ursprung: Spanien/Italien Klasse I Je 500 g | 0,99 € | 500 g | 1,98/kg
+
+## Lidl · 22.12.–24.12.
+Bohrlochfülle (Verschlussfix) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Frischebox (STAR BOX) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
 Wasserhahn-Entkalker (KALK BUSTER) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Wasserkocher SWKR 3100 C4 (SilverCrest) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
-Wc Frisch Kraft Aktiv (Henkel) | Versch. Sorten. Je 50 g | 1,00 € | 50 g | 20,00/kg
-Weichkäse (Géramont) | oder BRESSO Weichkäse/ Feine Häppchen Versch. Sorten. Gekühlt. Je 200/ 100/150 g | 2,29 € | 150 g | 15,27/kg
-Weichspüler (Vernel) | Versch. Sorten. Je 1,012 l | 2,29 € | 1,012 l | 2,26/l
-Weihnachts-Fototassen | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Weihnachtsarrangement | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Weihnachtsmix | Details im Prospekt | 12,99 € | 1 kg | 12,99/kg
-Weißkäse in Salzlake (Milbona) | HINWEIS: MIT LIDL PLUS APP 55 % Fett i.Tr. Gekühlt. Je 1 kg Normalpreis: 6.99 | 5,99 € | 1 kg | 5,99/kg
-Weltmeisterbrötchen (Lidl Backshop) | Je 3 Stück; Entspricht -.26/Stk. | 0,78 € | 3 × 1 Stk | 0,26/Stk
-Werkzeugkasten (Parkside) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-White Tiger Garnelen (Deluxe) | ASC Tiefgefroren. Je 800 g Abtropfgewicht: 720 g | 9,99 € | 800 g | 12,49/kg
-Wienerle Croissant (Lidl Backshop) | HINWEIS: MIT LIDL PLUS APP Je 3 Stück Normalpreis: 2.97 | 1,98 € | 3 × 1 Stk | 0,66/Stk
-Wildlachsfilet (Deluxe) | MSC­ Versch. Sorten. Tiefgefroren. Je 700 g | 7,99 € | 700 g | 11,41/kg
-Winterfußsack (Fillikid) | Details im Prospekt | 22,99 € | 1 Stk | 22,99/Stk
-Women EdP (Suddenly) | Versch. Sorten. Je 75 ml | 3,75 € | 75 ml | 50,00/l
-XXL Rinderhackfleisch (Metzgerfrisch) | Je 1 kg | 8,99 € | 1 kg | 8,99/kg
-Zanderfiletportionen (Deluxe) | Mit Haut. Tiefgefroren. Je 500 g Abtropfgewicht: 450 g | 6,99 € | 500 g | 15,53/kg
-Zitruspresse (SilverCrest) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
 
-## Lidl · 14.12.–20.12.
-Doppelzonen-Heißluftfritteuse SHFDD 2600 D1 (SilverCrest) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
+## Lidl · 23.12.–24.12.
+Aufbewahrungskorbset (Livarno Home) | Details im Prospekt | 12,99 € | 3 × 1 Stk | 4,33/Stk
+Backfisch XXL (Nordsee) | oder Matjesfilets XXL Gekühlt. Je 280/310 g | 3,49 € | 310 g | 12,46/kg
+Badematte (Livarno Home) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Barbarie Entenbrustfilet (Deluxe) | Ca. 266–450 g | 3,99 € | 450 g | 15,00/kg
+Batterien Longlife Power (Varta) | Details im Prospekt | 3,79 € | 12 × 1 Stk | 0,32/Stk
+Beistelltisch (Livarno Home) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
+Brezli (Funny Frisch) | order Sticks Je 200/160 g | 1,11 € | 160 g | 5,55/kg
+Butter (Weihenstephan) | Gekühlt. Je 250 g | 0,95 € | 250 g | 3,80/kg
+Celebrations (Mars) | HINWEIS: MIT LIDL PLUS APP 2.22 € Je 173 g | 2,49 € · App 2,22 | 173 g | 14,39/kg
+Chips (Lay's) | Versch. Sorten. Je 150/ 110 g | 0,88 € | 110 g | 5,87/kg
+Cola (Coca-Cola) | oder Fanta/Sprite/ Mezzo Mix Versch. Sorten. Teilweise koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand | 0,79 € | 1,25 l | 0,63/l
+CR2032 Batterien (Varta) | Details im Prospekt | 2,39 € | 4 × 1 Stk | 0,60/Stk
+Damen Pro Tights (Nike) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Duroplast-WC-Sitz (Livarno Home) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Duschbad (Duschdas) | Versch. Sorten. Je 3x 225 ml | 2,79 € | 225 ml | 4,13/l
+Elektrische Zahnbürste Vitality Pro (Oral-B) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
+Erdbeeren | Ursprung: Ägypten/ Griechenland Klasse I Je 250 g | 1,99 € | 250 g | 7,96/kg
+Ergonomisches Multifunktionskissen (Livarno Home) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Faltbarer Premium-Teppich (Livarno Home) | Details im Prospekt – Preis variiert je nach Größe und Variante | 14,99 € | 1 Stk | 14,99/Stk
+Feuerzeug (Nola) | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
+Fish & Chips XXL (Nordsee) | MSC Tiefgefroren. Je 800 g | 5,99 € | 800 g | 7,49/kg
+Frische Kalbs-­Leber (Deluxe) | Je 400 g | 6,79 € | 400 g | 16,97/kg
+Frischkäse (Almette) | Versch. Sorten. Gekühlt. Je 150 g | 1,11 € | 150 g | 7,40/kg
+Frottier-Gästehandtücher (Livarno Home) | Details im Prospekt – Preis variiert je nach Größe und Variante | 3,99 € | 1 Stk | 3,99/Stk
+Haar- und Bartschneider HC 362C (Remington) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Hamburger vom Rind XXL (Metzgerfrisch) | Gewürzt. Je 800 g. Standardpackung: 500 g | 8,49 € | 800 g | 10,61/kg
+Herren Socken 6er Pack (Nike) | Details im Prospekt | 16,99 € | 6 × 1 Stk | 2,83/Stk
+Herren Sweathoodie (Nike) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
+Herren Sweathose (Nike) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Hähnchen-Schnitte Cordon Bleu XXL (Metzgerfrisch) | Je 750 g | 4,99 € | 750 g | 6,65/kg
+Hähnchenschenkel XXL (Metzgerfrisch) | Mit Rückenstück. HKL A. Je 2,5 kg. Standardpackung: 1,1 kg | 8,49 € | 2,5 kg | 3,40/kg
+Ionen-Haartrockner CHTAI 1600 A1 (Cien) | Details im Prospekt | 33,33 € | 1 Stk | 33,33/Stk
+Jersey-Spannbettlaken (Livarno Home) | Details im Prospekt – Preis variiert je nach Größe und Variante | 2,49 € | 1 Stk | 2,49/Stk
+Kinder Bueno (Ferrero) | Je 258 g Standardpackung: 129 g | 4,59 € | 258 g | 17,79/kg
+Kinder Schokoriegel (Ferrero) | oder Duplo Je 420/364 g Standardpackung: 210/182 g | 5,39 € | 364 g | 12,83/kg
+Knuspergarnelen (Nordsee) | Tiefgefroren. Je 200 g | 3,59 € | 200 g | 17,95/kg
+Käsescheiben (Kerrygold) | Irische Versch. Sorten. Gekühlt. Je 120/130 g | 1,59 € | 130 g | 13,25/Stk
+LED-Handbrause (Livarno Home) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+LED-Leuchtpanel (Livarno Home) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
+LED-Tischleuchte (Livarno Lux) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Maronen Esskastanien | lose Ursprung: Portugal/ Griechenland/Italien Klasse I 100 g | 0,79 € | 100 g | 7,90/kg
+Milch Reis (Müller) | Versch. Sorten. Gekühlt. Je 200 g | 0,44 € | 200 g | 2,20/kg
+Nussklasse (Ritter Sport) | HINWEIS: MIT LIDL PLUS APP oder Kakaoklasse Versch. Sorten. Je 100 g Normalpreis: 2.29 | 1,69 € | 100 g | 16,90/kg
+Oral-B Elektrische Zahnbürste Pro Clean (Braun) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Orangen | Ursprung: Spanien/Italien Klasse I Je 2 kg | 1,88 € | 2 kg | 0,94/kg
+Original (Lätta) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 450 g Normalpreis: 2.29 | 1,29 € | 450 g | 2,87/kg
+Petersilie | HINWEIS: MIT LIDL PLUS APP 1.19 Ursprung: Deutschland/ Niederlande Klasse I Je Bund | 1,19 € | 1 kg | 0,92/kg
+Pfannen-Gnocchi (Giovanni Rana) | Versch. Sorten. Gekühlt. Je 280/300 g | 1,99 € | 300 g | 6,63/kg
+Puten ­Brustfilet (Metzgerfrisch) | Teilstück. Je 1 kg | 7,99 € | 1 kg | 7,99/kg
+QLED-Mini-LED-Smart-TV 55M79N (Chiq) | Details im Prospekt | 299,00 € | 1 Stk | 299,00/Stk
+Regal (Livarno Home) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Ristorante Pizza (Dr. Oetker) | HINWEIS: MIT LIDL PLUS APP 3.79 € Versch. Sorten. Tiefgefroren. Je 640/820/530 g | 3,99 € · App 3,79 | 530 g | 6,23/kg
+Sahne-Heringsfilets XXL (Nadler) | Versch. Sorten. Gekühlt. Je 500 g | 2,79 € | 500 g | 5,58/kg
+Scheiben (Géramont) | Gekühlt. Je 350 g | 4,44 € | 350 g | 12,69/kg
+Schlagsahne (Milbona) | HINWEIS: MIT LIDL PLUS APP Mind. 30 % Fett. Gekühlt. Je 200 g Normalpreis: 0.89 | 0,69 € | 200 g | 3,45/kg
+Schmutzfangmatte (Livarno Home) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Schweine-Nackenbraten (Metzgerfrisch) | Ohne Knochen. Ca. 1 kg | 4,99 € | 1 kg | 4,99/kg
+Schweineschnitzel XXL (Metzgerfrisch) | Je 800 g. Standardpackung: 600 g | 4,99 € | 800 g | 6,24/kg
+Sitzpouf (Livarno Home) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Smoothies (True Fruits) | Versch. Sorten. Gekühlt. Je 0,75 l | 3,49 € | 0,75 l | 4,65/l
+Soundbox (Mebus) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Spiegelfliesen-Set (Livarno Home) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Stapelbares Schmucktablett (CIEN BEAUTY) | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
+Streichzart (Meggle) | Versch. Sorten. Gekühlt. Je 400 g | 2,29 € | 400 g | 5,72/kg
+Thunfischfilets (Nixe) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 185/195 g Abtropfgewicht (Sorte Thunfischfilets im eigenen Saft): 150 g N… | 0,99 € | 195 g | 5,08/kg
+Tuc Bake Rolls (LU) | Versch. Sorten. Je 150g | 1,49 € | 150 g | 9,93/kg
+Wackelpudding (Müller) | oder Doppel Decker Versch. Sorten. Gekühlt. Je 500 g | 0,99 € | 500 g | 1,98/kg
+Wandregal (Livarno Living) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+WC Frisch Kraft-Aktiv Duftspüler XXL (Henkel) | Je 6x 50 g | 6,99 € | 50 g | 23,30/kg
+White Tiger Garnelen XXL (Fischerstolz) | ASC. Je 600 g | 7,99 € | 600 g | 13,32/kg
+Wintertee (Meßmer) | Versch. Sorten. Je 20x 2,75/20x 2,25/ 20x 2 g | 1,49 € | 2 g | 37,25/kg
+Wäscheparfüm XXL (Lenor) | Versch. Sorten. Je 735 g | 11,99 € | 735 g | 16,31/kg
+Ziegenkäse (Der grüne Altenburger) | Versch. Sorten. Gekühlt. Je 90/100/150 g | 2,39 € | 150 g | 15,93/kg
 
-## Lidl · 17.12.–19.12.
-Acrylfarben (Crelando) | Details im Prospekt | 2,99 € | 4,98/l
-Activia Ballaststoffe XXL (Danone) | Gekühlt. Je 8x 115 g; Standardpackung: 4x 115 g | 2,99 € | 115 g | 3,25/kg
-Alaska Seelachsfilets Nach Fish-&-Chips-Art | Je 400 g | 3,99 € | 400 g | 9,97/kg
-Aquarell-Filzstifte (Crelando) | Details im Prospekt | 1,99 € | 6 × 1 Stk | 0,33/Stk
-Bademantel (Livarno Home) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
-Badteppich (Livarno Home) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Beauty LED-Kosmetikspiegel (Cien) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Beauty Multi-Haarstyler CBMA 1500 A1 (Cien) | Details im Prospekt | 49,99 € | 1 Stk | 49,99/Stk
-Bio Mandarinen | HINWEIS: MIT LIDL PLUS APP 1.99 € Clementinen Ursprung: Spanien/Italien Klasse I Je 750 g | 2,29 € · App 1,99 | 750 g | 3,05/kg
-Bruschetta (Krambals) | Versch. Sorten. Je 70 g | 0,99 € | 70 g | 14,14/kg
-Cookies Vegan (Sondey) | HINWEIS: MIT LIDL PLUS APP Je 225 g. Normalpreis: 1.49 | 1,19 € | 225 g | 5,29/kg
-Damen Hausschuhe (Esmara) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Damen Oversize Hoodie | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Damen Plüschjumpsuit (Esmara) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Damen Socken 5 Paar (Esmara) | Details im Prospekt | 3,59 € | 5 × 1 Stk | 0,72/Stk
-Damen Thermo-Plüschleggings (Esmara) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Damen Thermostrumpfhose (Esmara) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Eisbecher (Ben & Jerry's) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Tiefgefroren. Je 465 ml. Normalpreis: 6.99 | 3,99 € | 465 ml | 8,58/l
-Entwirrbürste (Tangle Teezer) | Details im Prospekt | 8,99 € | 1 l | 8,99/l
-Erwachsenen Malbuch | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Fix (Maggi) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 30/33/36/ 39/41/48 g. Normalpreis: 1.09 | 0,49 € | 48 g | 16,33/kg
-Foto-/ Bastelkalender 2027 (Crelando) | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
-Frottierware (Livarno Home) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Galiamelone | Ursprung: Brasilien Klasse I kg | 2,19 € | 1 kg | 2,19/kg
-Ganzes Kaninchen (Olivia) | Mit Leber. Ca. 1,2 kg kg | 10,99 € | 1,2 kg | 10,99/kg
-Gravierstift 5-teilig (Crelando) | Details im Prospekt | 4,99 € | 5 × 1 Stk | 1,00/Stk
-Haarklammer (Invisibobble) | Details im Prospekt | 4,99 € | 4 × 1 Stk | 1,25/Stk
-Hanuta Minis (Ferrero) | Je 220 g | 3,29 € | 220 g | 14,95/kg
-Hyazinthe im Glas | Details im Prospekt | 1,99 € | 1 Stk | 1,99/Stk
-Ice Cream Bites (Boujee) | Versch. Sorten. Tiefgefroren. Je 140 ml | 2,99 € | 140 ml | 21,36/l
-Intense-Chips (Funny Frisch) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 110 g. Normalpreis: 1.99 | 1,19 € | 110 g | 10,82/kg
-Kalbs Kotelett (Deluxe) | Aus dem Rücken. Gekühlt. Ca. 243 g | 5,59 € | 243 g | 23,00/kg
-Kinder Krasser Rucksack (Dikka) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-kinder Supercoole Hausschuhe (Dikka) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Kinder Supercoole Jogginghose (Dikka) | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Kinder Supercooler Pyjama (Dikka) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Kinder Supercooles Sweatshirt (Dikka) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Klemmbaustein-Set DIKKA-Konzert (Dikka) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Kreativ-Set (Lena) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Käse (Philadelphia) | Versch. Sorten. Gekühlt Je 150/175/195 g | 0,85 € | 195 g | 5,67/kg
-Käsescheiben XXL (Grünländer) | Versch. Sorten. Gekühlt. Je 210/240 g. Standardpackung: 156 g | 2,99 € | 240 g | 14,24/kg
-Laubsägen-Bastel-Set (Crelando) | Details im Prospekt | 9,99 € | 22 × 1 Stk | 0,45/Stk
-LED-Badleuchte (Livarno Home) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-LED-Lightpad (Crelando) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Leinwandset (Crelando) | Details im Prospekt | 3,49 € | 1 Stk | 3,49/Stk
-Magnum (Langnese) | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Tiefgefroren. Je 580/600 ml. Normalpreis: 5.49 | 2,99 € | 600 ml | 5,16/l
-Maishähnchenkeulen (Deluxe) | HKL A. Mit Rückenstück. Gekühlt. Je 2,5 kg | 8,99 € | 2,5 kg | 3,60/kg
-Mal- und Zeichenzubehör (Marabu Creabox) | Details im Prospekt | 4,99 € | 10 × 1 Stk | 0,50/Stk
-Malkoffer (Crelando) | Details im Prospekt | 39,99 € | 166 × 1 Stk | 0,24/Stk
-Maniküre-Pediküre (CIEN BEAUTY) | Details im Prospekt | 3,99 € | 3 × 1 Stk | 1,33/Stk
-Maxi Waffeln (Loacker) | Versch. Sorten. Je 167,5 g | 1,89 € | 167,5 g | 11,25/kg
-Mega Monte (Zott) | Gekühlt. Je 400 g | 1,49 € | 400 g | 3,72/kg
-Men Frottee-Pyjama (Esmara) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Mini-Würstchen XXL Pack (Ferdi Fuchs) | Versch. Sorten. Gekühlt. Je 250 g. Standardpackung: 100 g | 2,19 € | 250 g | 8,76/kg
-Mixed Minis (Mars) | HINWEIS: MIT LIDL PLUS APP Je 400 g, 20 Stück. Normalpreis: 4.99 | 3,99 € | 400 g | 9,97/kg
-Nesquik Original XXL (Nestlé) | Je 1 kg | 5,49 € | 1 kg | 5,49/kg
-Nischen-Hochschrank (Livarno Home) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
-Pasta (Giovanni Rana) | Versch. Sorten. Gekühlt. Je 500 g | 3,99 € | 500 g | 7,98/kg
-Peanut Partybeutel (m&m's) | Je 800 g | 7,99 € | 800 g | 9,99/kg
-Permanentmarker (Crelando) | Details im Prospekt | 2,69 € | 24 × 1 Stk | 0,11/Stk
-Personenwaage (CIEN BEAUTY) | Details im Prospekt | 4,49 € | 1 Stk | 4,49/Stk
-Pilates-Reformer (Crivit) | Details im Prospekt | 129,00 € | 1 Stk | 129,00/Stk
-Pommersche Leberwurst (Rügenwalder Mühle) | HINWEIS: MIT LIDL PLUS APP oder Teewurst Versch. Sorten. Gekühlt. Je 125 g. Normalpreis: 2.69 | 1,49 € | 125 g | 11,92/kg
-Puten-Ministeaks XXL (Metzgerfrisch) | Je 800 g Standardpackung: 400 g | 6,99 € | 800 g | 8,74/kg
-Raumklimastation mit Warnfunktion (Livarno Home) | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
-Reines  Rapsöl (Vita D'or) | HINWEIS: MIT LIDL PLUS APP Abgabe nur in haushaltsüblichen Mengen. Je 1 l Normalpreis: 1.69 | 1,35 € | 1 l | 1,35/l
-Rinder-Cevapcici XXL (Metzgerfrisch) | Je 800 g | 8,99 € | 800 g | 11,24/kg
-Rote Paprika | lose Ursprung: Spanien/ Ägypten/Marokko Klasse I kg | 2,99 € | 1 kg | 2,99/kg
-Schmetterlingsorchidee | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Schokobonbons (Maltesers) | Je 158 g | 2,49 € | 158 g | 15,76/kg
-Schweine Koteletts XXL (Metzgerfrisch) | JE kg | 5,49 € | 1 kg | 5,49/kg
-Smarties (Nestlé) | oder Lion/ KitKat XXL Je 302,4/350/378 g, 18er-Pack | 3,99 € | 378 g | 10,56/kg
-Strauchtomaten | lose Ursprung: Spanien/ Niederlande/ Türkei Klasse I kg | 1,99 € | 1 kg | 1,99/kg
-Topfrose | Details im Prospekt | 2,29 € | 1 Stk | 2,29/Stk
-Unsere Goldstücke (Coppenrath & Wiese) | Versch. Sorten. Tiefgefroren. Je 450/300/540 g | 1,11 € | 540 g | 2,47/kg
-Weihnachtssternbusch | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Window-Color-Set (Crelando) | Details im Prospekt | 6,99 € | 15 × 1 Stk | 0,47/Stk
-XXL Actimel Drink (Danone) | HINWEIS: MIT LIDL PLUS APP 2.99 € Versch. Sorten. Gekühlt. Je 12x 100 g. Standardpackung: 8x 100 g | 3,33 € · App 2,99 | 100 g | 2,77/kg
-Überkopfbrause-Set (Livarno Home) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+## PENNY · 21.12.–24.12.
+Ablagefach | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+AERO 360° Luftentfeuchter Nachfülltabs (Pattex) | Details im Prospekt | 6,99 € | 7,77/kg
+Amaryllis Bund | Details im Prospekt | 2,49 € | 1 Stk | 2,49/Stk
+Antipasto misto (Best Moments) | Spezialitäten aus der EmiliaRomagna, je 120 g | 2,49 € | 120 g | 20,75/kg
+Aufbewahrungskorb | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Aufschnitt Buffet (Mühlenhof) | HINWEIS: MIT PENNY APP 1.29 € je 150 g | 1,89 € · App 1,29 | 150 g | 12,60/kg
+Avocado (Marktliebe) | HINWEIS: MIT PENNY APP 0.69 € angereift Kl. I, je Stück | 0,79 € · App 0,69 | 1 Stk | 0,79/Stk
+Bella Crema Kaffee (Melitta) | HINWEIS: MIT PENNY APP 11.11 € Versch. Sorten, ganze Bohnen, je 1.000 g | 11,99 € · App 11,11 | 1,000 g | 11,99/kg
+Bio Ahornsirup (Naturgut) | HINWEIS: MIT PENNY APP Grad A, je 250 ml ohne PENNY App 3.75 | 3,29 € | 250 ml | 13,16/l
+Bio Apfelessig (Naturgut) | HINWEIS: MIT PENNY APP Naturtrüb, je 750 ml ohne PENNY App 1.75 | 1,39 € | 750 ml | 1,85/l
+Bio Basis-Müsli (Naturgut) | je 750 g | 1,69 € | 750 g | 2,25/kg
+Bio Brühe (Naturgut) | Versch. Sorten, je 140 g | 1,39 € | 140 g | 9,93/kg
+Bio Buttergemüse (Naturgut) | je 300 g | 1,49 € | 300 g | 4,97/kg
+Bio Edel-Vollmilch-Schokolade (Naturgut) | je 100 g | 1,65 € | 100 g | 16,50/kg
+Bio Frischkäse (Naturgut) | je 175 g | 1,39 € | 175 g | 7,94/kg
+Bio Garnelen (Naturgut) | Original, je 225 g oder Black Tiger, je 180 g | 4,29 € | 225 g | 19,07/kg
+Bio Gemüsepfanne (Naturgut) | Versch. Sorten, je 600 g | 2,49 € | 600 g | 4,15/kg
+Bio Haferriegel vegan (Naturgut) | HINWEIS: MIT PENNY APP Versch. Sorten, je 3 x 35 g ohne PENNY App 1.89 | 1,29 € | 35 g | 12,29/kg
+Bio Hirtenkäse (Naturgut) | Aus Kuhmilch, je 200 g | 2,19 € | 200 g | 10,95/kg
+Bio Joghurt (Naturgut) | Versch. Sorten, je 400 g | 1,39 € | 400 g | 3,47/kg
+Bio Käsescheiben (Naturgut) | HINWEIS: MIT PENNY APP Versch. Sorten, je 200 g ohne PENNY App 1.99 | 1,79 € | 200 g | 8,95/kg
+Bio Leberwurst (Naturgut) | Fein, je 125 g | 1,29 € | 125 g | 10,32/kg
+Bio Olivenöl (Naturgut) | HINWEIS: MIT PENNY APP je 750 ml ohne PENNY App 6.95 | 5,99 € | 750 ml | 7,99/l
+Bio Passierte Tomaten (Naturgut) | je 500 g | 0,69 € | 500 g | 1,38/kg
+Bio Pasta-Sauce vegan (Naturgut) | Versch. Sorten, je 325 ml | 1,25 € | 325 ml | 3,85/l
+Bio Rote Bete Vegan (Naturgut) | je 330 g, Abtropfgewicht = 220 g oder Bio Sellerie-Salat je 330 g, Abtropfgewicht = 190 g | 1,09 € | 330 g | 4,95/kg
+Bio Schweizer Edel-Bitter (Naturgut) | je 100 g | 1,65 € | 100 g | 16,50/kg
+Bio Sonnenmais (Naturgut) | Natursüß, je 330 g, Abtropfgewicht = 285 g | 0,99 € | 330 g | 3,47/kg
+Bio Spaghetti (Naturgut) | Versch. Sorten, je 500 g | 0,85 € | 500 g | 1,70/kg
+Bio Steinofen Pizza (Naturgut) | HINWEIS: MIT PENNY APP Spinat-Feta, je 340 g ohne Penny App 2.99 | 2,49 € | 340 g | 7,32/kg
+Bio Zitronenschale (Naturgut) | HINWEIS: MIT PENNY APP je 10 g ohne PENNY App 0.95 | 0,69 € | 10 g | 69,00/kg
+Bio-Alpenbutter (Berchtesgadener Land) | Mild gesäuert, je 250 g | 2,69 € | 250 g | 10,76/kg
+Bio-Apfelmark (Naturgut) | HINWEIS: MIT PENNY APP je 700 g ohne PENNY App 1.35 | 1,19 € | 700 g | 1,70/kg
+Bio-Apfelrotkohl (Naturgut) | je 750 g | 2,69 € | 750 g | 3,59/kg
+Bio-Blütenhonig (Naturgut) | deutscher Cremig, je 250 g | 3,99 € | 250 g | 15,96/kg
+Bio-Putenbrustfilet (Naturgut) | Gepökelt, gegart, geräuchert, je 80 g | 1,99 € | 80 g | 24,88/kg
+Bodenstaubsauger PC-BS 3141 (ProfiCare) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Brühen (Knorr) | mit Rind je 16,5 l oder Hühner Brühe je 13,2 l | 2,99 € | 16,5 l | 0,18/l
+Bunte Vielfalt (Ritter Sport) | HINWEIS: MIT PENNY APP 0.88 € Versch. Sorten, je 100 g | 0,99 € · App 0,88 | 100 g | 9,90/kg
+Buttercroissant (Bäckerkrönung) | je 3 Stück Einzelpreis je Stück 0.49 | 1,00 € | 3 × 1 Stk | 0,33/Stk
+Buttermilch Quark High Protein (Milram) | je 250 g | 0,99 € | 250 g | 3,96/kg
+Camembert (Best Moments) | Französischer je 250 g | 2,69 € | 250 g | 10,76/kg
+Cerealien Nesquik XXL (Nestlé) | je 1.000 g oder Lion, je 1.050 g | 5,99 € | 1,000 g | 5,99/kg
+Cherry-Romatomaten | Kl. I, je 250-g-Schale | 0,75 € | 250 g | 3,00/kg
+Chips (Lay's) | HINWEIS: MIT PENNY APP 0.99 € Versch. Sorten, je 150 g oder Doritos Tortillas Versch. Sorten, je 110 g | 1,11 € · App 0,99 | 150 g | 7,40/kg
+Classic Kaffee (Dallmayr) | Versch. Sorten, gemahlen, je 500 g | 4,88 € | 500 g | 9,76/kg
+Clementinen (Best Moments) | mit Blatt Kl. I, je 750-g-Packung | 1,99 € | 750 g | 2,65/kg
+Comtesse Marie-Louise (Gruet) | HINWEIS: MIT PENNY APP 15.99 € Brut Tradition, je 0,75 l | 17,99 € · App 15,99 | 0,75 l | 23,99/l
+Cracker (Tuc) | Versch. Sorten, je 100 g | 0,99 € | 100 g | 9,90/kg
+Cremedusche (Tesori d’Oriente) | ab 1.99 In Geschenkverpackung, je 3 x 75 ml 5.99 Badekugel Versch. Sorten, je 100 g 1.99 | 5,99 € | 75 ml | 26,62/l
+Cremeseife Nachfüller (Frosch) | HINWEIS: MIT PENNY APP Aloe vera, je 500 ml oder Dusche Winterbeere, je 300 ml ohne Penny App 1.89 je 500 ml je 300 ml | 1,69 € | 500 ml | 3,38/l
+Cremissimo Baileys (Langnese) | je 825 ml | 1,49 € | 825 ml | 1,81/l
+Culinesse XXL Vegan (Rama) | Classic, je 700 ml | 1,99 € | 700 ml | 2,84/l
+Damen-Boots (Mexx) | Details im Prospekt | 16,99 € | 1 Stk | 16,99/Stk
+Delikatess Saucen (Maggi) | Versch. Sorten, je 2 x 275 ml | 0,89 € | 275 ml | 1,62/kg
+Delikatess Schinkenfleischwurst XXL (Mühlenhof) | je 780 g | 2,99 € | 780 g | 3,83/kg
+Delikatess Wiener Würstchen XXL (Mühlenhof) | je 1.000 g | 4,99 € | 1,000 g | 4,99/kg
+Delikatess-Bacon XXL (Mühlenhof) | HINWEIS: MIT PENNY APP 1.99 € je 250 g | 2,49 € · App 1,99 | 250 g | 9,96/kg
+Deospray (Bruno Banani) | ab 2.79 Versch. Sorten, je 150 ml 2.79 EdT Versch. Sorten, je 30 ml 9.99 | 2,79 € | 150 ml | 18,60/l
+Die frische Schlagsahne (Bärenmarke) | je 500 g | 1,99 € | 500 g | 3,98/kg
+Duroplast-WC-Sitz | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Dusch-Badewannenmatte | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Duschzubehör (Home Ideas Living) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Edelmarzipanfigur (Odenwälder Marzipan) | Glücksfigur in versch. Ausführungen, je 50 g | 1,99 € | 50 g | 39,80/kg
+Edelstahl-Einsatz für Heißluftfritteuse (Home Ideas Cooking) | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
+Eierspätzle (Penny Ready) | HINWEIS: MIT PENNY APP 1.49 € je 500 g | 1,69 € · App 1,49 | 500 g | 3,38/kg
+Entenbrust-Aufschnitt (Stockmeyer) | je 80 g oder Schweinefilet, je 100 g | 1,79 € | 80 g | 22,38/kg
+Erdnüsse (Ültje) | Versch. Sorten, je 180 g oder Kessel Nüsse Paprika, je 150 g | 1,69 € | 180 g | 9,39/kg
+Extra (Kerrygold) | Versch. Sorten oder Butter je 250 g | 0,99 € | 250 g | 3,96/kg
+Family Cappuccino (Krüger) | Bohnen, versch. Sorten, je 500 g | 2,79 € | 500 g | 5,58/kg
+Farmers Origins Kaffeekapseln (Nescafé) | Versch. Sorten, je 44 g | 2,49 € | 44 g | 56,59/kg
+Festtagspute (Best Moments) | Haltungsform 2, versch. Gewichte, je kg | 6,99 € | 1 kg | 6,99/kg
+Festtagstorten (Coppenrath & Wiese) | Unsere Klassiker, je 780 g oder Bunte Sahne Platte Auslese, je 800 g | 7,99 € | 780 g | 10,24/kg
+Festtagstorten (Coppenrath & Wiese) | Unsere Klassiker, je 780 g oder Bunte Sahneplatte Auslese, je 800 g | 7,99 € | 780 g | 10,24/kg
+Feuchte Reinigungstücher (Poliboy) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Finesse Aufschnitt (Herta) | HINWEIS: MIT PENNY APP 1.19 € Versch. Sorten, je 100 g | 1,29 € · App 1,19 | 100 g | 12,90/kg
+Fix & Frisch (Maggi) | Entenbrust à l’Orange, je 36 g oder Wildgulasch, je 46 g | 0,39 € | 36 g | 10,83/kg
+Flammlachs (Best Moments) | Versch. Sorten, je 125 g | 3,99 € | 125 g | 31,92/kg
+Fleischgericht (Gutes aus der Eifel) | Versch. Sorten, je 500 g | 2,99 € | 500 g | 5,98/kg
+Food Processor 27111-56 (Russell Hobbs) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
+Frische Bergbauern Milch (Berchtesgadener Land) | 1,5% oder 3,5% Fett, je 1 l | 1,11 € | 1 l | 1,11/l
+Frische Junge bayerische Ente | Ganz, frisch, versch. Gewichte, je kg Ca. 2 kg | 5,55 € | 2 kg | 5,55/kg
+Frischer Pizzateig XXL (Henglein) | ab 1.49 je 550 g 1.49 oder Frischer Pizzateig je 350 g 1.79 | 1,49 € | 550 g | 2,71/kg
+Frisches Maishähnchenbrustfilet (Best Moments) | Im Frischfleischregal, versch. Gewichte, z. B. 300 g | 3,99 € | 300 g | 13,30/kg
+Frischkäsezubereitung (Philadelphia) | HINWEIS: MIT PENNY APP 0.88 € Versch. Sorten, je 195 g | 0,99 € · App 0,88 | 195 g | 5,08/kg
+Fruchtaufstrich Samt (Schwartau) | Maxi Erdbeere, je 465 g oder Extra Maxi Konfitüre Erdbeere, je 600 g Maxi-Glas | 2,99 € | 465 g | 6,43/kg
+Fruchtgummi (Haribo) | Versch. Sorten, je 875 g | 3,49 € | 875 g | 3,99/kg
+Fruchtjoghurt (Bauer) | HINWEIS: MIT PENNY APP 0.44 € Versch. Sorten, je 250 g | 0,49 € · App 0,44 | 250 g | 1,96/kg
+Fruit-Creation (SNACC) | Versch. Sorten, je 90 g | 3,99 € | 90 g | 44,33/kg
+Frühstücks Aufschnitt (Wiesbauer) | je 150 g | 1,49 € | 150 g | 9,93/kg
+Funkwetterstation (ADE) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
+Ganze Bohnen (Käfer Kaffee) | HINWEIS: MIT PENNY APP 9.79 € Versch. Sorten, je 1.000 g Aus Bayern | 10,99 € · App 9,79 | 1,000 g | 10,99/kg
+Genuss Pur Teigwaren (3 Glocken) | Zu 100% aus Hartweizen, versch. Sorten, je 1.000 g | 1,99 € | 1,000 g | 1,99/kg
+Getrocknete Bio Tomaten (Naturgut) | HINWEIS: MIT PENNY APP je 180 g ohne Penny App 2.55 | 1,79 € | 180 g | 9,94/kg
+Gewürzketchup (Hela) | Versch. Sorten, je 800 ml | 1,89 € | 800 ml | 2,36/l
+Gewürzquark (Milram) | Versch. Sorten, je 185 g | 0,99 € | 185 g | 5,35/kg
+Glücksschwein (Günthart) | oder Glückspralinentaler je 24 g | 1,99 € | 24 g | 82,92/kg
+Gold (Nescafé) | HINWEIS: MIT PENNY APP 5.99 € Versch. Sorten, je 200 g | 6,66 € · App 5,99 | 200 g | 33,30/kg
+Gouda XXL (Lindenhof) | Scheiben, je 1.000 g | 5,55 € | 1,000 g | 5,55/kg
+Gourmet-Schinken (Best Moments) | Versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
+Grand Dessert (Ehrmann) | Versch. Sorten, je 190 g | 0,44 € | 190 g | 2,32/kg
+Handdampfreiniger 19413 (LICHTERBLITZ) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
+Handmixer 27151-56 (Russell Hobbs) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Happy Day Säfte (Rauch) | Versch. Sorten, je 1 l | 1,99 € | 1 l | 1,99/l
+Herren-Rasierer PC-HR3140 (ProfiCare) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Hof Raclette Block (Hof-Milch) | je 250g | 3,33 € | 250 g | 13,32/kg
+Hähnchen Schenkel (Sprehe) | Mit Rückenstück, HKL A, je 1.000 g | 3,29 € | 1,000 g | 3,29/kg
+Hähnchen Schenkel XXL (Mühlenhof) | Haltungsform 2, je 2.000-g-Packung | 6,99 € | 2,000 g | 3,50/kg
+Hähnchen-Innenbrustfilets XXL (Mühlenhof) | Haltungsform 2, je 800-g-Packung | 6,99 € | 800 g | 8,74/kg
+Hähnchen-Minutenschnitzel (Grill Party) | Mariniert, Barbecue, Haltungsform 2, je 400-g-Packung | 3,99 € | 400 g | 9,97/kg
+Hähnchen-Wiener (Kupfer) | je 800 g Aus Bayern | 6,49 € | 800 g | 8,11/kg
+Irish Cream Cakes (Baileys) | je 195 g | 1,99 € | 195 g | 10,21/kg
+Isoliertrinkflasche | Details im Prospekt – Preis variiert je nach Größe und Variante | 6,99 € | 1 Stk | 6,99/Stk
+Kaffeepads (Senseo) | Versch. Sorten, je 111 g | 2,22 € | 111 g | 20,00/kg
+Kaffeevollautomat EP0820/00 (Philips) | Details im Prospekt | 199,00 € | 1 Stk | 199,00/Stk
+Kakao Drink (Milprima) | Zzgl. 0.25 Pfand, je 1 l | 1,69 € | 1 l | 1,69/l
+Kalbsgeschnetzeltes (Best Moments) | Haltungsform 2, je 400-g-Packung | 6,99 € | 400 g | 17,47/kg
+Kasseler-Minutensteaks (Mühlenhof) | HINWEIS: MIT PENNY APP 2.99 € Aus dem mageren Schweine-Rücken, Haltungsform 2, je 400-g-Packung | 3,29 € · App 2,99 | 400 g | 8,22/kg
+Kehrbesen Spin Pro (CleverClean) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Keksteig zum Naschen (Cookie Bros) | Chocolate Chip, je 160 g oder Chocolate Brownie, je 150 g | 2,88 € | 160 g | 18,00/kg
+Kinder Bueno White (Ferrero) | je 10 x 19,5 g oder classic, je 10 x 21,5 g | 2,99 € | 19,5 g | 14,95/kg
+Kinder Riesen-Überraschungsei (Ferrero) | Harry Potter, je 220 g | 9,99 € | 220 g | 45,41/kg
+Kinder Schoko-Bons XXL (Ferrero) | je 500 g | 4,99 € | 500 g | 9,98/kg
+Kiwi Gold | Kl. I, 3-Stück-Schale | 0,99 € | 3 × 1 Stk | 0,33/Stk
+Knax Die Riesen Gewürzgurken XXL (Hengstenberg) | je 1.550 g, Abtropfgewicht = 850 g Aus Baden-Württemberg | 2,99 € | 1,550 g | 3,52/kg
+Kochgeschirr Neutrals (Progress) | Details im Prospekt – Preis variiert je nach Größe und Variante | 7,99 € | 1 Stk | 7,99/Stk
+Konfitüre (Chivers) | Versch. Sorten, je 320 g | 2,99 € | 320 g | 9,34/kg
+Kräuter-Butter (Meggle) | Versch. Sorten, je 5 x 20 g | 1,49 € | 20 g | 14,90/kg
+Krönung (Jacobs) | HINWEIS: MIT PENNY APP 4.49 € Gemahlen, versch. Sorten, je 500 g | 4,99 € · App 4,49 | 500 g | 9,98/kg
+Käsescheiben (Géramont) | Sahnig-mild, je 150 g oder Weichkäse Versch. Sorten, je 200 g | 2,22 € | 150 g | 14,80/kg
+Käsescheiben (Meggle) | Emmental, je 125 g oder mild & nussig, je 150 g | 1,39 € | 125 g | 11,12/kg
+Käsescheiben (Grünländer) | HINWEIS: MIT PENNY APP 1.77 € Versch. Sorten, je 156 g | 1,99 € · App 1,77 | 156 g | 12,76/kg
+Köttbullar XXL (Vossko) | je 840 g | 6,79 € | 840 g | 8,08/kg
+Küchenregal | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+La Mia Familia (Dr. Oetker) | Vier Käse, je 480 g oder La Mia Grande Salame piccante, je 380 g | 3,29 € | 480 g | 6,85/kg
+Lachscarpaccio (Best Moments) | je 124,5 g | 3,99 € | 124,5 g | 31,92/kg
+Lachsfilet (Berida) | Mit Haut, je 300 g | 4,49 € | 300 g | 14,97/kg
+Leckermäulchen Milch-Quark (Frischli) | Versch. Sorten, je 150 g | 0,69 € | 150 g | 4,60/kg
+Leichter Genuss Frisches Rinder-Hackfleisch (Mühlenhof) | HINWEIS: MIT PENNY APP 5% Fett, je 400-g-Packung ohne PENNY App 5.49 | 4,99 € | 400 g | 12,47/kg
+Limonade (Sprite) | HINWEIS: MIT PENNY APP 0.85 € Coca-cola, Fanta Oder Mezzo Mix Erfrischungsgetränk, versch. Sorten, tw. koffeinhaltig, z… | 0,99 € · App 0,85 | 1,25 l | 0,79/l
+Limonaden (Pepsi) | oder Schwip Schwap Erfrischungsgetränk, koffeinhaltig, versch. Sorten, zzgl. 0.25 Pfand, je 1,75 l | 1,19 € | 1,75 l | 0,68/l
+Luftentfeuchter AERO 360° Badgerät (Pattex) | Details im Prospekt | 11,99 € | 1 Stk | 11,99/Stk
+Ländertee (Meßmer) | Hygge-Style Chocolate, je 35 g oder Französische Pflaume, je 45 g | 1,59 € | 35 g | 45,43/kg
+Maoam Kracher (Haribo) | Versch. Sorten, je 200 g | 1,09 € | 200 g | 5,45/kg
+Margarine (Becel) | Versch. Sorten, je 225 g | 1,29 € | 225 g | 5,73/kg
+Mascarpone (San Fabio) | je 500 g Vorteilspackung | 3,33 € | 500 g | 6,66/kg
+Maxi Napolitaner (Loacker) | Versch. Sorten, je 167,5 g | 1,89 € | 167,5 g | 11,25/kg
+Meerrettich (Schamel) | Versch. Sorten, je 190 g oder Raspelstix Meerrettich je 180 g | 1,49 € | 190 g | 7,84/kg
+Mia (Freixenet) | Spanien oder Mederaño Vino de España Versch. Sorten, je 0,75 l | 2,99 € | 0,75 l | 3,99/l
+Mildessa Mildes Sauerkraut (Hengstenberg) | je 400 g, Abtropfgewicht = 350 g oder Genießer Rotkohl, je 400 g Aus Baden-Württemberg | 1,49 € | 400 g | 4,26/kg
+Mini Croissant (Ruggeri) | Versch. Sorten, je 200 g | 1,49 € | 200 g | 7,45/kg
+Mozzarella-Sticks (Lindenhof) | je 300 g | 2,79 € | 300 g | 9,30/kg
+Mundspülung Duopack (Listerine) | Versch. Sorten, je 1.100 ml | 6,49 € | 1,100 ml | 5,90/l
+Möhren (Marktliebe) | Deutsche Kl. I, je 2-kg-Beutel | 1,11 € | 2 kg | 0,56/kg
+Müllermilch (Müller) | HINWEIS: MIT PENNY APP 0.69 € Versch. Sorten, zzgl. 0.25 Pfand, je 400 ml | 0,79 € · App 0,69 | 400 ml | 1,98/l
+Münchner Hell (Hacker-Pschorr) | HINWEIS: MIT PENNY APP 11.99 € Zzgl. 4.50 Pfand, je 20 x 0,5 l | 12,99 € · App 11,99 | 0,5 l | 1,30/l
+Münchner Weißwürste (Ponnath) | je 600 g Aus Bayern | 3,99 € | 600 g | 6,65/kg
+NicNac's XL (Lorenz) | Versch. Sorten, je 170 g | 1,99 € | 170 g | 11,71/kg
+Norwegische Lachsseite (Seafood 4You) | je kg | 13,29 € | 1 kg | 13,29/kg
+Nussklasse (Ritter Sport) | HINWEIS: MIT PENNY APP 1.49 € Kakaoklasse Die In- tensive, je 75 g | 1,69 € · App 1,49 | 75 g | 22,53/kg
+Nussklasse (Ritter Sport) | HINWEIS: MIT PENNY APP 1.49 € Kakaoklasse Die Intensive, je 75 g | 1,69 € · App 1,49 | 75 g | 22,53/kg
+Obst-und-Brotkorb | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Olivenöl (Bertolli) | Versch. Sorten, je 500 ml | 4,99 € | 500 ml | 9,98/l
+Olivenöl (Mazola) | Versch. Sorten, je 750 ml | 3,49 € | 750 ml | 4,65/l
+OptiGrill GC7P08 (Tefal) | Details im Prospekt | 59,99 € | 1 Stk | 59,99/Stk
+Original (Bifi) | Versch. Sorten, je 100 g | 1,99 € | 100 g | 19,90/kg
+Partypfanne 16450 (Gourmetmaxx) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Partyspiele | HINWEIS: MIT PENNY APP UND MIT XX TREUEPUNKTEN | 9,99 € | 1 Stk | 9,99/Stk
+Pasta Klassiker (Mirácoli) | Maccaroni, je 560,4 g oder Spaghetti, je 610,4 g | 2,99 € | 560,4 g | 5,34/kg
+Pasta La Collezione (Barilla) | Zu 100% aus Hartweizen, versch. Sorten, je 500 g | 1,49 € | 500 g | 2,98/kg
+Pommels (Lorenz) | oder Monster Munch je 160 g | 1,99 € | 160 g | 12,44/kg
+Premium Nuss-Mix (Simply Sunny) | oder Cashewkerne je 500 g | 5,55 € | 500 g | 11,10/kg
+Puten-Brustfilet (Mühlenhof) | Teilstück, Haltungsform 2, versch. Gewichte, z. B. 500 g | 3,99 € | 500 g | 7,98/kg
+Raclette Speck (Best Moments) | je 120 g | 1,99 € | 120 g | 16,58/kg
+Raclette- Käse (Best Moments) | In den Sorten Natur, Pfeffer und Knoblauch, je 600 g | 7,49 € | 600 g | 12,48/kg
+Rahmjoghurt (Weihenstephan) | HINWEIS: MIT PENNY APP Versch. Sorten, je 150 g ohne PENNY App 0.99 | 0,49 € | 150 g | 3,27/kg
+Ravioli Diavoli (Maggi) | Versch. Sorten, je 800 g ohne PENNY App 2.99 | 1,99 € | 800 g | 2,49/kg
+Regensburger (Munzert) | je 350 g oder Fleischwurst im Ring je 400 g Aus Bayern | 2,99 € | 350 g | 8,54/kg
+Rinder-Carpaccio (Best Moments) | Mit Käse und Dressing, je 120 g | 3,49 € | 120 g | 29,08/kg
+Romana Salatherzen (Marktliebe) | Kl. I, je 2-Stück-Packung | 0,79 € | 2 × 1 Stk | 0,40/Stk
+Rosé-Orangen (Best Moments) | Kl. I, je 1-kg-Netz | 2,22 € | 1 kg | 2,22/kg
+Rotschalige Kartoffeln (Best Moments) | Qualität I, je 1-kg-Beutel | 1,29 € | 1 kg | 1,29/kg
+Räucherlachs XXL (Berida) | je 220 g | 4,29 € | 220 g | 19,50/kg
+Saltletts (Lorenz) | Versch. Sorten, je 150 g | 1,49 € | 150 g | 9,93/kg
+Sandwichmaker (Gourmetmaxx) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Saucen (Knorr) | Versch. Sorten, je 3 x 250 ml Einzelpreis je 250 ml 0.99 | 2,50 € | 250 ml | 3,33/l
+Schafskäse (Salakis) | Natur, je 180 g | 1,99 € | 180 g | 11,06/kg
+Schweine-Schinkenbratwurst (Mühlenhof) | Haltungsform 2, je 225-g-Packung | 1,49 € | 225 g | 6,62/kg
+Schweinefilet (Tillman‘s) | Küchenfertig, versch. Gewichte, z. B. 500 g | 3,99 € | 500 g | 7,98/kg
+Semmelbrösel (Leimer) | je 400 g oder Backerbsen je 220 g Aus Bayern | 0,99 € | 400 g | 2,47/kg
+Silvester-Party-Artikel | Details im Prospekt | 1,00 € | 1 Stk | 1,00/Stk
+Snack-Hits (Lorenz) | HINWEIS: MIT PENNY APP je 280 g. Ohne Penny App 3.49 | 2,49 € | 280 g | 8,89/kg
+Snacksaucen (Heinz) | Versch. Sorten, je 400 ml | 1,79 € | 400 ml | 4,47/l
+Spezi (Paulaner) | Versch. Sorten, koffeinhaltig, zzgl. 3.00 Pfand, je 12 x 0,33 l Aus Bayern | 7,49 € | 0,33 l | 1,89/l
+Spezialität (Funny Frisch) | Versch. Sorten, je 90 g | 1,11 € | 90 g | 12,33/kg
+Spülmaschinen Tabs All-in-1 Extra XXL (Somat) | HINWEIS: MIT PENNY APP 58 Tabs, je 870 g ohne Penny App 7.95 | 6,99 € | 870 g | 0,12/Stk
+Staubfilterbeutel Jahrespackung (Swirl) | Details im Prospekt | 10,99 € | 6 × 1 Stk | 1,83/Stk
+Steakhüfte | Vom Jungbullen, versch. Gewichte, z. B. 900 g | 14,99 € | 900 g | 16,66/kg
+Tabletts | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
+Tee (Meßmer) | HINWEIS: MIT PENNY APP 1.49 € Versch. Sorten, je 43,75 g | 2,35 € · App 1,49 | 43,75 g | 53,41/kg
+Teigwaren-Spezialität (Settele) | Versch. Sorten, je 400 g | 2,29 € | 400 g | 5,72/kg
+Thermo-Lunchpot | Details im Prospekt | 5,99 € | 1 Stk | 5,99/Stk
+Tiramisu (Balconi) | oder Choco Dessert je 400 g | 2,22 € | 400 g | 5,55/kg
+Toffifee (Storck) | HINWEIS: MIT PENNY APP 0.88 € Versch. Sorten, je 125 g | 0,99 € · App 0,88 | 125 g | 7,92/kg
+Toffifee (Storck) | HINWEIS: MIT PENNY APP 0.88 € Versch. Sorten, je 125 g 15er-Packung | 0,99 € · App 0,88 | 125 g | 7,92/kg
+Tolle Rolle (Milkana) | je 100 g oder Schmelzkäse Versch. Sorten, je 190 | 1,99 € | 100 g | 19,90/kg
+Trinkflasche (Sigg) | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
+Trinkflasche (Sigg) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Universalhalterung für Handbrausen (Home Ideas Living) | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
+Unsere Goldstücke Brötchen (Coppenrath & Wiese) | WeizenBrötchen, je 450 g | 1,11 € | 450 g | 2,47/kg
+Utensilienkörbchen | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Utensilienständer | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
+Vakuumierfolien (Unold) | Details im Prospekt | 3,99 € | 2 × 1 Stk | 2,00/Stk
+Vakuumiergerät Vicky (Unold) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
+Vitalis Müsli (Dr. Oetker) | Klassisch Knusper, je 1.500 g oder Klassisch Schoko, je 1.125 g | 5,99 € | 1,500 g | 3,99/kg
+Vitello tonnato (Best Moments) | je 150 g | 3,99 € | 150 g | 26,60/kg
+Waschbeckenbrause-Set (Home Ideas Living) | Details im Prospekt | 7,99 € | 2 × 1 Stk | 4,00/Stk
+WC Frisch Kraft Aktiv Lemon XXL (Henkel) | je 250 g oder Selbst Aktiv Ozeanfrische, je 4 x 50 g | 5,89 € | 250 g | 23,56/kg
+Weihnachtliche Topfrosen | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
+Weißbier (Franziskaner) | HINWEIS: MIT PENNY APP 11.99 € Zzgl. 3.10 Pfand, je 20 x 0,5 l | 12,99 € · App 11,99 | 0,5 l | 1,30/l
+Weizenbrötchen (Bäckerkrönung) | HINWEIS: MIT PENNY APP je 6 Stück Einzelpreis ohne App: je Stück 0.19 Entspricht Einzelpreis mit App beim Kauf von 6: j… | 0,76 € | 6 × 1 Stk | 0,13/Stk
+Wetterstation (Mebus) | Details im Prospekt – Preis variiert je nach Größe und Variante | 8,00 € | 1 Stk | 8,00/Stk
+Wokpfanne Ø ca. 28 cm (Gourmetmaxx) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
+Würfelschinken (Abraham) | Versch. Sorten, je 100 g | 1,29 € | 100 g | 12,90/kg
+Würziger Ziegenkäse (Best Moments) | im Speckmantel je 150 g | 3,99 € | 150 g | 26,60/kg
+Zarte Filets vom Hering (Appel) | Versch. Sorten, je 200 g | 0,99 € | 200 g | 4,95/kg
+Zitronen XXL | Kl. I, je 750-g-Netz | 1,11 € | 750 g | 1,48/kg
+Äpfel (Marktliebe) | Deutsche rote Äpfel Kl. II, je 2-kg-Beutel | 2,22 € | 2 kg | 1,11/kg
 
-## Lidl · 18.12.–19.12.
-Bunte Sahne-Platte (Coppenrath & Wiese) | /Festtagstorte Versch. Sorten. Tiefgefroren. Je 800/780 g/1,4/1,5 kg | 7,77 € | 780 g | 9,71/kg
-Gemischter Blumenstrauß | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Haltbare Milch (Bärenmarke) | 1,5/3,5 % Fett. Je 1 l | 0,79 € | 1 l | 0,79/l
-Puten-Oberkeulen-Rollbraten Nach Cordon Bleu Art (Metzgerfrisch) | Je 1 kg | 5,99 € | 1 kg | 5,99/kg
-Rosenstrauß | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-
-## PENNY · 14.12.–19.12.
-1-2-3 Frites (McCain) | je 750 g oder Airfryer Frites je 500 g | 1,49 € | 750 g | 1,99/kg
-1538 Dornfelder Merlot (Lergenmüller) | HINWEIS: MIT PENNY APP je 0,75 l ohne PENNY App 4.99 | 3,99 € | 0,75 l | 5,32/l
-5 Minuten Terrine Spaghetti Bolognese (Maggi) | je 60 g oder Kartoffelbrei mit Blattspinat, je 47 g | 0,99 € | 60 g | 16,50/kg
-6 Königin Pasteten (Pascal & Ernest) | je 150 g | 1,49 € | 150 g | 9,93/kg
-Aceto Balsamico di Modena (San Fabio) | IGP je 500 ml | 1,49 € | 500 ml | 2,98/l
-All In One Mundspülung (Odol-Med 3) | ab 2.79 je 500 ml 2.79, SENSODYNE Zahncreme je 225 ml 7.99 | 2,79 € | 500 ml | 5,58/l
-Bananen (Chiquita) | je kg | 1,99 € | 1 kg | 1,99/kg
-Barista Caffè Crema (Lavazza) | HINWEIS: MIT PENNY APP 11.99 € Versch. Sorten, ganze Bohnen, ideal für Kaffeevollautomaten, je 1.000 g | 12,99 € · App 11,99 | 1,000 g | 12,99/kg
-Bio Dattelriegel (Naturgut) | HINWEIS: MIT PENNY APP Versch. Sorten, je 5 x 30 g ohne PENNY App 2.29 | 1,99 € | 30 g | 13,27/kg
-Bio Eintopf (Naturgut) | Versch. Sorten, je 400 g | 1,35 € | 400 g | 3,38/kg
-Bio Griechische Oliven (Naturgut) | ohne Stein Versch. Sorten, je 350 g, Abtropfgewicht = 185 g | 1,49 € | 350 g | 8,05/kg
-Bio Hafercookies (Naturgut) | Versch. Sorten, je 200 g | 1,89 € | 200 g | 9,45/kg
-Bio Käsestücke (Naturgut) | HINWEIS: MIT PENNY APP Versch. Sorten, je 200 g ohne PENNY App 2.29 Naturland | 1,99 € | 200 g | 9,95/kg
-Bio Lachsfilet (Naturgut) | HINWEIS: MIT PENNY APP Portioniert, je 250 g ohne PENNY App 6.99 | 5,99 € | 250 g | 23,96/kg
-Bio Lorbeerblätter (Naturgut) | HINWEIS: MIT PENNY APP je 5 g ohne PENNY App 0.69 | 0,49 € | 5 g | 98,00/kg
-Bio Mehl (Naturgut) | HINWEIS: MIT PENNY APP Versch. Sorten, je 1 kg ohne PENNY App 1.25 | 1,11 € | 1 kg | 1,11/kg
-Bio Naturjoghurt (Naturgut) | Versch. Sorten, je 500 g Naturland | 1,15 € | 500 g | 2,30/kg
-Bio Olivenöl (Naturgut) | je 750 ml | 6,45 € | 750 ml | 8,60/l
-Bio Pasta-Sauce vegan (Naturgut) | Versch. Sorten, je 325 ml | 1,99 € | 325 ml | 6,12/l
-Bio Reibekäse (Naturgut) | Versch. Sorten, je 150 g Naturland | 1,59 € | 150 g | 10,60/kg
-Bio Shot (Naturgut) | HINWEIS: MIT PENNY APP Versch. Sorten, zzgl. 0.25 Pfand, je 150 ml ohne PENNY App 1.29 | 0,99 € | 150 ml | 6,60/l
-Bio Vanille Extrakt (Naturgut) | HINWEIS: MIT PENNY APP je 50 ml ohne PENNY App 2.49 | 1,99 € | 50 ml | 39,80/l
-Bio-Blütenhonig (Naturgut) | Versch. Sorten, je 500 g | 3,95 € | 500 g | 7,90/kg
-Bio-Kräuter (Naturgut) | Versch. Sorten, je 50 g | 0,89 € | 50 g | 17,80/kg
-Bio-Primitivo Puglia (Bastioni Della Rocca) | HINWEIS: MIT PENNY APP Italien IGT je 0,75 l ohne PENNY App 4.49 | 3,49 € | 0,75 l | 4,65/l
-Bio-Rispentomaten (Naturgut) | HINWEIS: MIT PENNY APP 1.49 € Kl. II, je 500-g-Schale | 1,79 € · App 1,49 | 500 g | 3,58/kg
-Blattspinat (Marktliebe) | Kl. I, je 500-g-Packung | 1,99 € | 500 g | 3,98/kg
-Bordeaux Supérieur (Château David Beaulieu) | Frankreich je 0,75 l | 3,99 € | 0,75 l | 5,32/l
-Broccoli (Marktliebe) | Kl. I, je 500-g-Packung | 0,99 € | 500 g | 1,98/kg
-Brotaufstrich (Popp) | MSC Versch. Sorten, je 150 g | 1,19 € | 150 g | 7,93/kg
-Burrata (Best Moments) | Aus Apulien, 2 Kugeln, je 480 g, Abtropfgewicht = 200 g | 2,79 € | 480 g | 13,95/kg
-Butter­croissants (Best Moments) | Zu 24% aus Butter, zum Fertigbacken, je 360 g | 1,99 € | 360 g | 5,53/kg
-Celebrations (Mars) | HINWEIS: MIT PENNY APP je 173 g | 2,22 € | 173 g | 12,83/kg
-Chicken Wings XXL | Mild, paniert, frittiert, je 850-g-Packung | 4,99 € | 850 g | 5,87/kg
-Chipsfrisch Brathähnchen Style (Funny Frisch) | HINWEIS: MIT PENNY APP 0.89 € by Heidi Klum, je 130 g oder Ungarisch, je 150 g | 1,19 € · App 0,89 | 130 g | 9,15/kg
-Choco Crossies (Nestlé) | Weiß, je 150 g oder Choclait Chips je 115 g | 1,99 € | 150 g | 13,27/kg
-Ciabatta (Best Moments) | Gebacken nach italienischer Art, je 300 g | 1,99 € | 300 g | 6,63/kg
-Cola (Coca-Cola) | HINWEIS: MIT PENNY APP 0.85 € FANTA oder SPRITE Erfrischungsgetränk, versch. Sorten, tw. koffein- haltig, zzgl. 0.25 Pf… | 0,99 € · App 0,85 | 1,25 l | 0,79/l
-Condimento Italiano Bianco (San Fabio) | je 500 ml | 1,49 € | 500 ml | 2,98/l
-Crema Balsamico (San Fabio) | Versch. Sorten, je 250 ml | 0,99 € | 250 ml | 3,96/l
-Crema Balsamico (Best Moments) | Versch. Sorten, je 250 ml | 1,99 € | 250 ml | 7,96/l
-Cremant De Bordeaux (Calvet) | Frankreich Versch. Sorten, je 0,75 l | 5,99 € | 0,75 l | 7,99/l
-Creme Brülee (Best Moments) | Dessert mit Karamellsplittern, je 2 x 100 g | 1,99 € | 100 g | 9,95/kg
-Delikatess Hinterschinken XXL (Mühlenhof) | je 350 g | 1,99 € | 350 g | 5,69/kg
-Delikatess Hähnchen Wiener XXL (Mühlenhof) | 600 g | 3,99 € | 600 g | 6,65/kg
-Delikatess Senf (Würz&Co) | Mittelscharf, je 250 ml | 0,49 € | 250 ml | 1,96/l
-Delikatess Teewurst (Mühlenhof) | HINWEIS: MIT PENNY APP Fein, je 125 g ohne PENNY App 1.29 | 0,99 € | 125 g | 7,92/kg
-Der kleine Runde XL (Bergader) | Versch. Sorten, je 330 g oder Bavaria blu je 300 g | 3,33 € | 330 g | 11,10/kg
-Edle Tropfen (Trumpf) | Versch. Sorten, je 200 g | 2,99 € | 200 g | 14,95/kg
-Eier-Spätzle (Settele) | Versch. Sorten, je 1.000 g | 2,99 € | 1,000 g | 2,99/kg
-Eisbecher (Ben & Jerry's) | Versch. Sorten, je 465 ml | 3,99 € | 465 ml | 8,58/l
-Eiskonfekt (Moritz) | je 200 g | 1,49 € | 200 g | 7,45/kg
-Energy Drink (Red Bull) | HINWEIS: MIT PENNY APP 0.85 € Versch. Sorten, koffein- und taurinhaltig, zzgl. 0.25 Pfand, je 250 ml | 0,99 € · App 0,85 | 250 ml | 3,96/l
-Feine Butter (Meggle) | je 250 g | 0,99 € | 250 g | 3,96/kg
-Feine Butter (Meggle) | je 400 g | 1,99 € | 400 g | 4,97/kg
-Fertiggericht (Frosta) | Bami Goreng, je 500 g oder Tagliatelle Wildlachs, je 450 g | 2,29 € | 500 g | 4,58/kg
-Festtagsaufschnitt (Best Moments) | je 120 g | 1,99 € | 120 g | 16,58/kg
-Festtagsknödel (Burgis) | je 500 g | 1,79 € | 500 g | 3,58/kg
-Fonds (Fuchs) | Versch. Sorten, je 400 ml | 1,99 € | 400 ml | 4,97/l
-Fonduesaucenriegel (Best Moments) | je 5 x 125 ml | 4,99 € | 125 ml | 7,98/l
-Französische  Käsespezialitäten (Best Moments) | Aromatische Käseauswahl, je 300 g | 5,99 € | 300 g | 19,97/kg
-Frische Rinderbäckchen (Best Moments) | Im Frischfleischregal, versch. Gewichte, z. B. 340 g | 7,77 € | 340 g | 22,85/kg
-Frischer Kakao (Bärenmarke) | 1,8% Fett im Milchanteil, je 1 l | 1,59 € | 1 l | 1,59/l
-Frischkäse-Gipfel (Best Moments) | Versch. Sorten, je 90 g | 1,99 € | 90 g | 22,11/kg
-Frischkäsezubereitung (Exquisa) | Versch. Sorten, je 200 g | 1,11 € | 200 g | 5,55/kg
-Fruchtaufstrich (Best Moments) | Versch. Sorten, je 250 g | 1,69 € | 250 g | 6,76/kg
-Fruchtgummi (Haribo) | HINWEIS: MIT PENNY APP 0.69 € Versch. Sorten, je 160 g | 0,89 € · App 0,69 | 160 g | 5,56/kg
-Fruchtgummi (Katjes) | HINWEIS: MIT PENNY APP Versch. Sorten, je 210 g | 0,79 € | 210 g | 3,76/kg
-Fruchtgummi (Trolli) | Versch. Sorten, je 150 g | 0,79 € | 150 g | 5,27/kg
-Fruchtzwerge XXL (Danone) | Versch. Sorten, je 6 x 100 g | 2,89 € | 100 g | 4,82/kg
-Fusilli (San Fabio) | 2 Zu 100% aus Hartweizen, je 500 g | 0,59 € | 500 g | 1,18/kg
-Ganzes Hähnchen | Frisch, mit ApfelPflaumen-Füllung, gewürzt, versch. Gewichte, je kg | 3,99 € | 1 kg | 3,99/kg
-Garnelen-Ring (Best Moments) | Mit Cocktail- und Sweet-Chili-Sauce, je 270 g | 4,99 € | 270 g | 18,48/kg
-Geschenkkarte (C&A) | Details im Prospekt – Preis variiert je nach Größe und Variante | 25,00 € | 1 Stk | 25,00/Stk
-Geschenkkarte (New Yorker) | Details im Prospekt – Preis variiert je nach Größe und Variante | 15,00 € | 1 Stk | 15,00/Stk
-Geschenkkarte (WOW) | Details im Prospekt – Preis variiert je nach Größe und Variante | 15,00 € | 1 Stk | 15,00/Stk
-Geschenkkarte (Zalando) | Details im Prospekt – Preis variiert je nach Größe und Variante | 15,00 € | 1 Stk | 15,00/Stk
-Geschenkkarte (Lieferando) | Details im Prospekt – Preis variiert je nach Größe und Variante | 15,00 € | 1 Stk | 15,00/Stk
-Gewürzgurken (Hengstenberg) | Versch. Sorten, je 670 g, Abtropfgewicht = 360 g | 1,99 € | 670 g | 5,53/kg
+## PENNY · 21.12.–02.01.
 Gläser 2er-Set (Harry Potter) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
-Green Gourmet Souvignier Gris | HINWEIS: MIT PENNY APP je 0,75 l ohne PENNY App 4.99 | 3,99 € | 0,75 l | 5,32/l
-Gulasch (Dreistern) | Versch. Sorten, je 400 g | 2,99 € | 400 g | 7,48/kg
-Hackfleisch Gemischt XXL (Mühlenhof) | vom Schwein und Rind, je 800-g-Packung | 4,99 € | 800 g | 6,24/kg
-Haltbare Milch (Weihenstephan) | 1,5% oder 3,5% Fett, je 1 l | 0,99 € | 1 l | 0,99/l
-Heidelbeeren (Marktliebe) | Kl. I, je 125-g-Schale | 1,79 € | 125 g | 14,32/kg
-Hirschrollbraten (Best Moments) | Herkunft: Neuseeland, im Frischfleischregal, versch. Gewichte, z. B. 770 g | 12,99 € | 770 g | 16,87/kg
-Hirschroulade (Best Moments) | oder Wildschweingulasch je 400 g | 3,99 € | 400 g | 9,97/kg
-Honig (Langnese) | Versch. Sorten, je 1.000 g | 7,99 € | 1,000 g | 7,99/kg
-Hyazinthe mit Wichtel | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Hähnchen-Geschnetzeltes XXL (Mühlenhof) | HINWEIS: MIT PENNY APP 6.66 € Natur, Haltungsform 2, je 800-g Packung | 6,99 € · App 6,66 | 800 g | 8,74/kg
-Instant-Kaffee (Jacobs) | Versch. Sorten, je 200 g | 6,66 € | 200 g | 33,30/kg
-Intensiv Creme Coloration (Poly Palette) | Versch. Sorten, je Stück | 2,99 € | 1 Stk | 2,99/Stk
-Kabanossi XXL (Berlinki) | Versch. Sorten, je 150 g | 1,79 € | 150 g | 11,93/kg
-Kaffee (Melitta) | Versch. Sorten, gemahlen, je 500 g | 4,77 € | 500 g | 9,54/kg
-Kaffeekapseln (Jacobs) | HINWEIS: MIT PENNY APP Versch. Sorten, je 104 g ohne PENNY App 5.49 | 3,99 € | 104 g | 38,37/kg
-Kinder Pingui (Ferrero) | Milchdessert je 8 x 30 g | 1,99 € | 30 g | 8,29/kg
-Kitkat Tafelschokolade (Nestlé) | Versch. Sorten, je 99 g | 1,79 € | 99 g | 18,08/kg
-Knoppers (Storck) | HINWEIS: MIT PENNY APP 1.49 € Versch. Sorten, je 8 x 25 g oder Knoppers Riegel Versch. Sorten, je 5 x 40 g | 1,69 € · App 1,49 | 25 g | 8,45/kg
-Knusprige Waffelbecher (Covo) | je 39 g | 1,29 € | 39 g | 33,08/kg
-Konfitüre (Bonne Maman) | HINWEIS: MIT PENNY APP 3.99 € Versch. Sorten, je 750 g | 4,49 € · App 3,99 | 750 g | 5,99/kg
-Kraftgel (Pril) | Versch. Sorten, je 450 ml oder Original je 675 ml | 1,39 € | 450 ml | 3,09/l
-Käseknacker (Vinzenzmurr) | je 345 g oder Schweinezunge Gegart, je 320 g | 3,49 € | 345 g | 10,12/kg
-Käsescheiben (Leerdammer) | HINWEIS: MIT PENNY APP 1.29 €, Käse-Trio, je 125 g oder Original, je 140 g | 1,49 € · App 1,29 | 125 g | 11,92/kg
-Käsescheiben (Leerdammer) | HINWEIS: MIT PENNY APP 1.29 € Käse-Trio, je 125 g oder Original, je 140 g | 1,49 € · App 1,29 | 125 g | 10,64/kg
-Küsschen Klassik (Ferrero) | HINWEIS: MIT PENNY APP 2.22 € je 178 g oder Mon Chéri je 157 g | 2,49 € · App 2,22 | 178 g | 13,99/kg
-Lachsfilet gegrillt (Best Moments) | in Sonnenblumenöl, je 110 g | 2,49 € | 110 g | 22,64/kg
-Lachsrückenfilet (Best Moments) | Geräuchert, von Hand gesalzen, je 125 g | 3,99 € | 125 g | 31,92/kg
-Lasagne al Bronzo (San Fabio) | Zu 100% aus Hartweizen, je 500 g | 0,99 € | 500 g | 1,98/kg
-Laugenzopf mit Käse (Bäckerkrönung) | je 2 Stück Einzelpreis je Stück 0.69 | 1,00 € | 2 × 1 Stk | 0,50/Stk
-Leberkäsbrät (Vinzenzmurr) | Versch. Sorten, je 300 g | 3,49 € | 300 g | 11,63/kg
-Leberpastete (Wiltmann) | Versch. Sorten, je 125 g | 1,49 € | 125 g | 11,92/kg
-Liebe Grauburgunder & Weissburgunder (Lergenmüller) | je 0,75 l | 3,99 € | 0,75 l | 5,32/l
-Lino Lada Bites (Podravka) | je Stück | 0,39 € | 1 Stk | 0,39/Stk
-Litschis | Fairtrade je 100 g | 0,55 € | 100 g | 5,50/kg
 Magic Mug XL (Harry Potter) | Details im Prospekt | 0,99 € | 1 Stk | 0,99/Stk
 Magic Mugs 2er-Set (Harry Potter) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
-Mandeln (Simply Sunny) | Blanchiert & geröstet, je 250 g | 2,79 € | 250 g | 11,16/kg
-Meeresfrüchte (Best Moments) | je 250 g | 2,22 € | 250 g | 8,88/kg
-Meraner Schinken (Best Moments) | je 100 g | 2,29 € | 100 g | 22,90/kg
-Merci Tafelschokolade (Storck) | Versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
-Mikado-Sticks (LU) | Versch. Sorten, je 75 g | 1,29 € | 75 g | 17,20/kg
-Mineralwasser (Adelholzener) | Versch. Sorten, zzgl. 3.30 Pfand, je 12 x 0,75 l | 5,49 € | 0,75 l | 0,61/l
-Mini Mix (Nestlé) | je 321 g | 3,99 € | 321 g | 12,43/kg
-Mini-Cherry-Rispentomaten (Best Moments) | Kl. I, je 200-g-Schale | 2,49 € | 200 g | 12,45/kg
-Mini-Lava-Cakes (Best Moments) | Versch. Sorten, je 2 x 90 g | 2,22 € | 90 g | 12,33/kg
-Miracel Whip Salatcreme (Kraft) | Versch. Sorten, je 500 ml | 1,49 € | 500 ml | 2,98/l
-Mozart Herz'l (Reber) | Ab 3.89, je 240 g 8.99 Mozart Kugeln je 160 g 3.89 | 8,99 € | 240 g | 37,46/kg
-Münchner Hell (Augustiner Bräu) | Zzgl. 3.10 Pfand, je 20 x 0,5 l | 16,99 € | 0,5 l | 1,70/l
-Münchner Weißwürste (Vinzenzmurr) | je 600 g | 5,99 € | 600 g | 9,98/kg
 Müslischalen 2er-Set (Harry Potter) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
-Natives Olivenöl extra (Mitakos) | je 500 ml | 4,99 € | 500 ml | 9,98/l
-Natives Olivenöl extra (Orto Mio) | oder Bratöl Olive je 500 ml | 3,99 € | 500 ml | 7,98/l
-Nutella Nuss-Nugat Creme (Ferrero) | HINWEIS: MIT PENNY APP 5.55 € je 1.000 g | 5,99 € · App 5,55 | 1,000 g | 5,99/kg
-Obazda (Alpenhain) | Versch. Sorten, je 125 g | 1,49 € | 125 g | 11,92/kg
-Ofen-Fisch (Costa) | Versch. Sorten, je 400 g | 2,99 € | 400 g | 7,48/kg
-Ofenkäse (Rougette) | Versch. Sorten, je 320 g | 3,99 € | 320 g | 12,47/kg
-Olivenöl (Orto Mio) | je 750 ml | 5,49 € | 750 ml | 7,32/l
-Orangen | Kl. I, je 2-kg-Netz | 1,88 € | 2 kg | 0,94/kg
-Pasta Penne (San Fabio) | Zu 100% aus Hartweizen, je 500 g | 0,59 € | 500 g | 1,18/kg
-Pesto Rosso (Barilla) | HINWEIS: MIT PENNY APP je 200 g oder Genovese, je 190 g | 1,59 € | 200 g | 7,95/kg
-Prager Schinken (Best Moments) | Vom Schwein, Haltungsform 2, im Frischfleischregal, versch. Gewichte, je kg | 6,99 € | 1 kg | 6,99/kg
-Pralinés (Lindt) | Versch. Sorten, je 125 g | 4,99 € | 125 g | 39,92/kg
-Pretzels (Elephant Snacks) | Versch. Sorten, je 270 g | 1,99 € | 270 g | 7,37/kg
 Projektor (Harry Potter) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Puten-Medaillons (Mühlenhof) | HINWEIS: MIT PENNY APP Haltungsform 2, je 400-g-Packung ohne PENNY App 4.99 | 3,99 € | 400 g | 9,97/kg
-Raffaello (Ferrero) | je 260 g | 3,33 € | 260 g | 12,81/kg
-Ragout Fin (Meica) | je 400 g | 3,49 € | 400 g | 8,72/kg
-Rahmgemüse (Best Moments) | oder Rosenkohl je 500 g | 1,99 € | 500 g | 3,98/kg
-Rinder Beinscheiben (Mühlenhof) | Vom Jungbullen, je 700-g-Packung | 6,99 € | 700 g | 9,99/kg
-Rinder-Rouladen (Mühlenhof) | Ausgerollt, vom Jungbullen, zum Selbstfüllen, küchenfertig, je 450-g-Packung | 6,99 € | 450 g | 15,53/kg
-Rosenstrauß | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
-RTL+ Geschenkkarte (RTL) | Details im Prospekt | 25,00 € | 1 Stk | 25,00/Stk
-Saft (Hohes C) | HINWEIS: MIT PENNY APP 1.29 € Versch. Sorten, zzgl. 0.25 Pfand, je 1 l | 1,49 € · App 1,29 | 1 l | 1,49/l
-Sahnejoghurt (Zott) | HINWEIS: MIT PENNY APP 0.39 € Versch. Sorten, je 140 g | 0,44 € · App 0,39 | 140 g | 3,14/kg
-Sahnemeerrettich (Würz&Co) | je 185 g | 0,99 € | 185 g | 5,35/kg
-Salami Trio (Best Moments) | Original aus Italien, je 100 g | 1,99 € | 100 g | 19,90/kg
-Salzriegel (Best Moments) | je 77 g | 3,99 € | 77 g | 51,82/kg
-Sandwich-Scheiben (Hochland) | HINWEIS: MIT PENNY APP Versch. Sorten, je 150 g | 1,79 € | 150 g | 11,93/kg
-Schinken (Best Moments) | Versch. Sorten, je 100 g | 1,69 € | 100 g | 16,90/kg
-Schlemmerlachs (Best Moments) | Versch. Sorten, je 350 g | 3,99 € | 350 g | 11,40/kg
-Schweine Minutensteaks (Mühlenhof) | Aus dem mageren Rücken, Haltungsform 2, je 400-g-Packung | 2,29 € | 400 g | 5,72/kg
-Senf (Würz&Co) | Mittelscharf, je 200 ml | 0,59 € | 200 ml | 2,95/l
-Senf-Sauce (Best Moments) | Versch. Sorten, je 170 ml | 0,99 € | 170 ml | 5,82/l
-Sockeye Wildlachs (Best Moments) | Mit Kräutern der Provence und Vinaigrette, je 115 g, Abtropfgewicht = 84 g | 4,79 € | 115 g | 57,02/kg
-Soft Nougat (Best Moments) | Versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
-Spaghetti (San Fabio) | Zu 100% aus Hartweizen, je 500 g | 0,59 € | 500 g | 1,18/kg
-SunGold Kiwi (Zespri) | Kl. I, je Stück | 0,59 € | 1 Stk | 0,59/Stk
-Suppe (Maggi) | Versch. Sorten, je 1,2 l | 0,59 € | 1,2 l | 0,49/l
-Süßkartoffeln | Kl. I, je kg | 1,49 € | 1 kg | 1,49/kg
-Tafelmeerrettich (Würz&Co) | je 190 g | 0,99 € | 190 g | 5,21/kg
-Taft Good Hair Refresh Spray (Schwarzkopf) | Versch. Sorten, je 150 ml oder Haarspray Power, je 400 ml | 4,45 € | 150 ml | 29,67/l
 Tassen 2er-Set (Harry Potter) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
-Tassimo (Jacobs) | HINWEIS: MIT PENNY APP 3.69 € Krönung XL, je 144 g oder Morning Café XL, je 163,8 g | 3,99 € · App 3,69 | 144 g | 27,71/kg
 Teller 2er-Set (Harry Potter) | Details im Prospekt | 1,99 € | 2 × 1 Stk | 0,99/Stk
-Toffifee (Storck) | je 400 g | 3,79 € | 400 g | 9,47/kg
-Trüffelstange (Best Moments) | je 100 g | 3,99 € | 100 g | 39,90/kg
-Tzatziki (Mitakos) | je 500 g | 1,49 € | 500 g | 2,98/kg
-Wiener Würstchen (Meica) | je 540 g, Abtropfgewicht = 250 g | 2,99 € | 540 g | 11,96/kg
-Wilde Hibiskusblüte (Best Moments) | Blüten in Sirup, je 245 g | 3,99 € | 245 g | 16,29/kg
-Wintertee (Meßmer) | Zimt Pflaume, je 50 g oder Kandierter Apfel, je 43 g | 1,69 € | 50 g | 33,80/kg
-XXL Actimel Drink (Danone) | Versch. Sorten, je 12 x 100 g | 2,79 € | 100 g | 2,32/kg
-Zimtschnecken Nach schwedischer Art (Best Moments) | je 510 g | 3,99 € | 510 g | 7,82/kg
 
-## PENNY · 17.12.–19.12.
-3-in-1-LED-Tischlampe (Hedura) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Backform (Zenker) | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Badteppich (Home Ideas Living) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Bella Pasta XXL (Bernbacher) | Versch. Sorten, zu 100% aus Hartweizen, je 1.000 g | 1,79 € | 1,000 g | 1,79/kg
-Bettdecke (John Cotton) | Details im Prospekt | 15,99 € | 1 Stk | 15,99/Stk
-Bittergetränke (Schweppes) | Versch. Sorten, zzgl. 0.25 Pfand, je 1,25 l | 1,49 € | 1,25 l | 1,19/l
-Brotring mit Camembert (Boboli) | je 315 g | 3,99 € | 315 g | 12,67/kg
-Camembert (Le Rustique) | 8 Portionen, je 240 g oder am Stück, je 250 g | 2,79 € | 240 g | 11,63/kg
-Christrose | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Corny Protein Riegel (Schwartau) | Versch. Sorten, je 4 x 25 g | 1,79 € | 25 g | 17,90/kg
-Cremiger Hirtenkäse (Mitakos) | je 480 g, Abtropfgewicht = 400 g | 2,99 € | 480 g | 7,48/kg
-Damen Fleece-Bekleidung (Chiemsee) | Details im Prospekt – Preis variiert je nach Größe und Variante | 14,99 € | 1 Stk | 14,99/Stk
-Damen-Lederhandschuhe | Details im Prospekt | 12,99 € | 1 Stk | 12,99/Stk
-Damen-Slip (Sloggi) | Details im Prospekt | 3,99 € | 1 Stk | 3,99/Stk
-Das Original (Kaba) | Versch. Sorten, je 400 g | 1,99 € | 400 g | 4,97/kg
-Edelstahl-Küchenregal (Hedura) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Emaille-Kochgeschirr 20 cm | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Erfrischungsgetränk (Schwip Schwap) | oder PEPSI Erfrischungsgetränk, versch. Sorten, koffeinhaltig, zzgl. 1.50 Pfand, je 6 x 0,5 l | 3,99 € | 0,5 l | 1,33/l
-Festtagspute (Best Moments) | Haltungsform 2, im Frischfleischregal, versch. Gewichte, je kg | 6,99 € | 1 kg | 6,99/kg
-Flammendes Käthchen | Details im Prospekt | 2,99 € | 1 Stk | 2,99/Stk
-Frottier-Handtücher-Set (Home Ideas Living) | Details im Prospekt | 12,99 € | 6 × 1 Stk | 2,17/Stk
-Früchte in Schokolade (Trüfrü) | Versch. Sorten, je 200 g | 4,99 € | 200 g | 24,95/kg
-Gazoz (Uludag) | Versch. Sorten, zzgl. 0.25 Pfand, je 0,33 l | 0,79 € | 0,33 l | 2,39/l
-Glückskäfer (Choco´La) | Versch. Sorten, je 100 g | 1,99 € | 100 g | 19,90/kg
-Haferfleks (Kölln) | Versch. Sorten, je 750 g | 3,79 € | 750 g | 5,05/kg
-Herren Arbeitssocken 5 Paar (Purework) | Details im Prospekt | 4,99 € | 5 × 1 Stk | 1,00/Stk
-Herren Hausschuhe (Maui) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Herren Outdoorstiefel (Trekk Star) | Details im Prospekt | 17,99 € | 1 Stk | 17,99/Stk
-Herren Retroshorts 5er Pack (Kappa) | Details im Prospekt | 15,99 € | 5 × 1 Stk | 3,20/Stk
-Herren-Bodyhose (Uncle Sam) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-Herren-T-Shirts 7er-Pack (Fruit of the Loom) | Details im Prospekt | 12,99 € | 7 × 1 Stk | 1,86/Stk
-Home Barista (Dallmayr) | Versch. Sorten, je 1.000 g | 11,99 € | 1,000 g | 11,99/kg
-Honey Nuggets (Marlenka) | Versch. Sorten, je 235 g | 4,49 € | 235 g | 19,11/kg
-Hot Wheels Metall Spielfahrzeuge-Set (Mattel Games) | Details im Prospekt | 1,49 € | 1 Stk | 1,49/Stk
-Hüttenschmaus (Knorr) | Emmentaler Makkaroni, je 168 g oder Käse Spätzle, je 166 g | 1,49 € | 168 g | 8,87/kg
-Ice Tea (Lipton) | Versch. Sorten, zzgl. 0.25 Pfand, je 0,33 l | 0,79 € | 0,33 l | 2,39/l
-indoor 1+ Huhn (Perfect Fit) | Mit Huhn, je 750 g | 2,99 € | 750 g | 3,99/kg
-Jahrgangssekt (Jules Mumm) | Versch. Sorten, je 0,75 l | 3,99 € | 0,75 l | 5,32/l
-Kaffee-Milch (Bärenmarke) | 4% Fett oder 8% Fett, je 340 g | 1,39 € | 340 g | 4,09/kg
-Kaffeepadmaschine Select CSA230/69 (Philips) | Details im Prospekt | 54,99 € | 1 Stk | 54,99/Stk
-Kaffeepads (Melitta) | La Crema, je 235 g oder Auslese, je 210 g | 3,33 € | 235 g | 15,86/kg
-Kartoffel-Fertiggericht (Pfanni) | Versch. Sorten, je 400 g | 1,49 € | 400 g | 3,72/kg
-Kartoffelsalat (Dahlhoff Feinkost) | Versch. Sorten, je 500 g | 1,99 € | 500 g | 3,98/kg
-Kleine Kuchen (Dr. Oetker) | Versch. Sorten, je 140 g | 1,99 € | 140 g | 14,21/kg
-Kuschel-Set (Home Ideas Living) | Details im Prospekt | 12,99 € | 2 × 1 Stk | 6,50/Stk
-Les Sauces Hollandaise (Thomy) | Versch. Sorten, je 300 ml | 0,99 € | 300 ml | 3,30/l
-Linde (Breitsamer Honig) | je 500 g | 4,49 € | 500 g | 8,98/kg
-Lippenpflegestifte (Bebe) | Ab 1.99 Classic, je 9,8 g 1.99 Reinigungstücher Versch. Sorten, je 2 x 25 Blatt 3.49 | 1,99 € | 9,8 g | 199,00/kg
-Luftmatratze Queen (BestWay) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Ländertee (Teekanne) | Asiatische Drachenfrucht, je 40,5 g oder Italienische Limone, je 50 g | 1,59 € | 40,5 g | 31,80/kg
-Löffelglück Bourbonvanille Sosse (Dr. Oetker) | je 500 ml | 1,89 € | 500 ml | 3,78/l
-Mikrowelle MMO-MM20GS (Midea) | Details im Prospekt | 29,99 € | 1 Stk | 29,99/Stk
-Mineralwasser (San Pellegrino) | oder ACQUA PANNA Zzgl. 0.25 Pfand, je 1 l | 0,99 € | 1 l | 0,99/l
-Original (Oreo) | je 2 x 154 g oder Big Pack je 264 g | 1,99 € | 154 g | 6,46/kg
-Outdoor-Arbeitssocken 3 Paar | Details im Prospekt | 4,99 € | 3 × 1 Stk | 1,66/Stk
-Pikachu-Jumbo-Spielfigur (Pokémon) | Details im Prospekt | 34,99 € | 1 Stk | 34,99/Stk
-Plüschfigur Fuggler Baby Fugg Screech Edition (Zuru) | Details im Prospekt | 4,99 € | 1 Stk | 4,99/Stk
-POP Figuren (Funko) | Details im Prospekt | 8,99 € | 1 Stk | 8,99/Stk
-Pudding mit Soße (Müller) | Versch. Sorten, je 450 g | 0,99 € | 450 g | 2,20/kg
-Putenrollbraten (Mühlenhof) | Gewürzt, Paprika, Haltungsform 2, im Frischfleischregal, je 800-g-Packung | 4,99 € | 800 g | 6,24/kg
-Raclette Scheiben (Rougette) | je 200 g | 2,79 € | 200 g | 13,95/kg
-Rapsblütenhonig (Breitsamer Honig) | je 500 g | 3,99 € | 500 g | 7,98/kg
-Reis im Kochbeutel (Ben's Original) | Versch. Sorten, je 4 x 125 g | 1,79 € | 125 g | 3,58/kg
-Rotkohl (Kühne) | HINWEIS: MIT PENNY APP 1.11 € Versch. Sorten, je 680 g, Abtropfgewicht = 650 g | 1,29 € · App 1,11 | 680 g | 1,98/l
-Saltletts Cocktail Mix (Lorenz) | je 600 g | 3,99 € | 600 g | 6,65/kg
-Schweine-Medaillons (Mühlenhof) | Aus dem Schinken, Haltungsform 2, im Frischfleischregal, je 400-g-Packung | 2,99 € | 400 g | 7,48/kg
-Serranoschinken XXL (¡Que Viva España!) | je 200 g | 2,99 € | 200 g | 14,95/kg
-Smoothies (True Fruits) | Versch. Sorten, je 250 ml | 2,29 € | 250 ml | 9,16/l
-Sounds-of-Nature-Box | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Spicy Chili & Cheese (Maggi) | je 120 g oder Creamy Mac & Cheese je 119 g | 1,19 € | 120 g | 9,92/kg
-Strauß Wochenende | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Topfen (Berchtesgadener Land) | HINWEIS: MIT PENNY APP 0.99 € Bayerischer Speisequark, mager, je 500 g | 1,19 € · App 0,99 | 500 g | 2,38/kg
-Walnusskerne XXL (Puda) | je 500 g | 4,99 € | 500 g | 9,98/kg
-Wiener (Vinzenzmurr) | je 350 g | 3,79 € | 350 g | 10,83/kg
-Winter Dream (Gerstacker Nürnberger) | Versch. Sorten, je 745 ml | 2,79 € | 745 ml | 3,74/l
-Winterbier (Warsteiner) | Zzgl. 0.25 Pfand, je 0,5 l | 0,75 € | 0,5 l | 1,50/l
-Zwiebelmettwurst (Zimbo) | Versch. Sorten, je 120 g | 1,29 € | 120 g | 10,75/kg
-Öl (Thomy) | Versch. Sorten, je 750 ml | 1,99 € | 750 ml | 2,65/l
-
-## PENNY · 18.12.–19.12.
-Biscoff (Milka) | HINWEIS: MIT PENNY APP 2.55 € je 275 g oder Alpenmilch, je 250 g | 2,77 € · App 2,55 | 275 g | 10,07/kg
-Die Ofenfrische Pizza (Dr. Oetker) | HINWEIS: MIT PENNY APP 1.79 € Diavolo, je 405 g oder Salami, je 390 g | 1,99 € · App 1,79 | 405 g | 4,91/kg
-Maultaschen (Bürger) | Traditionell schwäbisch, je 360 g | 1,69 € | 360 g | 4,69/kg
-Milch Reis (Müller) | HINWEIS: MIT PENNY APP 0.39 € Versch. Sorten, je 200 g | 0,44 € · App 0,39 | 200 g | 2,20/kg
-Regional Hähnchen-Brustfilet (Mühlenhof) | Teilstücke, Haltungsform 2, im Frischfleischregal, je 600 g | 4,99 € | 600 g | 8,32/kg
-
-## REWE · 14.12.–19.12.
-Advents Bratwurst (Vinzenzmurr) | mit Emmentaler und Röstzwiebeln 100 g | 1,79 € | 100 g | 17,90/kg
-Advents Schinkensemmel (Vinzenzmurr) | an der heißen Theke | 4,20 € | 1 Stk | 4,20/Stk
-Adventsleberwurst (Vinzenzmurr) | über heißem Buchenholz mild geräuchert, verfeinert mit fruchtig-süßem Bratapfel und weihnachtlichen Gewürzen 100 g | 1,79 € | 100 g | 17,90/kg
-Adventsschinken (Vinzenzmurr) | roh, zum Selberbacken, täglich frisch, aus bayerischer Aufzucht im Freilaufstall gewachsen, mit Honig und weihnachtlich… | 2,19 € | 100 g | 21,90/kg
-Adventsschinken (Vinzenzmurr) | roh, zum Selberbacken, täglich frisch, aus bayerischer Aufzucht im Freiluftstall gebacken, mit Honig und weihnachtliche… | 2,19 € | 100 g | 21,90/kg
-Adventsschinkensemmel (Vinzenzmurr) | Stk. | 4,20 € | 1 Stk | 4,20/Stk
-Allgäuer Limburger (St. Mang) | Weichkäse, 40% Fett i.Tr., je 200-g-Pckg. | 1,99 € | 200 g | 9,95/kg
-Allioli (Chovi) | je 150-ml-Becher | 1,99 € | 150 ml | 13,27/l
-Almighurt (Ehrmann) | versch. Sorten, je 500-g-Glas zzgl. 0.15 Pfand | 1,11 € | 500 g | 2,22/kg
-Alpenveilchen | mit winterlicher Dekoration, in passender Weihnachtskeramik, je Topf | 2,99 € | 1 Stk | 2,99/Stk
-Anno 1688 (Harry Brot) | versch. Sorten, geschnitten, je 500-g-Btl. | 1,99 € | 500 g | 3,98/kg
-Babyspinat (Florette) | oder Salat Wintergenuss je 100-g-Btl. | 1,79 € | 100 g | 17,90/kg
-Belgisches Schokoladensouffle (Rewe Feine Welt) | je 2 x 100-g-Pckg. | 2,19 € | 100 g | 10,95/kg
-BestSellers LED-Standleuchte | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Bibimmyeon Instant Nudeln (CHOI’S) | Gouda je 123-g-Btl. oder Bibimmyeon Nudeln Carbonara je 131-g-Btl. | 1,49 € | 123 g | 12,11/kg
-Bio Broccoli (Rewe Bio) | Kl. II, je 400-g-Pckg. | 1,49 € | 400 g | 3,72/kg
-Bio Clementinen (Rewe Bio) | Sorte: siehe Etikett, Kl. I, je 1-kg-Netz | 2,89 € | 1 kg | 2,89/kg
-Bio Hähnchenschenkel | natur, Hkl. A, je 100 g | 1,19 € | 100 g | 11,90/kg
-Bio Jogurt Mild Natur (Andechser Natur) | 3,8% Fett, je 500-g-Becher | 1,29 € | 500 g | 2,58/kg
-Bio Kasseler-Lachsscheiben (Rewe Bio) | vom Schwein, ohne Knochen, SB-verpackt, je 1 kg | 24,99 € | 1 kg | 24,99/kg
-Bio Kasseler-Lachsscheiben (Rewe Bio) | vom Schwein, ohne Knochen, SB-verpackt, je 1 kg Naturland | 24,99 € | 1 kg | 24,99/kg
-Bio Kasseler-Nackenscheiben (Rewe Bio) | ohne Knochen, SB-verpackt, je 1 kg, Naturland | 19,99 € | 1 kg | 19,99/kg
-Bio Lachs Filets  gefroren (Followfood) | tiefgefroren, je 200-g-Pckg. | 7,99 € | 200 g | 39,95/kg
-Bio Mildes Kimchi (Complete Organics) | mild-würziger Chinakohl mit Karotten & Ingwer, je 240-g-Glas | 3,99 € | 240 g | 16,63/kg
-Bio Schweine Bratwurst (Rewe Bio) | grob, je 300-g-Pckg. | 4,99 € | 300 g | 16,63/kg
-Bio Schweine-Minutensteaks (Rewe Bio) | SB-verpackt, je 1 kg | 24,99 € | 1 kg | 24,99/kg
-Bio Schweine-Minutensteaks (Rewe Bio) | SB-verpackt, je 1 kg Naturland | 24,99 € | 1 kg | 24,99/kg
-Bio Tafeläpfel (Rewe Bio) | Sorte: siehe Etikett, Kl. I, je 550-g-Schale Naturland | 1,89 € | 550 g | 3,44/kg
-Bio Tafeläpfel (Rewe Bio) | Rote Sorte: siehe Etikett, Kl. I, je 550-g-Schale | 1,89 € | 550 g | 3,44/kg
-Bio-Barista Haferdrink (Oatly) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 1-l-Pckg. | 1,79 € · App 0,10 | 1 l | 1,79/l
-Bio-Joghurt (Andechser Natur) | 3,8% Fett, je 500-g-Becher | 1,29 € | 500 g | 2,58/kg
-Birnenbällchen (Rewe Feine Welt) | 160-g-Abtropfgew., je 300-g-Glas | 1,49 € | 160 g | 9,31/kg
-Blumenstrauß Snowfall | mit Schnittblumennahrung, je Bund | 7,99 € | 1 Stk | 7,99/Stk
-Blumenstrauß Snowfall | Details im Prospekt | 7,99 € | 1 Stk | 7,99/Stk
-Blumenstrauß Winterfunke | Details im Prospekt | 12,50 € | 1 Stk | 12,50/Stk
-Blumenstrauß Winterfunke | versch. Farben, mit Schnittblumennahrung, je Strauß | 12,50 € | 1 Stk | 12,50/Stk
-Bodyspray (Axe) | versch. Sorten, je 150-ml-Dose | 3,49 € | 150 ml | 23,27/l
-Bonas Kaustangen mit Huhn (Vitakraft) | HINWEIS: MIT APP 0,10 € REWE BONUS oder Filets Streifen mit Entenbrust je 80-g-Pckg | 1,89 € · App 0,10 | 80 g | 23,63/kg
-Bonas Kaustangen mit Huhn (Vitakraft) | HINWEIS: MIT APP 0,10 € REWE BONUS mit Huhn oder Filets Streifen mit Entenbrust je 80-g-Pckg. | 1,89 € · App 0,10 | 80 g | 23,63/kg
-Bud (Anheuser Busch) | je 6 x 0,3-l-Fl.-Sixpack zzgl. 0.48 Pfand oder Corona Mexican Beer versch. Sorten, je 6 x 0,355-l-Fl.-Sixpack zzgl. 0.4… | 5,99 € | 0,3 l | 3,33/l
-Bunte Sahne Platte Auslese (Coppenrath & Wiese) | tiefgefroren, je 800-g-Pckg. | 8,99 € | 800 g | 11,24/kg
-Butter-Blätterteig (Tante Fanny) | je 280-g-Btl. | 1,99 € | 280 g | 7,11/kg
-Butter-Mandel-Stollen (Rewe Beste Wahl) | je 750-g-Pckg. | 4,99 € | 750 g | 6,65/kg
-Caffe Crema Pads (Tchibo) | oder Espresso versch. Sorten, ganze Bohnen, je 1000-g-Btl. | 14,99 € | 1000 g | 14,99/kg
-Caffè Crema (Tchibo) | oder Espresso ganze Bohnen, je 1000-g-Btl. | 14,99 € | 1000 g | 14,99/kg
-Cambozola (Käserei Champignon) | oder Rougette Weichkäse, versch. Sorten, je 100 g | 1,79 € | 100 g | 17,90/kg
-Cannoli (Rewe Feine Welt) | versch. Sorten, je 150-g-Pckg | 2,79 € | 150 g | 18,60/kg
-Cannoli (Rewe Feine Welt) | versch. Sorten, je 150-g-Pckg. | 2,79 € | 150 g | 18,60/kg
-Care Bears Blindbox Winke-Sammelfiguren (Simba) | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Casillero del Diablo Cabernet Sauvignon (Concha y Toro) | Chile/Valle Central, trocken, je 0,75-l-Fl. | 4,99 € | 0,75 l | 6,65/l
-Chicken Jjigae (Namdong) | K-Noodles, je 84-g-Becher oder Chicken Jjigae K-Noodles, je 120-g-Btl. | 1,19 € | 84 g | 14,17/kg
-Chicken Stripes (Iglo) | tiefgefroren, je 220-g-Pckg. oder Chicken Nuggets Safari tiefgefroren, je 250-g-Pckg. | 2,99 € | 220 g | 13,59/kg
-Chicken Wings XXL | paniert, mild oder hot gewürzt, je 850-g-Pckg. | 5,99 € | 850 g | 7,05/kg
-Chicorée (Rewe Regional) | Kl. I, je 500-g-Pckg. | 1,69 € | 500 g | 3,38/kg
-Chili-Garnelen (Vinzenzmurr) | in einer fein pikanten Chili-Sauce, hausgemacht 100 g | 3,49 € | 100 g | 34,90/kg
-Classic (Fol Epi) | HINWEIS: MIT APP 0.10 € REWE BONUS frz. Schnittkäse, je 150-g-Pckg. | 1,49 € · App 0,10 | 150 g | 9,93/kg
-Classic Brownies (Dr. Oetker) | je 462-g-Pckg. oder Käsekuchen je 580-g-Pckg. | 2,49 € | 462 g | 5,39/kg
-Cola (Coca-Cola) | versch. Sorten, teilw. koffeinhaltig, je 1,25-l-Fl. zzgl. 0.25 Pfand | 0,88 € | 1,25 l | 0,70/l
-Comté (Fromi) | frz. Hartkäse, 8 Monate gereift, mind. 50% Fett i.Tr., je 100 g | 2,79 € | 100 g | 27,90/kg
-Cranberry & Oat Flakes (Wasa) | je 250-g-Pckg. | 1,99 € | 250 g | 7,96/kg
-Crema d'Oro (Dallmayr) | versch. Sorten, ganze Bohnen, je 1000-g-Pckg. | 12,99 € | 1000 g | 12,99/kg
-Cremefine 100% Pflanzlich Vegan (Rama) | je 200-ml-Becher oder Cremefine zum Kochen je 250-ml-Fl. | 0,99 € | 200 ml | 4,95/l
-Crème Brûlée (Rewe Feine Welt) | je 100-g-Glas-Pckg. | 1,09 € | 100 g | 10,90/kg
-Crème Fraîche (Dr. Oetker) | HINWEIS: MIT APP 0,10 € REWE BONUS oder Creme Vega je 150-g-Becher | 0,99 € · App 0,10 | 150 g | 6,60/kg
-Damen Cosy Socken | Details im Prospekt | 6,99 € | 1 Stk | 6,99/Stk
-Das Original (Rotbäckchen) | versch. Sorten, je 0,7-l-Fl. | 3,29 € | 0,7 l | 4,70/l
-Das Original Choco (Kaba) | oder Suchard Express Kakao je 400-g-Btl. | 1,99 € | 400 g | 4,97/kg
-Delikatess Mayonnaise (Thomy) | oder Remoulade je 200-ml-Tube | 1,79 € | 200 ml | 8,95/l
-Deospray (Dove) | versch. Sorten, je 150-ml-Dose | 1,99 € | 150 ml | 13,27/l
-Deutschländer Würstchen (Meica) | HINWEIS: MIT APP 0.20 € REWE BONUS 330-g-Abtropfgew., je 660-g-Glas oder Mini Wini 190-g-Abtropfgew., je 380-g-Glas | 3,49 € · App 0,20 | 330 g | 10,58/kg
-Die Besten (Ferrero) | je 230-g-Pckg. oder Mon Chéri je 315-g-Pckg. | 4,99 € | 230 g | 21,70/kg
-Duplo (Ferrero) | HINWEIS: MIT APP 0,10 € REWE BONUS je 10 x 18,2-g-Pckg. oder Kinder Riegel je 10 x 21-g-Pckg. | 1,99 € · App 0,10 | 18,2 g | 11,06/kg
-Duplo White (Ferrero) | HINWEIS: MIT APP 0,10 € REWE BONUS je 10 x 18,2-g-Pckg. oder Kinder Riegel je 10 x 21-g-Pckg. | 1,99 € · App 0,10 | 18,2 g | 11,06/kg
-Eintöpfe (Erasco) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 800-g-Dose | 1,69 € · App 0,10 | 800 g | 2,11/kg
-Eintöpfe (Erasco) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 800-g-Dose | 1,69 € · App 0,10 | 800 g | 2,11/kg
-Eiscreme (Rewe Feine Welt) | Pistazie je 480-ml-Becher oder Eiscreme Schwarzer Sesam je 500-ml-Becher | 2,29 € | 480 ml | 4,77/l
-Elephant (Carlsberg) | je 0,5-l-Dose zzgl. 0.25 Pfand | 0,99 € | 0,5 l | 1,98/l
-Emmentaler (Vinzenzmurr) | aus regionaler Milch hergestellt, ein vielfältiger Klassiker 100 g | 1,19 € | 100 g | 11,90/kg
-Energy Drink (Red Bull) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, koffeinhaltig, je 0,25-l-Dose zzgl. 0.25 Pfand | 0,85 € · App 0,10 | 0,25 l | 3,40/l
-Entenbrust | je 100 g | 1,79 € | 100 g | 17,90/kg
-Entenschenkel | je 100 g | 1,29 € | 100 g | 12,90/kg
-Entrecôte (Vinzenzmurr) | extra zart gereift durch unser spezielles Reifeverfahren 100 g | 3,99 € | 100 g | 39,90/kg
-Entrecôte (Vinzenzmurr) | extra zart gereift durch unser spezielles Reifverfahren 100 g | 3,99 € | 100 g | 39,90/kg
-Erdbeeren tiefgefroren (Rewe Beste Wahl) | ganze Früchte, tiefgefroren, je 500-g-Btl. | 2,59 € | 500 g | 5,18/kg
-Erfrischungsgetränke (Schweppes) | versch. Sorten, je 6 x 1-l-Fl.-Kasten zzgl. 2.40 Pfand | 8,99 € | 1 l | 1,50/l
-Essreife Mango (Rewe Beste Wahl) | Sorte: siehe Etikett, Kl. I, je St. | 1,79 € | 1 Stk | 1,79/Stk
-Excellence Geschirrreinigertabs (Somat) | 5 in 1, je 44-Tab.-Pckg. oder All in 1 Extra Geschirrreinigertabs je 58-Tab.-Pckg. | 6,99 € | 44 × 1 Stk | 0,16/Stk
-Express Reis (Ben's Original) | versch. Sorten, je 250-g-Btl. | 1,49 € | 250 g | 5,96/kg
-Farmer-Schinken (Metzgerei Wilhelm Brandenburg) | je 100 g | 1,89 € | 100 g | 18,90/kg
-Feigen-Senfsauce (Rewe Feine Welt) | je 90-ml-Glas | 1,59 € | 90 ml | 17,67/l
-Feine Kräuter (Bresso) | je 8 x 15-g-Pckg. oder Kräuter der Provence je 150-g-Pckg. | 1,29 € | 15 g | 10,75/kg
-Fenchel-Salami Finocchiona | g.g.A. je 100 g | 1,99 € | 100 g | 19,90/kg
-Fenchel-Salami Finocchiona | g.g.A., je 100 g | 1,99 € | 100 g | 19,90/kg
-Finesse Aufschnitt (Herta) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 100-g-Pckg. | 1,39 € · App 0,10 | 100 g | 13,90/kg
-Flugentenbrustsalat (Vinzenzmurr) | mit Mandarinen und Frühlingszwiebeln 100 g | 2,99 € | 100 g | 29,90/kg
-Fond (Rewe Feine Welt) | versch. Sorten, je 400-ml-Glas | 1,49 € | 400 ml | 3,72/l
-Freiland Hähnchen-Brustfilet (Nature & Respect) | Teilstück, SB-verpackt, je 1 kg | 17,99 € | 1 kg | 17,99/kg
-Freshmativ Duo (Airwick) | Nachfüller, je 500-ml-Dosen Pckg. 2+1 Gratis | 6,49 € | 500 ml | 12,98/l
-Frische Kräuter Schnittlauch (Rewe Beste Wahl) | Ursprung: siehe Etikett, je 25-g-Pckg. oder Petersilie Ursprung: siehe Etikett, je 40-g-Pckg. | 0,69 € | 25 g | 27,60/kg
-Frischkäse (Philadelphia) | versch. Sorten, je 195-g-Pckg. | 0,88 € | 195 g | 4,51/kg
-Frischmilch (Arla) | laktosefreie Frischmilch 1,5/3,5% Fett, je 1-l-Pckg. | 1,29 € | 1 l | 1,29/l
-Frischmilch (Arla) | 1,5/3,5% Fett, je 1-l-Pckg. | 1,29 € | 1 l | 1,29/l
-Fruchtaufstrich Samt (Schwartau) | Himbeere, je 270-g-Glas oder Schwartau Konfitüre Extra Erdbeere, je 340-g-Glas | 1,99 € | 270 g | 7,37/kg
-Fruchtbuttermilch (Milram) | versch. Sorten, je 750-g-Pckg. | 1,29 € | 750 g | 1,72/kg
-Fudge (Rewe Feine Welt) | versch. Sorten, je 150-g-Pckg. | 0,89 € | 150 g | 5,93/kg
-Gebäckpraline Coeur de Vanille (Rewe Feine Welt) | je 95-g-Pckg. oder Gebäckpraline Coeur de Chocolat je 100-g-Pckg. | 1,99 € | 95 g | 20,95/kg
-Gemüse-Ideen Pilz-Pfanne (Iglo) | HINWEIS: MIT APP 0,20 € REWE BONUS tiefgefroren, je 480-g-Pckg. oder Rahm-Königsgemüse tiefgefroren, je 500-g-Pckg. | 2,39 € · App 0,20 | 480 g | 4,98/kg
-Gemüse-Ideen Pilz-Pfanne (Iglo) | HINWEIS: MIT APP 0.20 € REWE BONUS tiefgefroren, je 480-g-Pckg. oder Rahm-Königsgemüse tiefgefroren, je 500-g-Pckg. | 2,39 € · App 0,20 | 480 g | 4,98/kg
-Gemüsebrühe Vegan (Maggi) | ausreichend für 18 Liter, je Dose | 2,99 € | 1 Stk | 2,99/Stk
-Geräucherter schwarzer Heilbutt | Mittelstücke, reich an ungesättigten Fettsäuren, je 100 g | 2,79 € | 100 g | 27,90/kg
-Gold (Nescafé) | HINWEIS: MIT APP 1,00 € REWE BONUS versch. Sorten, löslicher Bohnenkaffee, je 200-g-Glas. | 6,99 € · App 1,00 | 200 g | 34,95/kg
-Gold Ananas Extra Sweet | Kl. I, je 1 kg | 1,99 € | 1 kg | 1,99/kg
-Gold Ananas Extra Sweet (Rewe Beste Wahl) | Kl. I, je 1 kg | 1,99 € | 1 kg | 1,99/kg
-Gorgonzola (Vinzenzmurr) | mit oder ohne Mascarpone, Weichkäse mit Blauschimmel, 3 Monate gereift 100 g | 1,99 € | 100 g | 19,90/kg
-Grasbrunner Kartoffelsalat | je 100 g | 0,59 € | 100 g | 5,90/kg
-Grüne Kiwi | Kl. I, je St. | 0,29 € | 1 Stk | 0,29/Stk
-Grüne Tafelbirnen (ja!) | Sorte: siehe Etikett, Kl. I, je 1-kg-Schale | 1,69 € | 1 kg | 1,69/kg
-Gulasch gemischt (Rewe Regional) | vom Schwein und Rind, je 500-g-Pckg. | 6,49 € | 500 g | 12,98/kg
-Gänse Schmaus (Laru) | je 125-g-Becher oder Griebenschmalz je 150-g-Becher | 1,59 € | 125 g | 12,72/kg
-Gänseschmalz (Laru) | je 130-g-Becher oder Griebenschmalz je 150-g-Becher | 1,59 € | 130 g | 12,23/kg
-Hackfleisch (Hofgut Schwaige) | 100 g | 0,99 € | 100 g | 9,90/kg
-Hackfleisch gemischt | vom Rind und Schwein, je 100 g | 0,99 € | 100 g | 9,90/kg
+## REWE · 21.12.–21.12.
 Hackfleisch gemischt (Hofgut Schwaige) | laufend frisch durchgedreht 100 g | 0,99 € | 100 g | 9,90/kg
-Hackfleisch gemischt | vom Schwein und Rind, je 100 g | 0,99 € | 100 g | 9,90/kg
-Hafer Drink Barista (Oatly) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 1-l-Pckg. | 1,79 € · App 0,10 | 1 l | 1,79/l
-Hartkäse (Mammutkäse) | österr., 45% Fett i.Tr., je 100 g | 2,49 € | 100 g | 24,90/kg
-Hausmacher Käse (Loose) | mit Kümmel je 200-g-Pckg.oder Quäse mild je 220-g-Pckg. | 2,69 € | 200 g | 13,45/kg
-Herren Hoodie (Bench) | Details im Prospekt | 24,99 € | 1 Stk | 24,99/Stk
-Herren Retroboxershort 3er-Pack (Bench) | Details im Prospekt | 15,99 € | 3 × 1 Stk | 5,33/Stk
-Herren Sportsocken 3 Paar (Bench) | Details im Prospekt | 9,99 € | 3 × 1 Stk | 3,33/Stk
-Herren-Jogginghose (Bench) | Details im Prospekt | 19,99 € | 1 Stk | 19,99/Stk
-Hitster Battle of the Generations (Jumbo) | Details im Prospekt – Preis variiert je nach Größe und Variante | 19,99 € | 1 Stk | 19,99/Stk
-Hummus (NOA) | versch. Sorten, je 175-g-Becher | 1,89 € | 175 g | 10,80/kg
-Hähnchen in Aspik (Metten) | versch. Sorten, je 100 g | 1,39 € | 100 g | 13,90/kg
-Hähnchenbrustfilet (Vinzenzmurr) | zart und saftig, natur 100 g | 1,29 € | 100 g | 12,90/kg
-Hähnchenschnitten Cordon bleu XXL | je 750-g-Pckg. | 5,99 € | 750 g | 7,99/kg
-Hähnchensteaks Pollo Fino | vom Oberschenkel, ohne Knochen, natur oder mariniert, je 100 g | 1,19 € | 100 g | 11,90/kg
-Hühner Frikassee (Iglo) | tiefgefroren, je 425-g-Btl. oder Tagliatelle Pilzpfanne tiefgefroren, je 450-g-Btl. | 2,99 € | 425 g | 7,04/kg
-Kabanos (Houdek) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 150-g-Pckg. | 1,99 € · App 0,10 | 150 g | 13,27/kg
-Kaffee Barista (Jacobs) | ganze Bohnen, versch. Sorten, je 1000-g-Pckg. | 12,99 € | 1000 g | 12,99/kg
-Kaffeekapseln Lungo (Jacobs) | versch. Sorten, je 10er-Pckg. oder Tassimo XL Kaffeepads Krönung je 136-g-Pckg. | 4,44 € | 136 g | 4,44/kg
-Kaffeepads (Senseo) | versch. Sorten, je 111-g-Btl. oder Kaffeepads Krönung je 125-g-Btl. | 2,22 € | 111 g | 20,00/kg
-Kalbs-Leber | je 100 g | 1,99 € | 100 g | 19,90/kg
-Kalbsrollbraten (Vinzenzmurr) | ohne Knochen, fein durchwachsen, aus nachhaltiger Erzeugung 100 g | 2,69 € | 100 g | 26,90/kg
-Karpfenfilet | je 100 g | 2,89 € | 100 g | 28,90/kg
-Kartoffel-Schupfnudeln Vegetarische (Bürger) | oder Schwäbische Eierspätzle je 1000-g-Btl. | 3,69 € | 1000 g | 3,69/kg
-Kernrauchschinken (Fleischwerke Zimmermann) | je 100 g | 1,79 € | 100 g | 17,90/kg
-Kesselschinken (Tarczyński) | Polnischer je 100 g | 1,49 € | 100 g | 14,90/kg
-Knusperente (Rewe Beste Wahl) | tiefgefroren, je 320-g-Pckg. | 5,29 € | 320 g | 16,53/kg
-Knödel (Pfanni) | versch. Sorten je 200-g-Pckg. | 1,49 € | 200 g | 7,45/kg
-Knödel (Pfanni) | versch. Sorten, je 200-g-Pckg. | 1,49 € | 200 g | 7,45/kg
-Kodiak Wildlachs (Krone Fisch) | oder Kodiak Königskrone je 150-g-Pckg. | 3,99 € | 150 g | 26,60/kg
-Kodiak Wildlachs (Krone Fisch) | je 80-g-Pckg. oder Räucher-Lachs je 150-g-Pckg. | 3,99 € | 80 g | 49,88/kg
-Kodiak Wildlachs (Rewe Feine Welt) | oder Graved Wildlachs je 100-g-Pckg. | 4,89 € | 100 g | 48,90/kg
-Kontaktgrill 3-in-1 (Vivess) | Details im Prospekt | 49,00 € | 1 Stk | 49,00/Stk
-Krönung (Jacobs) | HINWEIS: MIT APP 0,50 € REWE BONUS versch. Sorten, gemahlener Bohnenkaffee, je 500-g-Pckg. | 4,99 € · App 0,50 | 500 g | 9,98/kg
-Krönung Gold (Jacobs) | HINWEIS: MIT APP 0,50 € REWE BONUS versch. Sorten, gemahlener Bohnenkaffee, je 500-g-Pckg. | 4,99 € · App 0,50 | 500 g | 9,98/kg
-Kunststoff Schneidebretter | 3er-Set | 4,99 € | 3 × 1 Stk | 1,66/Stk
-Käse (Philadelphia) | versch. Sorten, je 195-g-Pckg. | 0,88 € | 195 g | 4,51/kg
-Lachssteak | ideal zum Braten und Grillen, je 100 g | 2,29 € | 100 g | 22,90/kg
-Lamm-Hüfte | natur oder mariniert, je 100 g | 2,49 € | 100 g | 24,90/kg
-Lamm-Lachse | gefroren/getaut, natur oder mariniert, je 100 g | 2,99 € | 100 g | 29,90/kg
-Leberkäsesemmel (Deli am Markt) | je St. | 1,80 € | 1 Stk | 1,80/Stk
-LED-Galaxie-und Sternenhimmel Projektor ASTRONAUT (Mebus) | Details im Prospekt | 14,99 € | 1 Stk | 14,99/Stk
-Led-Leselampe | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Leibniz Choco Edelherb (Bahlsen) | oder Vollmilch je 125-g-Pckg. | 1,79 € | 125 g | 14,32/kg
-Les Sauces Hollandaise (Thomy) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 250-ml-Pckg. | 0,99 € · App 0,10 | 250 ml | 3,96/l
-Lesehilfen | Details im Prospekt | 4,99 € | 3 × 1 Stk | 1,66/Stk
-Let’s do Gewürz (Ostmann) | versch. Sorten, je 70-g-Dose | 2,99 € | 70 g | 42,71/kg
-Limonade (Coca-Cola) | versch. Sorten, teilw. koffeinhaltig, je 1,25-l-Fl. zzgl. 0.25 Pfand | 0,88 € | 1,25 l | 0,70/l
-Low Carb Proteinriegel (Power System) | versch. Sorten, je 40-g-Pckg. | 1,29 € | 40 g | 32,25/kg
+
+## REWE · 21.12.–24.12.
+5 Minuten Terrine Nudeln in Rahmsauce (Maggi) | HINWEIS: MIT APP 0,20 € REWE BONUS je 61-g-Becher oder Maggi Asia Noodle Cup Chicken je 63-g-Becher | 0,99 € · App 0,20 | 61 g | 16,23/kg
+5 Münchner Weißwürste (Fleischwerke Zimmermann) | je 5 x 60-g-Pckg. | 2,69 € | 60 g | 8,97/kg
+Advents Bratwurst (Vinzenzmurr) | mit Emmentaler und Röstzwiebeln 100 g | 1,79 € | 100 g | 17,90/kg
+Advents Schinkensemmel (Vinzenzmurr) | an der heißen Theke Stk. | 4,20 € | 1 Stk | 4,20/Stk
+Adventsleberwurst (Vinzenzmurr) | über heißem Buchenholz mild geräuchert, verfeinert mit fruchtig-süßem Bratapfel und weihnachtlichen Gewürzen 100 g | 1,79 € | 100 g | 17,90/kg
+Adventsschinken (Vinzenzmurr) | roh, zum Selberbacken, täglich frisch, aus bayerischer Aufzucht im Freiluftstall 100 g | 1,69 € | 100 g | 16,90/kg
+Adventsschinken (Vinzenzmurr) | roh, zum Selberbacken, täglich frisch, aus bayerischer Aufzucht im Freiluftstall oder gebacken, mit Honig und weihnacht… | 1,69 € | 100 g | 16,90/kg
+Alles Gute (Milka) | HINWEIS: MIT APP 0,10 € REWE BONUS Pralinés Dessert au chocolat, je 110-g-Pckg. | 1,79 € · App 0,10 | 110 g | 16,27/Stk
+Almighurt (Ehrmann) | HINWEIS: MIT APP 0.10€ REWE BONUS versch. Sorten, je 150-g-Becher | 0,39 € · App 0,10 | 150 g | 2,60/kg
+Almighurt (Ehrmann) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 150-g-Becher | 0,39 € · App 0,10 | 150 g | 2,60/kg
+Alta Badia (Mila) | ital. Hartkäse, mind. 50% Fett i.Tr., je 100 g | 1,99 € | 100 g | 19,90/kg
+Ananas Extra Sweet | Kl. I, je 1 kg | 1,29 € | 1 kg | 1,29/kg
+Ananas Extra Sweet | Extra Sweet Kl. I, je 1 kg | 1,29 € | 1 kg | 1,29/kg
+Angus Irish Beef Burger Patties (Butcher’s Burger) | oder Beef Rindfleisch Burger Patties je 230-g-Pckg. | 3,99 € | 230 g | 17,35/kg
+Antipasti Variation (Rewe Feine Welt) | je 100-g-Pckg. | 3,99 € | 100 g | 39,90/kg
+Aspik­-Aufschnitt (Reinert) | versch. Sorten, je 100 g | 1,29 € | 100 g | 12,90/kg
+Baby Spinat (Rewe Beste Wahl) | Kl. I, je 250-g-Schale | 1,79 € | 250 g | 7,16/kg
+Badreiniger Ozeanfrische (Sagrotan) | je 750-ml-Fl. oder Allzweckreiniger Frischeduft, je 1,5-l-Fl. | 2,79 € | 750 ml | 3,72/l
+Baguette (Meggle) | Kräuterbutter, je 160-g-Pckg. | 0,99 € | 160 g | 6,19/kg
+Baguette Kräuterbutter (Meggle) | je 160-g-Pckg. | 0,99 € | 160 g | 6,19/kg
+Barbarieentenbrust (Rewe Beste Wahl) | tiefgefroren, je 400-g-Pckg. | 6,49 € | 400 g | 16,22/kg
+Bella Crema Kaffee (Melitta) | HINWEIS: MIT APP 1,00 € REWE BONUS versch. Sorten, ganze Bohnen, je 1000-g-Btl. | 11,99 € · App 1,00 | 1000 g | 11,99/kg
+Bio Mini Cherry Rispentomaten Delizioso (Rewe Bio) | Kl. II, je 250-g-Schale | 1,79 € | 250 g | 7,16/kg
+Bio Orangen (Rewe Bio) | Sorte: siehe Etikett, Kl. I, je 1-kg-Netz | 1,99 € | 1 kg | 1,99/kg
+Bio Tee (Volvic) | oder Vitamin+ versch. Sorten, je 0,75-l-Fl. zzgl. 0.25 Pfand | 1,29 € | 0,75 l | 1,72/l
+Bio Zitronen (Rewe Bio) | Sorte: siehe Etikett, Kl. I, je 500-g-Netz | 1,00 € | 500 g | 2,00/kg
+Bio-Speisekartoffeln | Sorte und Kocheigenschaft: Siehe Etikett, Qualität I, je 1,5-kg-Btl. | 1,89 € | 1,5 kg | 1,26/kg
+Brew (Bundaberg) | versch. Sorten, je 0,33-l-Fl. zzgl. 0.08 Pfand | 0,99 € | 0,33 l | 3,00/l
+Brotaufstrich (Popp) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 150-g-Becher | 1,29 € · App 0,10 | 150 g | 8,60/kg
+Brotaufstrich (Popp) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 150-g-Becher | 1,29 € · App 0,10 | 150 g | 8,60/kg
+Bud Beer (Anheuser Busch) | je 0,33-l-Dose zzgl. 0.25 Pfand | 0,99 € | 0,33 l | 3,00/l
+Bundmöhren | Kl. I, je Bund | 1,49 € | 1 Stk | 1,49/Stk
+Bundmöhren | Kl. I, je Bund | 1,49 € | 1 kg | 1,49/kg
+Butterkäse (Bonbel) | frz. halbf. Schnittkäse, 48% Fett i.Tr., je 100 g | 1,79 € | 100 g | 17,90/kg
+Butterkäse (Bonbel) | franz. halbf. Schnittkäse, 48% Fett i.Tr., je 100 g | 1,79 € | 100 g | 17,90/kg
+Bärchen-Wurst Mortadella (Reinert) | je 115-g-Pckg. oder Bärchen-Streich cremiger Brotaufstrich, je 125-g-Pckg. | 1,49 € | 115 g | 12,96/kg
+Caffe Latte (Starbucks) | koffeinhaltig, je 220-ml-Becher | 1,49 € | 220 ml | 6,77/l
+Chili-Garnelen | in einer fein pikanten Chili-Sauce, hausgemacht 100 g | 3,49 € | 100 g | 34,90/kg
+Chips (Pringles) | versch. Sorten, je 185-g-Dose | 1,49 € | 185 g | 8,05/kg
+Choco & Cake (Milka) | je 175-g-Pckg. oder Tender Milch, je 5 x 37-g-Pckg. | 1,99 € | 175 g | 11,37/kg
+Choco Wafer (Milka) | je 5 x 30-g-Pckg. oder Choco Minis je 5 x 37-g-Pckg. | 1,99 € | 30 g | 13,27/kg
+Cola (Coca-Cola) | versch. Sorten, koffeinhaltig, je 2-l-Fl. zzgl. 0.25 Pfand | 1,29 € | 2 l | 0,65/l
+Cola (Coca-Cola) | koffeinhaltig, je 20 x 0,5-l-Fl.-Kasten zzgl. 4.50 Pfand | 12,99 € | 0,5 l | 1,30/l
+Cola (Coca-Cola) | Fanta, Sprite oder Mezzo Mix versch. Sorten, je 12 x 1-l-Fl.-Kasten zzgl. 3.30 Pfand | 9,99 € | 1 l | 0,83/l
+Cremissimo Salted Caramel (Langnese) | je 825-ml-Becher oder Cremissimo Bourbon Vanille je 1300-ml-Becher | 1,49 € | 825 ml | 1,81/l
+Crispy Chickimicki Burger Vegan (The Vegetarian Butcher) | je 180-g-Pckg. oder Vivera Veganes Schnitzel Hähnchen Art, je 200-g-Pckg. | 2,49 € | 180 g | 13,83/kg
+Crunchips (Lorenz) | Paprika, je 150-g-Btl. oder Pommels je 75-g-Btl. | 0,88 € | 150 g | 5,87/kg
+Crunchy Cream (Ovomaltine) | je 380-g-Glas | 3,49 € | 380 g | 9,18/kg
+Crémant de Loire (LaCheteau) | Brut je 0,75-l-Fl. | 5,99 € | 0,75 l | 7,99/l
+Cubix Boxen-Set (Tupperware) | Details im Prospekt | 7,99 € | 2 × 1 Stk | 4,00/Stk
+Delights Kauknochen (8in1) | je 85-g-Pckg. oder Triple Flavour Hundesnack je 113-g-Btl. | 3,99 € | 85 g | 46,94/kg
+Delights Kauknochen L (8in1) | je 85-g-Pckg. oder Triple Flavour Hundesnack je 113-g-Btl. | 3,99 € | 85 g | 46,94/kg
+Delikatess Senf (Thomy) | mittelscharf, je 200-ml-Tube | 0,99 € | 200 ml | 4,95/l
+Deospray (Fa) | versch. Sorten, je 150-ml-Dose | 1,29 € | 150 ml | 8,60/l
+Der Klassiker (Ovomaltine) | mit Kakao und Malz, je 500-g-Dose | 5,49 € | 500 g | 10,98/kg
+Der Sahnige (Exquisa) | je 200-g-Pckg. | 0,99 € | 200 g | 4,95/kg
+Dijon-Senf (Maille) | versch. Sorten, je 200-ml-Glas | 1,99 € | 200 ml | 9,95/l
+Dorade Royale | festes, weißes, sehr schmackhaftes Fleisch, ideal zum Braten oder Grillen, je 100 g | 1,59 € | 100 g | 15,90/kg
+Edle Matjesfilets (Nadler) | HINWEIS: MIT APP 0,20 € REWE BONUS Nordische Art, je 300-g-Pckg. oder Sahne Heringsfilets mit Zwiebel, Gurke und Apfel,… | 2,49 € · App 0,20 | 300 g | 8,30/kg
+Edle Matjesfilets Nordische Art (Nadler) | HINWEIS: MIT APP 0.20 € REWE BONUS, je 300-g-Pckg. oder Sahne Heringsfilets mit Zwiebel, Gurke und Apfel, je 380-g-Bech… | 2,49 € · App 0,20 | 300 g | 8,30/kg
+Eiscreme (Häagen Dazs) | Macadamia Nut Brittle, je 460-ml-Becher | 3,99 € | 460 ml | 8,67/l
+Eisrolle Fürst-Pückler-Art (Rewe Beste Wahl) | je 1000-ml-Pckg. | 2,29 € | 1000 ml | 2,29/l
+Eistee (Fuze Tea) | versch. Sorten, je 1,25-l-Fl. zzgl. 0.25 Pfand | 0,99 € | 1,25 l | 0,79/l
+Emmentaler | aus regionaler Milch hergestellt, ein vielfältiger Klassiker 100 g | 1,19 € | 100 g | 11,90/kg
+Energy Drink (Effect) | versch. Sorten, koffeinhaltig, je 0,33-l-Dose zzgl. 0.25 Pfand | 0,69 € | 0,33 l | 2,09/l
+Energy Drink (28 Black) | versch. Sorten, koffeinhaltig, je 0,25-l-Dose zzgl. 0.25 Pfand | 0,99 € | 0,25 l | 3,96/l
+Entrecote von der Färse (Rewe Feine Welt) | SB-verpackt, je 1 kg | 39,99 € | 1 kg | 39,99/kg
+Erdbeere Himbeere in Apfel (HiPP) | je 125-g-Glas oder Pfirsich in Apfel, je 190-g-Glas | 1,11 € | 125 g | 8,88/kg
+Erfrischungsgetränke (Schweppes) | versch. Sorten, je 1,25-l-Fl. zzgl. 0.25 Pfand auch als Zero | 1,49 € | 1,25 l | 1,19/l
+Espresso Lungo Kaffeekapseln (Lavazza) | je 56-g-Pckg. oder Espresso je 57-g-Pckg. | 2,99 € | 56 g | 53,39/kg
+Family Mix (Rewe Beste Wahl) | je 300-g-Btl. | 1,59 € | 300 g | 5,30/kg
+Feine Butter (Meggle) | oder Streichzart versch. Sorten, je 250-g-Pckg./Becher | 0,99 € | 250 g | 3,96/kg
+Feine Milde (Tchibo) | oder Caffé Crema Kaffeepads je 252-g-Btl. | 4,99 € | 252 g | 19,80/kg
+Feine Milde (Tchibo) | gemahlen, je 500-g-Btl. oder ganze Bohnen, je 2 x 250-g-Pckg. | 7,99 € | 500 g | 15,98/kg
+Feine Milde (Tchibo) | gemahlen oder ganze Bohnen, je 500-g/2 x 250-g-Pckg. | 7,99 € | 500 g | 15,98/kg
+Feinjoghurt (Mövenpick) | versch. Sorten, je 150-g-Becher | 0,69 € | 150 g | 4,60/kg
+Feinschmecker Sauce (Knorr) | versch. Sorten, ausreichend für 250 ml, je Btl. | 0,79 € | 250 ml | 3,16/l
+Feinwaschmittel (Perwoll) | versch. Sorten, je 27-WL-Fl. | 4,99 € | 27 × 1 Stk | 0,18/Stk
+Fertigteig Croissants (Knack & Back) | je 240-g-Dose oder Fertigteig Sonntags-Brötchen je 400-g-Dose | 1,69 € | 240 g | 7,04/kg
+Fertigteig Croissants vegan (Knack & Back) | je 240-g-Dose oder Fertige Sonntags-Brötchen je 400-g-Dose | 1,69 € | 240 g | 7,04/kg
+Feuchttücher Sensitive XXL (Pampers) | je 4 x 80-St.-Pckg. oder Feuchte Tücher Aqua Soft, je 4 x 48-St.-Pckg. | 7,29 € | 4 × 1 Stk | 1,82/Stk
+Filoncino Walnuss-Honig (Rewe Feine Welt) | je 400-g-Pckg. | 1,99 € | 400 g | 4,97/kg
+Finello Reibekäse (Arla) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 150-g-Pckg. | 1,49 € · App 0,10 | 150 g | 9,93/kg
+Fix Bolognese Unsere Beste! (Knorr) | oder Fix Air Fryer Mediterrane Hackbällchen je 38-g-Btl. | 0,39 € | 38 g | 10,26/kg
+Flammkuchen Elsasser Art (Original Wagner) | tiefgefroren, je 300-g-Pckg. oder Steinofen Pizza Salami tiefgefroren, je 320-g-Pckg. | 1,49 € | 300 g | 4,97/kg
+Fleischsalat | je 100 g | 1,39 € | 100 g | 13,90/kg
+Fleischsalat (Homann) | versch. Sorten, je 200-g-Becher | 1,49 € | 200 g | 7,45/kg
+Fleur de Sel (Rewe Feine Welt) | Handgeschöpftes Meersalz, je 130-g-Glas | 2,49 € | 130 g | 19,15/kg
+Fleur de Sel (Rewe Feine Welt) | feinstes handgeschöpftes Meersalz, je 130-g-Glas | 2,49 € | 130 g | 19,15/kg
+Flugentenbrustsalat | mit Mandarinen und Frühlingszwiebeln 100 g | 2,99 € | 100 g | 29,90/kg
+Französische Baguette-Salami | oder Ring-Salami in frischer Bergluft gereift, je 100 g | 2,29 € | 100 g | 22,90/kg
+Frischkäsecreme (Rewe) | versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
+Fusion Peanuts Paprika Flamed Style (Ültje) | HINWEIS: MIT APP 0,10 € REWE BONUS je 150-g-Btl. oder Erdnüsse geröstet & gesalzen, je 180-g-Btl. | 1,69 € · App 0,10 | 150 g | 11,27/kg
+Geflügel Mortadella (Wiesenhof) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 100-g-Pckg. | 1,19 € · App 0,10 | 100 g | 11,90/kg
+Geflügel-Würstel (Höhenrainer) | je 100 g | 1,29 € | 100 g | 12,90/kg
+Gefrierdosen-Set (Tupperware) | Details im Prospekt | 9,99 € | 2 × 1 Stk | 5,00/Stk
+Gefüllte Gnocchi vegan (Bürger) | versch. Sorten, je 300-g-Btl. | 1,79 € | 300 g | 5,97/kg
+Gekochtes Mett (Tannenhof) | in Gelee je 100 g | 1,29 € | 100 g | 12,90/kg
+Genuss Pur Pasta (3 Glocken) | versch. Ausformungen, je 500-g-Btl. | 0,99 € | 500 g | 1,98/kg
+Geschenkbox | mit zwei Mini Grünpflanzen, stilvoll arrangiert in Keramik, je Set | 8,88 € | 1 Stk | 8,88/Stk
+Geschirrspülmittel Sensitive Aloe Vera (Pril) | HINWEIS: MIT APP 0,10 € REWE BONUS je 450-ml-Fl. oder Geschirrspülmittel Original, je 675-ml-Fl. | 1,39 € · App 0,10 | 450 ml | 3,09/l
+Gewürz-Ketchup (Hela) | versch. Sorten, je 800-ml-Fl. | 1,99 € | 800 ml | 2,49/l
+Gewürz-Ketchup (Hela) | Curry versch. Sorten, je 800-ml-Fl. | 1,99 € | 800 ml | 2,49/l
+Gewürzgurken (Kühne) | 360-g-Abtropfgew., je 670-g-Glas | 1,79 € | 360 g | 4,97/kg
+Gewürzgurken (Kühne) | 190-g-Abtropfgew., je 330-g-Glas | 1,49 € | 190 g | 7,84/kg
+Ginger Beer (Fever-Tree) | oder Pink Grapefruit je 0,5-l-Fl. zzgl. 0.15 Pfand | 1,89 € | 0,5 l | 3,78/l
+Glaskaraffen (Sodastream) | Details im Prospekt | 17,99 € | 2 × 1 Stk | 8,99/Stk
+Glutenfreies Landbrot (Schär) | u. laktosefrei je 375-g-Pckg. oder Meisterbäckers Classic gluten- und laktosefrei je 330-g-Pckg. | 2,79 € | 375 g | 7,44/kg
+Goldene Kiwi (Jingold) | Kl. I, je St. | 0,59 € | 1 Stk | 0,59/Stk
+Gorgonzola (Galbani) | ital. Weichkäse mit Blauschimmel, 48% Fett i.Tr., je 100 g | 1,49 € | 100 g | 14,90/kg
+Gorgonzola | mit oder ohne Mascarpone, Weichkäse mit Blauschimmel, 3 Monate gereift 100 g | 1,99 € | 100 g | 19,90/kg
+Gouda Chips (Frico) | holl. Schnittkäse, 51% Fett i.Tr., je 100 g | 0,89 € | 100 g | 8,90/kg
+Gouda Jung (Frico) | holl. Schnittkäse, 51% Fett i.Tr., je 100 g | 0,89 € | 100 g | 8,90/kg
+Grana Padano (Rewe Feine Welt) | g.U., ital. Hartkäse, über 24 Monate gereift, je 150-g-Pckg. | 2,99 € | 150 g | 19,93/kg
+Greek Style Spare Ribs (Butcher’s Barbecue) | schonend gegarte Schweinerippchen mit Marinade, je 550-g-Pckg. | 7,99 € | 550 g | 14,53/kg
+Grießpudding (Müller) | versch. Sorten, je 160-g-Becher | 0,39 € | 160 g | 2,44/kg
+Grillbutler | je Pckg. inkl. 2 Kühlpacks | 9,99 € | 1 Stk | 9,99/Stk
+Hackfleisch gemischt (Rewe Regional) | vom Rind und Schwein, je 250-g-Pckg. | 2,49 € | 250 g | 9,96/kg
+Hafer-Porridge (Kölln) | HINWEIS: MIT APP 0,20 € REWE BONUS Beere, je 375-g-Pckg. oder Hafer-Müsli Schoko & Keks, je 500-g-Pckg. | 2,49 € · App 0,20 | 375 g | 6,64/kg
+Hafer-Porridge Beere (Kölln) | HINWEIS: MIT APP 0.20 € REWE BONUS je 375-g-Pckg. oder Hafer-Müsli Schoko & Keks, je 500-g-Pckg. | 2,49 € · App 0,20 | 375 g | 6,64/kg
+Haltbare Milch (Weihenstephan) | 1,5/3,5% Fett, je 1-l-Pckg. | 0,99 € | 1 l | 0,99/l
+Hell (Benediktiner Weissbier) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 14,99 € | 0,5 l | 1,50/l
+Hell (Starnberger Brauhaus) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 14,99 € | 0,5 l | 1,50/l
+Helles Italien Essig (Rewe Feine Welt) | Italien je 250-ml-Fl. | 3,99 € | 250 ml | 15,96/l
+Helles Italien Essig (Rewe Feine Welt) | je 250-ml-Fl. | 3,99 € | 250 ml | 15,96/l
+Hot Chicken Ramen (Samyang) | HINWEIS: MIT APP 0,50 € REWE BONUS Carbonara Flavour, je 130-g-Btl. oder Hot Chicken Ramen Cheese Flavour, je 140-g-Btl. | 1,99 € · App 0,50 | 130 g | 15,31/kg
+Hot Chicken Ramen Carbonara Flavour (Samyang) | HINWEIS: MIT APP 0.50 € REWE BONUS je 130-g-Btl. oder Hot Chicken Ramen Cheese Flavour, je 140-g-Btl. | 1,99 € · App 0,50 | 130 g | 15,31/kg
+Hähnchen Raclettefleisch | oder Puten-Raclettefleisch je 100 g | 1,49 € | 100 g | 14,90/kg
+Hähnchen-Brustfilet | je 100 g | 1,49 € | 100 g | 14,90/kg
+Hähnchen-Brustfilet XXL (Burgland) | Teilstück, je 1000-g-Pckg. | 9,99 € | 1000 g | 9,99/kg
+Hähnchen-Filetstreifen Klassik (Bernard Matthews) | je 125-g-Pckg. oder Hähnchenbrust Filetstücke je 150-g-Pckg. | 2,29 € | 125 g | 18,32/kg
+Hähnchen-Fleischwurst (Gutfried) | HINWEIS: MIT APP 0.20 € REWE BONUS würzig-frisch, je 350-g-Pckg. oder GeflügelFleischwurst fein-würzig, je 400-g-Pckg | 2,79 € · App 0,20 | 350 g | 7,97/kg
+Hähnchensalami | versch. Sorten, je 100 g | 1,99 € | 100 g | 19,90/kg
+Iberico Fuetec Spanische Salami (ElPozo) | je 150-g-Pckg. oder Original Fuetec spanische Salami luftgetrocknet, je 170-g-Pckg. | 2,59 € | 150 g | 17,27/kg
+Ice Cream Salted Caramel & Australian Macadamia (Nuii) | oder Vanilla & Chocolate je 3 x 90-ml-Pckg. | 1,99 € | 90 ml | 7,37/l
+Ingwer Shot Apfel-Zitrone (Rewe to go) | je 125-ml-Fl. zzgl. 0.25 Pfand | 1,59 € | 125 ml | 12,72/l
+Irische Rinderrouladen (Metzgerei Black Premium) | aus der Oberschale, je 100 g | 1,99 € | 100 g | 19,90/kg
+Italien Allrounder (Just Spices) | je 57-g-Dose oder Mexican Allrounder je 79-g-Dose | 2,99 € | 57 g | 52,46/kg
+Japan Snack-Mix (Golden Turtle) | je 150-g-Pckg. | 1,99 € | 150 g | 13,27/kg
+Kabeljau-Rückenfilet | praktisch grätenfrei, je 100 g | 3,79 € | 100 g | 37,90/kg
+Kaffee Auslese (Melitta) | HINWEIS: MIT APP 0,50 € REWE BONUS versch. Sorten, gemahlener Bohnenkaffee, je 500-g-Pckg. | 4,99 € · App 0,50 | 500 g | 9,98/kg
+Kaffee Classic (Nescafé) | löslicher Bohnenkaffee, je 200-g-Glas | 5,99 € | 200 g | 29,95/kg
+Kaffeesticks Classic 2in1 (Jacobs) | je 124-g-Pckg. oder 3in1 Classic je 120-g-Pckg. | 1,99 € | 124 g | 16,05/kg
+Kakaodrink (Chocomel) | je 1-l-Pckg. | 1,49 € | 1 l | 1,49/l
+Kalbs-Filet | je 100 g | 4,49 € | 100 g | 44,90/kg
+Kalbs-Tafelspitz | je 100 g | 1,99 € | 100 g | 19,90/kg
+Kaminwurzerl (Metzgerei Wilhelm Brandenburg) | versch. Sorten, je 100-g-Pckg. | 1,99 € | 100 g | 19,90/kg
+Kammmuschelfleisch | getaut, je 100 g | 4,89 € | 100 g | 48,90/kg
+Kaninchen | mit Kopf und Nieren, SB-verpackt, je 1 kg | 12,99 € | 1 kg | 12,99/kg
+Kartoffelsalate (Popp) | oder Coleslaw-Salat je 400-g-Pckg. | 1,89 € | 400 g | 4,72/kg
+Kasseler Nacken (Metzgerei Wilhelm Brandenburg) | ohne Knochen, am Stück, SB-verpackt, je 1 kg | 8,99 € | 1 kg | 8,99/kg
+Katzentrockennahrung (Perfect Fit) | versch. Sorten, je 750-g-Btl. | 2,99 € | 750 g | 3,99/kg
+Kinder Schoko-Bons (Ferrero) | je 200-g-Btl. oder Bueno je 214-g-Pckg. | 2,99 € | 200 g | 14,95/kg
+Kinder Schoko-Bons (Ferrero) | je 200-g-Btl. oder Bueno je 10 x 21,5-g-Pckg. | 2,99 € | 200 g | 14,95/kg
+Kit Kat Tafel Cookie Dough (Nestlé) | Cookie Dough je 99-g-Tafel oder Kit Kat 4 x 41,5-g-Pckg. | 1,79 € | 99 g | 18,08/kg
+Kit Kat Tafel Cookie Dough (Nestlé) | je 119-g-Pckg. oder Kit Kat Tafel White je 41,5-g-Tafel | 1,79 € | 119 g | 15,04/kg
+Kleine Mahlzeit (Frosta) | versch. Sorten, tiefgefroren, je 375-g-Btl. | 1,99 € | 375 g | 5,31/kg
+Klostergold (Kloster Scheyern) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 13,99 € | 0,5 l | 1,40/l
+Knackige Wiener (Vinzenzmurr) | zart geräuchert 100 g | 1,49 € | 100 g | 14,90/kg
+Knoppers (Storck) | oder Knoppers Nussriegel je 8 x 25/5 x 40-g-Pckg. | 1,49 € | 40 g | 7,45/kg
+Knusper Minis (Leerdammer) | versch. Sorten, je 150-g-Pckg. | 2,22 € | 150 g | 14,80/kg
+Koch Sahne (Weihenstephan) | 15% Fett, je 250-g-Pckg. | 1,29 € | 250 g | 5,16/kg
+Kroketten (McCain) | tiefgefroren, je 500-g-Btl. oder Kroketten Trio tiefgefroren, je 600-g-Btl. | 1,69 € | 500 g | 3,38/kg
+Krug mit Bechern | Details im Prospekt | 7,99 € | 5 × 1 Stk | 1,60/Stk
+Kräuter-Butter (Meggle) | je 5 x 20-g-Pckg. oder Kräuter-Tube Vegan je 80-ml-Tube | 1,49 € | 20 g | 14,90/kg
+Kräuter-Tube Vegan (Meggle) | je 80-ml-Tube oder Kräuter-Butter je 5 x 20-g-Pckg. | 1,49 € | 80 ml | 18,63/l
+Kräutertee Pfefferminze (Teekanne) | je 45-g-Pckg. oder Früchtetee Waldbeere je 50-g-Pckg. | 1,49 € | 45 g | 33,11/kg
+Käsekrainer (Berger) | oder Debrecziner je 100 | 1,29 € | 12,90/kg
+Käsekrainer (Berger) | oder Debrecziner je 100 g | 1,29 € | 100 g | 12,90/kg
+Käsescheiben (Grünländer) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 140-g-Pckg. | 1,49 € · App 0,10 | 140 g | 10,64/kg
+Lachsfilet (Deutsche See) | mit Haut, praktisch grätenfrei, je 250-g-Schale | 4,99 € | 250 g | 19,96/kg
+Lachsfilets | mit Haut, aus Aquakultur Norwegens, natur oder mariniert, je 100 g | 2,29 € | 100 g | 22,90/kg
+Lachsfilets (Costa) | portioniert, tiefgefroren, je 420-g-Pckg. | 12,99 € | 420 g | 30,93/kg
+Lachsforelle | rotfleischig, ideal zum Braten und Garen in Folie, je 100 g | 1,39 € | 100 g | 13,90/kg
+Lamm Kotelett | natur, je 100 g | 1,99 € | 100 g | 19,90/kg
+Lamm-Keule | mit Röhrenknochen, je 100 g | 1,29 € | 100 g | 12,90/kg
+Landbrot (Schär) | gluten- u. laktosefrei je 275-g-Pckg. oder Meisterbäckers Classic gluten- und laktosefrei je 330-g-Pckg. | 2,79 € | 275 g | 10,15/kg
+Le Gruyère (Rewe Feine Welt) | AOP Schweizer Hartkäse, 12 Monate höhlengereift, je 150-g-Pckg. | 3,49 € | 150 g | 23,27/kg
+Leber-Pastete (Wiltmann) | versch. Sorten, je 100-g-Pckg. | 1,49 € | 100 g | 14,90/kg
+Leberkäse (Neuburger) | österreichische Spezialität, je 100 g | 1,99 € | 100 g | 19,90/kg
+Limonade (Bionade) | versch. Sorten, je 12 x 0,33-l-Fl.-Kasten zzgl. 2.46 Pfand | 8,99 € | 0,33 l | 2,27/l
+Litschis | Kl. I, je 100 g | 0,55 € | 100 g | 5,50/kg
+Louisiana Flusskrebse (Meine Lieblinge) | oder White Tiger Garnele, je 80-g-Pckg. | 2,39 € | 80 g | 29,88/kg
 Lyoner im Ring (Vinzenzmurr) | über Buchenholz geräuchert kg | 9,90 € | 1 kg | 9,90/kg
-Mailänder Salami Strafino (Citterio) | je 100 g | 1,99 € | 100 g | 19,90/kg
-Mais Hähnchen Schnitzel (Rewe Feine Welt) | SB-verpackt, je 1 kg | 17,90 € | 1 kg | 17,90/kg
-Manchego Curado (Garcia Baquero) | span. Hartkäse, mind. 60% Fett i.Tr., je 100 g | 2,79 € | 100 g | 27,90/kg
-Mandeldrink (Alpro) | Ungesüßt oder Barista Kokosdrink je 1-l-Pckg. | 1,99 € | 1 l | 1,99/l
-Mandeldrink Ungesüßt (Alpro) | Ungesüßt oder Barista Kokosdrink je 1-l-Pckg. | 1,99 € | 1 l | 1,99/l
-Mango (Rewe Beste Wahl) | Sorte: siehe Etikett, Kl. I, je St. | 1,79 € | 1 Stk | 1,79/Stk
-Meistersalate (Popp) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 200-g-Pckg. | 1,79 € · App 0,10 | 200 g | 8,95/kg
-Meistersalate (Popp) | HINWEIS: MIT APP 0,10 € REWE BONUS oder Farmersalat je 200-g-Pckg. | 1,79 € · App 0,10 | 200 g | 8,95/kg
-Melonen Mix (Rewe to go) | je 300-g-Schale | 2,39 € | 300 g | 7,97/kg
-Mineralwasser (Adelholzener) | versch. Sorten, je 12 x 1-l-Fl.-Kasten zzgl. 4.80 Pfand | 6,49 € | 1 l | 0,54/l
-Mineralwasser (Gerolsteiner) | versch. Sorten, je 6 x 1,5-l-Fl.-Pckg. zzgl. 1.50 Pfand | 4,69 € | 1,5 l | 0,52/l
-Miracel Whip Salatcreme Original (Kraft) | je 500-ml-Glas | 1,49 € | 500 ml | 2,98/l
-Mohn-Strudel (Ölz) | oder Nuss-Strudel Feines Hefefeingebäck mit 57% Mohn- oder Nussfüllung, je 350-g-Pckg. | 1,99 € | 350 g | 5,69/kg
-Monte Maxi (Zott) | 5x60g, je 6 x 55-g-Becher | 1,49 € | 60 g | 4,52/kg
-Monte Schoko (Zott) | Schoko, je 6 x 55-g-Becher-Pckg. | 1,49 € | 55 g | 4,52/kg
-Mousse (Nestlé) | versch. Sorten, je 4 x 57-g-BecherPckg. | 1,99 € | 57 g | 8,73/kg
-Mousse (Rewe Feine Welt) | versch. Sorten, je 70-g-Glas-Pckg. | 1,49 € | 70 g | 21,29/kg
-Mousse au Chocolat (Nestlé) | versch. Sorten, je 4 x 57-g-Becher-Pckg. | 1,99 € | 57 g | 8,73/kg
-Mousse au Chocolat (Rewe Feine Welt) | versch. Sorten, je 70-g-Glas-Pckg. | 1,49 € | 70 g | 21,29/kg
-Murroc-Schinkenansbacher (Vinzenzmurr) | hergestellt mit Murrocfleisch, aus bester Tierwohlhaltung 100 g | 1,69 € | 100 g | 16,90/kg
-Murroc-Schinkenspeck (Vinzenzmurr) | hergestellt mit Murrocfleisch, aus bester Tierwohlhaltung 100 g | 1,69 € | 100 g | 16,90/kg
-Mymochi Kuscheltiere (Nici) | Details im Prospekt – Preis variiert je nach Größe und Variante | 12,99 € | 1 Stk | 12,99/Stk
-Münchner Hell (Hacker-Pschorr) | BV versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 4.50 Pfand | 12,99 € | 0,5 l | 1,30/l
-Münchner Schweinswürstl (Vinzenzmurr) | täglich frisch hergestellt 100 g | 1,49 € | 100 g | 14,90/kg
-Near Water (Hella) | versch. Sorten, je 0,75-l-Fl. zzgl. 0.25 Pfand | 0,59 € | 0,75 l | 0,79/l
-Neuburger | österreichische Spezialität, je 100 g | 1,79 € | 100 g | 17,90/kg
-Nimm2 Lachgummi (Storck) | oder Softies versch. Sorten, je 250-g-Pckg. | 0,99 € | 250 g | 3,96/kg
-Norwegischer Räucherlachs (Vinzenzmurr) | von Hand trockengesalzen traditionell über heimischen Hölzern kalt geräuchert, milder Geschmack und festes Fleisch 100 g | 4,99 € | 100 g | 49,90/kg
-Nuss Rebell (Käse Rebellen) | oder Pfeffer Rebell Schnittkäse, mind. 50% Fett i.Tr., je 100 g | 1,99 € | 100 g | 19,90/kg
-Ofen Chips (Funny Frisch) | Paprika, je 115-g-Btl. oder Chipsfrisch ungarisch, je 150-g-Btl. | 0,89 € | 115 g | 7,74/kg
-Olivenöl (De Cecco) | versch. Sorten, je 500-ml-Fl. | 5,99 € | 500 ml | 11,98/l
-Omas Kartoffelsalat (Kühlmann) | oder Farmersalat je 400-g-Becher | 1,79 € | 400 g | 4,47/kg
-Original (Löwenbräu) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,99 € | 0,5 l | 1,10/l
-Original (Oreo) | je 154-g-Rolle oder Double Stuff je 157-g-Rolle | 1,11 € | 154 g | 7,21/kg
-Original (Leerdammer) | HINWEIS: MIT APP 10% REWE BONUS holl. Schnittkäse, 45% Fett i.Tr., je 100 g | 1,11 € | 100 g | 11,10/kg
-Original Irische Butter (Kerrygold) | oder Extra je 250-g-Pckg. | 1,29 € | 250 g | 5,16/kg
-Original Irische Butter (Kerrygold) | oder Extra je 250-g-Pckg./ Becher | 1,29 € | 250 g | 5,16/kg
-Original Ungarische Salami (Pick) | oder Paprika Kolbasz je 100 g | 2,49 € | 100 g | 24,90/kg
-Pacific Prawns (Costa) | tiefgefroren, je 215-g-Btl. | 7,99 € | 215 g | 37,16/kg
-Parmigiano Reggiano | ital. Hartkäse, ca. 22 Monate gereift, mind. 32% Fett i.Tr., je 100 g | 2,69 € | 100 g | 26,90/kg
-Passionsfrüchte | je 3-St.-Schale | 1,49 € | 3 × 1 Stk | 0,50/Stk
-Pasta La Collezione (Barilla) | oder Al Bronzo versch. Ausformungen, je 500-g-Pckg. | 1,29 € | 500 g | 2,58/kg
-Pasta Rustica (Steinhaus) | versch. Sorten, je 200-g-Btl. | 1,69 € | 200 g | 8,45/kg
-Pasta Saucen (Heinz) | versch. Sorten, je 220-ml-Fl. | 1,49 € | 220 ml | 6,77/kg
-Pasta Spezialitäten Collezione (Barilla) | oder Al Bronzo versch. Ausformungen, je 500-g-Pckg. | 1,29 € | 500 g | 2,58/kg
-Pasteis de Nata (Rewe Feine Welt) | tiefgefroren, je 240-g-Pckg. | 2,29 € | 240 g | 9,54/kg
-Pepsi Cola (Pepsi) | HINWEIS: MIT APP 0,30 € REWE BONUS versch. Sorten, koffeinhaltig, je 6 x 0,5-l-Fl.-Pckg. zzgl. 1.50 Pfand | 3,99 € · App 0,30 | 0,5 l | 1,33/l
-Pesto Rosso (Barilla) | je 200-g-Glas oder Pasta Sauce Basilico je 400-g-Glas | 1,59 € | 200 g | 7,95/kg
-Petit Biscuit (Rewe Feine Welt) | versch. Sorten, je 105-g-Pckg. | 1,99 € | 105 g | 18,95/kg
-Pili Pili - Das verrückte Zahlenspiel | Details im Prospekt – Preis variiert je nach Größe und Variante | 12,99 € | 1 Stk | 12,99/Stk
-Pistazien Eiscreme (Rewe Feine Welt) | je 480-ml-Becher oder Eiscreme Schwarzer Sesam je 500-ml-Becher | 2,29 € | 480 ml | 4,77/l
-Pralinés Classic (Lindt) | je 200-g-Pckg. | 6,99 € | 200 g | 34,95/kg
-Premium Lager (Budweiser Budvar (CZ)) | je 6 x 0,33-l-Fl.- Sixpack zzgl. 0.48 Pfand | 4,49 € | 0,33 l | 2,27/l
-Premium-Eis (Mövenpick) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 850-ml-Pckg. | 1,69 € · App 0,10 | 850 ml | 1,99/l
-Premium-Steak-Schweinelende (Vinzenzmurr) | aus der Schweinelende, kontrollierte bayerische Aufzucht, extra zart gereift 100 g | 0,79 € | 100 g | 7,90/kg
-Premiumsteak (Vinzenzmurr) | aus der Schweinelende, aus kontrollierter bayerischer Aufzucht, extra zart gereift 100 g | 0,79 € | 100 g | 7,90/kg
-Primitivo Salento (Miluna) | IGT versch. Sorten, trocken, je 0,75-l-Fl. | 5,49 € | 0,75 l | 7,32/l
-Prinzessbohnen (Rewe Beste Wahl) | Ursprung: siehe Etikett, Kl. I, je 200-g-Pckg. | 1,99 € | 200 g | 9,95/kg
-Prosciutto di Parma (Citterio) | je 70-g-Pckg. | 2,69 € | 70 g | 38,43/kg
-Prosciutto-Crudo (Rewe Feine Welt) | je 100-g-Pckg. | 3,99 € | 100 g | 39,90/kg
-Protein Powder Vegan (KoRo) | versch. Sorten, je 300-g-Dose | 8,99 € | 300 g | 29,97/kg
-Proteinriegel Oreo (Grenade) | versch. Sorten, je 35-g-Riegel | 1,59 € | 35 g | 45,43/kg
-Pulpoarme | getaut, je 100 g | 4,89 € | 100 g | 48,90/kg
-Pustertaler | ital. Schnittkäse, 50% Fett i.Tr., je 100 g | 1,79 € | 100 g | 17,90/kg
-Puten Innenfilet (Rewe Regional) | ganz oder geschnitten, 400-g-Pckg. | 4,99 € | 400 g | 12,47/kg
-Puten-Innenfilet geschnitten (Rewe Regional) | oder ganz je 400-g-Pckg | 4,99 € | 400 g | 12,47/kg
-Pülleken Helles (Veltins) | je 24 x 0,33-l-Fl.-Kasten zzgl. 3.42 Pfand | 13,99 € | 0,33 l | 1,77/l
-Reine Buttermilch (Müller) | je 500-g-Fl. zzgl. 0.25 Pfand | 0,59 € | 500 g | 1,18/kg
-Riesengarnelen in Dillcreme | je 100 g | 2,89 € | 100 g | 28,90/kg
-Riesenorangen (Rewe Beste Wahl) | Sorte: siehe Etikett, Kl. I, je 2,5-kg-Netz | 3,99 € | 2,5 kg | 1,60/kg
-Rinder Beef Balls (Willms) | je 400-g-Pckg. | 4,99 € | 400 g | 12,47/kg
-Rinder Brust (Rewe Regional) | ohne Knochen, SB-verpackt, je 1 kg | 17,90 € | 1 kg | 17,90/kg
-Rinder Hackfleisch (Rewe Regional) | je 250-g-Pckg. | 3,49 € | 250 g | 13,96/kg
-Rinder-Roastbeef | am Stück oder in Scheiben, je 100 g | 2,99 € | 100 g | 29,90/kg
-Rinder-Roulade | Rinder-Braten oder Rinder-Gulasch aus der Keule, je 100 g | 1,79 € | 100 g | 17,90/kg
-Rinder-Rouladen | Rinder-Braten oder Rinder-Gulasch aus der Keule, je 100 g | 1,79 € | 100 g | 17,90/kg
-Ring-Salami (Aoste) | luftgetrocknet, je 250-g-Pckg. | 3,99 € | 250 g | 15,96/kg
-Risbellis Reis-Cracker (Reis-Fit) | versch. Sorten, je 40-g-Btl. | 0,99 € | 40 g | 24,75/kg
-Ristorante Pizza (Dr. Oetker) | Salame tiefgefroren, je 320-g-Pckg. oder Ristorante Pizza Spinaci tiefgefroren, je 390-g-Pckg. | 1,77 € | 320 g | 5,53/kg
-Ristorante Pizza Salame (Dr. Oetker) | tiefgefroren, je 320-g-Pckg. oder Ristorante Pizza Spinaci tiefgefroren, je 390-g-Pckg. | 1,77 € | 320 g | 5,53/kg
-Rollmops (Fischers Ecke) | oder Bismarckhering mit Zwiebeln, 250-g-Abtropfgew., je 500-g-Glas | 2,79 € | 250 g | 11,16/kg
-Rotbarsch-Filet | sehr zart, ideal zum Braten und Dünsten, aus MSC-zertifiziertem Fischfang, www.msc.org (MSC-C-52510 Zertifizierungsnumm… | 2,19 € | 100 g | 21,90/kg
-Rote Hexe (Bodensee Käse) | mind. 55% Fett i.Tr., je 100 g | 2,29 € | 100 g | 22,90/kg
-Rote Hexe Schnittkäse (Käserei Oberli) | Schweizer Schnittkäse, mind. 55% Fett i.Tr., je 100 g | 2,29 € | 100 g | 22,90/kg
-Rote Spitzpaprika Sweet Palermo (Rewe Beste Wahl) | Kl. I, je 200-g-Pckg. | 1,69 € | 200 g | 8,45/kg
-Rotkohl (Kühne) | 650-g-Abtropfgew., je 680-g-Glas | 1,22 € | 650 g | 1,88/kg
-Rumpsteak von der Färse (Rewe Feine Welt) | zart marmoriert, 21 Tage gereift, SB-verpackt, je 1 kg | 39,90 € | 1 kg | 39,90/kg
-Rügenwalder Teewurst (Rügenwalder Mühle) | oder Leberwurst versch. Sorten, je 125-g-Becher | 1,49 € | 125 g | 11,92/kg
-Sacherwürstel (Berger) | je 100 g | 1,29 € | 100 g | 12,90/kg
-Saft (Valensina) | versch. Sorten, je 1-l-Fl. zzgl. 0.25 Pfand | 1,49 € | 1 l | 1,49/l
-Sahnepudding (Landliebe) | Schokolade, je 150-g-Becher oder Vollmilchpudding Schokolade, je 225-g-Becher | 0,49 € | 150 g | 3,27/kg
-Sahnepudding Schokolade (Landliebe) | je 150-g-Becher oder Vollmilchpudding Schoko, je 225-g-Becher | 0,49 € | 150 g | 3,27/kg
-Saibling | ganz, ausgenommen, je 100 g | 1,79 € | 100 g | 17,90/kg
-Salami (Metzgerei Wilhelm Brandenburg) | je 100 g | 1,49 € | 100 g | 14,90/kg
-Salami (Wiltmann) | versch. Sorten, je 80-g-Pckg. | 1,29 € | 80 g | 16,13/kg
-Salami Sticks (Metzgerei Wilhelm Brandenburg) | Classic, je 100-g-Pckg. | 2,29 € | 100 g | 22,90/kg
-Salatmischung (Rewe Regional) | je 2 x 125-g-Schale, Einzelpreis 1.11 € 2 Schalen | 2,00 € | 125 g | 8,00/kg
-Samt Erdbeere (Schwartau) | Fruchtaufstrich Himbeere, je 270-g-Glas oder Himbeer Extra je 340-g-Glas | 1,99 € | 270 g | 7,37/kg
-Sauce (Heinz) | versch. Sorten, je 220-ml-Fl. | 1,49 € | 220 ml | 6,77/l
-Schiller  Strohschwein Frischwurst-Aufschnitt (Metzgerei Landbauern) | GQB versch. Sorten, je 100 g | 1,11 € | 100 g | 11,10/kg
-Schiller Strohschwein Gelbwurst (Metzgerei Landbauern) | GQB mit oder ohne Petersilie, je 100 g | 1,11 € | 100 g | 11,10/kg
-Schlemmergürkchen (Kühne) | mit Kräutern verfeinert, 300-g-Abtropfgew., je 530-g-Glas | 2,39 € | 300 g | 7,97/kg
-Schmetterlingsorchidee | in dekorativer Keramik, versch. Farben, je Topf | 9,99 € | 1 Stk | 9,99/Stk
-Schmetterlingsorchidee | Details im Prospekt | 9,99 € | 1 Stk | 9,99/Stk
-Schnittkäse (Stilfser) | ital. 50% Fett i.Tr., je 100 g | 1,79 € | 100 g | 17,90/kg
-Schnittkäse Raclette (Vinzenzmurr) | Schweizer Raclettekäse, vollmundig-aromatisch, min. 50% Fett i.Tr. 100 g | 1,79 € | 100 g | 17,90/kg
-Schoko-Himbeeren (Rewe Feine Welt) | oder Erdbeeren tiefgefroren, je 150-g-Becher | 2,99 € | 150 g | 19,93/kg
-Schokolade (Ritter Sport) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 100-g-Tafel | 0,99 € · App 0,10 | 100 g | 9,90/kg
-Schokolade (Ritter Sport) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 100-g-Tafel. | 0,99 € · App 0,10 | 100 g | 9,90/kg
-Schokoladentafel (Milka) | versch. Sorten, je 250-g-Tafel | 2,59 € | 250 g | 10,36/kg
-Schwarztee Earl Grey (Meßmer) | HINWEIS: MIT APP 0.10 € REWE BONUS je 43,75-g-Pckg. oder Kräutertee Pfefferminze je 56,25-g-Pckg. | 1,59 € · App 0,10 | 43,75 g | 36,14/kg
-Schweine-Bauch | am Stück oder in Scheiben, je 100 g | 0,88 € | 100 g | 8,80/kg
-Schweine-Bauch | am Stück oder in Scheiben, mit Knochen, je 100 g | 0,88 € | 100 g | 8,80/kg
-Schweine-Lachsbraten | ohne Knochen, je 100 g | 0,88 € | 100 g | 8,80/kg
-Schweineleber (Vinzenzmurr) | schlachtfrische Schweineleber 100 g | 0,37 € | 100 g | 3,70/kg
-Schweineschnitzel (Vinzenzmurr) | aus der Oberschale, aus kontrollier - ter bayerischer Aufzucht, extra zart gereift, natur oder paniert 100 g | 0,99 € | 100 g | 9,90/kg
-Schweineschnitzel (Vinzenzmurr) | bayer. Schweineschnitzel aus der Oberschale, extra zart gereift, natur oder paniert 100 g | 0,99 € | 100 g | 9,90/kg
-Schöller Multipackung Pirulo Watermelon (Nestlé) | je 365-ml-Pckg. oder Multipackung Pirulo Kaktus je 9 x 45-ml-Pckg. | 2,22 € | 365 ml | 6,08/l
-Senf (Develey) | mittelscharf, je 250-ml-Glas | 0,99 € | 250 ml | 3,96/l
-Sensations Ice Tea (Lipton) | versch. Sorten, je 1-l-Fl. zzgl. 0.25 Pfand oder Ice Tea versch. Sorten, je 1,25-l-Fl. zzgl. 0.25 Pfand | 1,29 € | 1 l | 1,29/l
-Sensations Ice Tea (Lipton) | versch. Sorten, je 1-l-Fl. zzgl. 0.25 Pfand oder Ice Tea versch. Sorten, je 1,25-l-Fl.zzgl. 0.25 Pfand | 1,29 € | 1 l | 1,29/l
-Sesam & Vollkorn (Wasa) | je 200-g-Pckg. oder Vollkorn Roggen je 260-g-Pckg. | 1,79 € | 200 g | 8,95/kg
-Shortbread Fingers (Rewe Feine Welt) | je 150-g-Pckg. | 1,99 € | 150 g | 13,27/kg
-Smoothies (True Fruits) | HINWEIS: MIT APP 0.20 € REWE BONUS versch. Sorten, je 250-ml-Fl. | 2,29 € · App 0,20 | 250 ml | 9,16/l
-Smoothies (True Fruits) | HINWEIS: MIT APP 0,20 € REWE BONUS versch. Sorten, je 250-ml-Fl. | 2,29 € · App 0,20 | 250 ml | 9,16/l
-Spanferkel Cevapcici Mariniert (Beck) | je 300-g-Pckg. | 2,99 € | 300 g | 9,97/kg
-Speisekartoffeln Die Feinen (Rewe Beste Wahl) | Sorte: siehe Etikett, Kocheigenschaft: festkochend, Kl. I, je 1-kg-Schale | 1,79 € | 1 kg | 1,79/kg
-Speisekartoffeln Die Feinen (Rewe Beste Wahl) | Sorte: siehe Etikett, Kocheigenschaft: festkochend, Qualität I, je 1-kg-Schale | 1,79 € | 1 kg | 1,79/kg
-Speisezwiebeln (ja!) | Gelbe Kl. II, je 2-kg-Netz | 1,99 € | 2 kg | 0,99/kg
-Steinofen Baguette (Ibis) | je 250-g-Btl. | 1,29 € | 250 g | 5,16/kg
-Streichfett (Sanella) | je 400-g-Becher | 1,39 € | 400 g | 3,47/kg
-Strohschwein Frischwurst Aufschnitt (Schiller) | GQB versch. Sorten, je 100 g | 1,11 € | 100 g | 11,10/kg
-Säfte (Valensina) | versch. Sorten, je 1-l-Fl. zzgl. 0.25 Pfand | 1,49 € | 1 l | 1,49/l
-Süß-Sauer Sauce (Ben's Original) | versch. Sorten, je 400-g-Glas | 1,49 € | 400 g | 3,72/kg
-Teewurst (Rügenwalder Mühle) | HINWEIS: MIT APP 0.10 € REWE BONUS oder Leberwurst versch. Sorten, je 125-g-Becher | 1,49 € · App 0,10 | 125 g | 11,92/kg
-Tellicherry Pfeffer (Rewe Feine Welt) | Nachfüllbeutel, je 43-g-Btl. | 1,99 € | 43 g | 46,28/kg
-Thunfisch (Deutsche See) | in nativem Olivenöl extra, 130-g-Abtropfgew., je 185-g-Dosen-Pckg. oder Thunfisch in Aufguss, 140-g-Abtropfgew., je 185… | 1,99 € | 130 g | 15,31/kg
-Thunfisch Salat Mexicana (Saupiquet) | je 160-g-Dose oder Thunfisch Naturale ohne Öl 140-g-Abtropfgew., je 185-g-Dose | 2,49 € | 160 g | 15,56/kg
-Thunfisch-Loins | festes dunkelrotes Fleisch, je 100 g | 3,39 € | 100 g | 33,90/kg
-Thunfisch-Salat (Saupiquet) | Mexicana je 160-g-Dose oder Thunfisch Naturale ohne Öl 140-g-Abtropfgew., je 185-g-Dose | 2,49 € | 160 g | 15,56/kg
-Total Joghurt (Fage) | 0% Fett, je 150-g-Becher | 0,99 € | 150 g | 6,60/kg
-Total Joghurt (Fage) | original griechischer Joghurt, 0,2% Fett, je 150-g-Becher | 0,99 € | 150 g | 6,60/kg
-Trüffelbutter (Rewe Feine Welt) | je 100-g-Glas-Pckg. | 3,19 € | 100 g | 31,90/kg
-Trüffelperle | Rahmkäse mit schwarzen Piemont-Trüffeln, 56% Fett i.Tr. 100 g | 3,39 € | 100 g | 33,90/kg
-Trüffelsalami | im Parmesanmantel, je 100 g | 2,79 € | 100 g | 27,90/kg
-Trüffelöl (Rewe Feine Welt) | je 100-ml-Fl. | 3,99 € | 100 ml | 39,90/l
-Tête de Moine | Schweizer Schnittkäse, mind. 51% Fett i.Tr., je 100 g | 2,49 € | 100 g | 24,90/kg
-Universal Megaperls (Persil) | je 16-WL-Btl. oder Colorwaschmittel Kraft Gel je 20-WL-Fl | 4,99 € | 16 × 1 Stk | 0,31/Stk
-Universal Megaperls (Persil) | je 16-WL-Btl. oder Colorwaschmittel Kraft Gel je 20-WL-Fl. | 4,99 € | 16 × 1 Stk | 0,31/Stk
-vegane Fleischalternative (Like Meat) | versch. Sorten, je 180-g-Pckg. | 2,49 € | 180 g | 13,83/kg
-Vegane Mühlen Salami (Rügenwalder Mühle) | oder Veganer Schinken Spicker Mortadella je 80-g-Pckg. | 1,11 € | 80 g | 13,88/kg
-Vegetarische Crispy Sticks (Valess) | je 160-g-Pckg. oder Gouda Schnitzel je 180-g-Pckg. | 2,49 € | 160 g | 15,56/kg
-Vital Säfte (Rotbäckchen) | versch. Sorten, je 0,7-l-Fl. | 3,29 € | 0,7 l | 4,70/l
-Vitello Tonnato (Vinzenzmurr) | zart gegartes Kalbfleisch in feiner Thunfisch-Kapern-Sauce, hausgemacht 100 g | 3,29 € | 100 g | 32,90/kg
+L’Ortolan Truffe (Fromagerie Milleret) | franz. Weichkäse, 55% Fett i.Tr., je 135-g-Pckg. | 4,44 € | 135 g | 32,89/kg
+Macadamia Nut Brittle (Häagen Dazs) | je 460-ml-Becher | 3,99 € | 460 ml | 8,67/l
+Mais-Hähnchenschenkel (Rewe Feine Welt) | Hkl. A, SB-verpackt, je 1 kg | 6,99 € | 1 kg | 6,99/kg
+Maishähnchen (Rewe Feine Welt) | Hkl. A, SB-verpackt, je 1 kg | 6,99 € | 1 kg | 6,99/kg
+Mascarpone (Galbani) | 80% Fett i.Tr., je 500-g-Becher | 4,49 € | 500 g | 8,98/kg
+Matjesfilet (Nordsee) | mit milder Rauchnote, je 200-g-Pckg oder Backfisch mit Remoulade, je 210-g-Pckg. | 2,49 € | 200 g | 12,45/kg
+Matjesfilets mit milder Rauchnote (Nordsee) | je 200-g-Pckg. oder Backfisch mit Remoulade, je 210-g-Pckg. | 2,49 € | 200 g | 12,45/kg
+Meeresfrüchte (Guylian) | versch. Sorten, je 250-g-Pckg. | 3,99 € | 250 g | 15,96/kg
+Mein Ofenkäse (Rougette) | fein-würzig Weichkäse, 60% Fett i.Tr., je 180-g-Pckg. | 2,22 € | 180 g | 12,33/kg
+Meine Lieblinge Wildlachs (Krone Fisch) | je 60-g-Pckg. oder Lachs je 100-g-Pckg. | 3,29 € | 60 g | 54,83/kg
+Meisterschinken | gegart, je 100 g | 1,49 € | 100 g | 14,90/kg
+Milch Reis (Müller) | versch. Sorten, je 200-g-Becher | 0,39 € | 200 g | 1,95/kg
+Milchschokolade (Marabou) | je 170-g-Tafel | 2,99 € | 170 g | 17,59/kg
+Mineralwasser (Volvic) | HINWEIS: MIT APP 0,20 € REWE BONUS Naturelle, je 6 x 1,5-l-Fl.-Pkg. zzgl. 1.50 Pfand. | 3,99 € · App 0,20 | 1,5 l | 0,44/l
+Mineralwasser (Gerolsteiner) | versch. Sorten, je 12 x 1-l-Fl.-Kasten zzgl. 3.30 Pfand | 7,99 € | 1 l | 0,67/l
+Mineralwasser (Franken Brunnen) | versch. Sorten, je 12 x 1-l-Fl.-Kasten zzgl. 3.30 Pfand | 4,99 € | 1 l | 0,42/l
+Mineralwasser (Vöslauer) | versch. Sorten, je 1,5-l-Fl. zzgl. 0.25 Pfand | 0,79 € | 1,5 l | 0,53/l
+Mineralwasser (Volvic) | HINWEIS: MIT APP 0,20 € REWE BONUS Naturelle, je 6 x 1,5-l-Fl.-Pckg. zzgl. 1.50 Pfand | 3,99 € · App 0,20 | 1,5 l | 0,44/l
+Mittelscharfer Delikatess Senf (Thomy) | je 200-ml-Tube | 0,99 € | 200 ml | 4,95/l
+Monte Maxi Schoko (Zott) | je 4 x 100-g-Becher | 1,49 € | 100 g | 3,72/kg
+Mooser Liesl (Arcobräu) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 15,99 € | 0,5 l | 1,60/l
+MultiCare Original Zahncreme (Sensodyne) | je 75-ml-Tuben-Pckg. | 3,99 € | 75 ml | 53,20/l
+Murroc French Racks (Vinzenzmurr) | regionales Schwein, Aufzucht im Freiluftstall mit Stroheinstreu, extra marmoriert 100 g | 1,29 € | 100 g | 12,90/kg
+Müllermilch (Müller) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 400-ml-Fl. zzgl. 0.25 Pfand | 0,79 € · App 0,10 | 400 ml | 1,98/l
+Müllermilch (Müller) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 400-ml-Fl. zzgl. 0.25 Pfand | 0,79 € · App 0,10 | 400 ml | 1,98/l
+Münchner Hell (Paulaner) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 13,99 € | 0,5 l | 1,40/l
+Münchner Hell (Spaten) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 14,99 € | 0,5 l | 1,50/l
+Münchner Weißwurst (Schelkopf) | GQB oder GQB Regensburger je 100 g | 1,19 € | 100 g | 11,90/kg
+Near Water mit Frucht (Hella) | versch. Sorten, je 1,5-l-Fl. zzgl. 0.25 Pfand oder Feelgood versch. Sorten, je 0,75-l-Fl. zzgl. 0.25 Pfand | 0,89 € | 1,5 l | 0,59/l
+Neuburger | österreichische Spezialität, je 100 g | 1,99 € | 100 g | 19,90/kg
+NicNac's Volles Rohr (Lorenz) | je 333-g-Dose | 3,99 € | 333 g | 11,98/kg
+Nocellara Oliven (Rewe Feine Welt) | Grüne Oliven mit Stein aus Sizilien, 135-g-Abtropfgew., je 290-g-Glas | 1,99 € | 135 g | 14,74/kg
+Norwegischer Räucherlachs | von Hand trockengesalzen traditionell über heimischen Hölzern kalt geräuchert, milder Geschmack und festes Fleisch 100 g | 4,99 € | 100 g | 49,90/kg
+Nürnberger Kloßteig (Henglein) | HINWEIS: MIT APP 0,10 € REWE BONUS 750-g-Pckg. | 1,99 € · App 0,10 | 750 g | 2,65/kg
+One Touch Canister-Set (Tupperware) | Details im Prospekt | 19,99 € | 2 × 1 Stk | 9,99/Stk
+Orangen (Rewe Beste Wahl) | Sorte: siehe Etikett, Kl. I, je 1,5-kg-Netz | 2,49 € | 1,5 kg | 1,66/kg
+Original (Lotus Biscoff) | je 200-g-Pckg. | 1,39 € | 200 g | 6,95/kg
+Original Ungarische Salami (Pick) | je 250-g-Pckg. | 4,49 € | 250 g | 17,96/kg
+Palmberger Wollwürstel | oder Schweinswürstel je 100 g | 0,99 € | 100 g | 9,90/kg
+Parmesan Dressing (Rewe Feine Welt) | je 200-ml-Fl. | 1,29 € | 200 ml | 6,45/l
+Partyspiele (Denkriesen) | Details im Prospekt – Preis variiert je nach Größe und Variante | 7,99 € | 1 Stk | 7,99/Stk
+Peitschen (Metzgerei Wilhelm Brandenburg) | versch. Sorten, je 100-g-Pckg. | 2,79 € | 100 g | 27,90/kg
+Pepsi Cola (Pepsi) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, koffeinhaltig, je 1,25-l-Fl. zzgl. 0.25 Pfand. | 0,69 € · App 0,10 | 1,25 l | 0,55/l
+Pepsi Cola (Pepsi) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, koffeinhaltig, je 1,25-l-Fl. zzgl. 0.25 Pfand | 0,69 € · App 0,10 | 1,25 l | 0,55/l
+Persiens Edelsteine (Rewe Feine Welt) | je 82-g-Glas | 3,99 € | 82 g | 48,66/kg
+Pflegedusche (Dove) | versch. Sorten, je 250-ml-Fl. | 1,99 € | 250 ml | 7,96/l
+Pilsener (Veltins) | versch. Sorten, teilw. koffeinhaltig, je 0,5-l-Dose zzgl. 0.25 Pfand | 0,79 € | 0,5 l | 1,58/l
+Pilsner (Radeberger Pilsner) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 € | 0,5 l | 1,05/l
+Pizza Margherita (Rewe Back-Station) | je St. | 0,79 € | 1 Stk | 0,79/Stk
+Polnische Gänsebrust (AMI) | Hkl. A, tiefgefroren, SB-verpackt, je 1 kg | 17,99 € | 1 kg | 17,99/kg
+Polpa (Mutti) | HINWEIS: MIT APP 0,10 € REWE BONUS feinstes Tomatenfruchtfleisch, je 400-g-Dose | 1,11 € · App 0,10 | 400 g | 2,77/kg
+Pom Bär (Funny Frisch) | Original, je 75-g-Btl. oder Frit-Sticks ungarisch, je 100-g-Btl. | 1,11 € | 75 g | 14,80/kg
+Pom-Bär Original (Funny Frisch) | je 75-g-Btl. oder Frit-Sticks ungarisch, je 100-g-Btl. | 1,11 € | 75 g | 14,80/kg
+Pommersche Gutsleberwurst (Rügenwalder Mühle) | versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
+Pommersche Leberwurst (Rügenwalder Mühle) | versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
+Pralinés (Milka) | HINWEIS: MIT APP 0,10 € REWE BONUS Dessert au chocolat, je 110-g-Pckg. | 1,79 € · App 0,10 | 110 g | 16,27/kg
+Premium Hirschsteak (Vinzenzmurr) | aus der Keule, mager, zugeschnitten 100 g | 3,59 € | 100 g | 35,90/kg
+Premium-Kalbsfilet (Vinzenzmurr) | extra zart gereift 100 g | 6,49 € | 100 g | 64,90/kg
+Proschmelz (Sensodyne) | je 75-ml-Tuben-Pck | 4,79 € | 75 ml | 6,39/l
+Proschmelz (Sensodyne) | je 75-ml-Tuben-Pckg. | 4,79 € | 75 ml | 63,87/l
+Protein käse (Bergader) | je 125-g-Pckg. oder der Kleine Runde je 150-g-Pckg. | 1,59 € | 125 g | 12,72/kg
+Puten-Schnitzel | natur, mariniert oder paniert, je 100 g | 1,49 € | 100 g | 14,90/kg
+Putenbrustfilet XXL (Heidemark) | SB-verpackt, je 1 kg | 8,99 € | 1 kg | 8,99/kg
+Putenschnitzel (Vinzenzmurr) | zart und saftig, natur, paniert oder Geschnetzeltes 100 g | 1,69 € | 100 g | 16,90/kg
+Quiche & Tarteteig (Tante Fanny) | je 300-g-Pckg. | 1,49 € | 300 g | 4,97/kg
+Raclette | CH Schweizer Raclettekäse, vollmundig-würzig, min. 45% Fett i.Tr. 100 g | 1,79 € | 100 g | 17,90/kg
+Raclette Classic (Rougette) | Scheiben je 200-g-Pckg. | 2,49 € | 200 g | 12,45/kg
+Raclette Käse | franz. Schnittkäse, mind. 48% Fett i.Tr., je 100 g | 1,19 € | 100 g | 11,90/kg
+Raclette Scheiben (Emmi) | Classic Schweizer Schnittkäse, 47% Fett i. Tr., je 200-g-Pckg. | 2,49 € | 200 g | 12,45/kg
+Raclette Schnittkäse (Hof-Milch) | mind. 50% Fett i.Tr., je 100 g | 1,39 € | 100 g | 13,90/kg
+Ragout Fin (Dörffler) | je 400-g-Glas | 2,99 € | 400 g | 7,48/kg
+Reines Kokosfett (Palmin) | je 250-g-Pckg. | 1,79 € | 250 g | 7,16/kg
+Reisspezialitäten (Oryza) | versch. Sorten, je 500-g-Btl. | 1,79 € | 500 g | 3,58/kg
+Riegel (Snickers) | HINWEIS: MIT APP 0,20 € REWE BONUS Mars oder Twix je 5 x 50-g-Riegel-Pckg. | 1,99 € · App 0,20 | 50 g | 7,96/kg
+Riesengarnelen | ohne Kopf, mit Schale, getaut, je 100 g | 2,69 € | 100 g | 26,90/kg
+Riesengarnelen | ASC-zertifiziert gezüchtete Fische und Meeresfrüchte, je 100 g | 2,99 € | 100 g | 29,90/kg
+Rinder-Filet | gefroren/getaut, je 100 g | 4,99 € | 100 g | 49,90/kg
+Rinder-Raclettefleisch | je 100 g | 2,49 € | 100 g | 24,90/kg
+Rinder-Rouladen (Metzgerei Black Premium) | aus der Oberschale, je 100 g | 1,99 € | 100 g | 19,90/kg
+Rinderschlegelgulasch (Vinzenzmurr) | besonders saftig 100 g | 2,09 € | 100 g | 20,90/kg
+Ritterstern | versch. Farben, im stilvollen Terracottatopf, je Topf | 2,99 € | 1 Stk | 2,99/Stk
+Rosen mit Dekogrün | versch. Farben und Zusammenstellungen, mit Schnittblumennahrung, je Bund | 5,00 € | 1 Stk | 5,00/Stk
+Rote Grütze (Zum Dorfkrug) | oder Kirschgrütze je 375-g-Glas | 1,99 € | 375 g | 5,31/kg
+Rote Grütze Vegan (Zum Dorfkrug) | oder Kirschgrütze je 375-g-Glas | 1,99 € | 375 g | 5,31/kg
+Rotkohl | geschnitten, je 300-g-Btl. | 0,99 € | 300 g | 3,30/kg
+Rotkohl (Rewe Regional) | Kl. I, je 1 kg | 0,77 € | 1 kg | 0,77/kg
+Rügenwalder Teewurst (Timmendorfer Wurst) | versch. Sorten, je 100 g | 1,49 € | 100 g | 14,90/kg
+Saft Blue Break (Innocent) | je 750-ml-Fl. zzgl. 0.25 Pfand oder Direktsaft Orange, je 900-ml-Fl. zzgl. 0.25 Pfand | 2,69 € | 750 ml | 3,59/l
+Salat Krönung (Knorr) | versch. Sorten, ausreichend für 5 x 90 ml, je 5er-Pckg. | 0,79 € | 90 ml | 1,76/l
+Salatsauce (Zum Dorfkrug) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 250-ml-Fl. | 1,59 € · App 0,10 | 250 ml | 6,36/l
+Salatschale Winter-Mix (Rewe to go) | je 500-g-Schale | 2,99 € | 500 g | 5,98/kg
+Salatschüssel (Butcher’s Barbecue) | ca. 4 l, je St. | 4,99 € | 4 l | 4,99/Stk
+Scheiben mit Skyr (Géramont) | je 150-g-Pckg. oder Weichkäse je 200-g-Pckg. | 2,29 € | 150 g | 15,27/kg
+Schinken (Abraham) | versch. Sorten, je 80-g-Pckg. | 1,39 € | 80 g | 17,38/kg
+Schoko-Trauben (Rewe to go) | versch. Sorten, je 90-g-Schale | 2,99 € | 90 g | 33,22/kg
+Schokolade (Alpia) | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Sorten, je 100-g-Tafel | 0,99 € · App 0,10 | 100 g | 9,90/kg
+Schokolade Nussklasse (Ritter Sport) | HINWEIS: MIT APP 0,10 € REWE BONUS Versch. Sorten, je 100-g-Tafel. | 1,69 € · App 0,10 | 100 g | 16,90/kg
+Schokolade Nussklasse (Ritter Sport) | HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 100-g-Tafel | 1,69 € · App 0,10 | 100 g | 16,90/kg
+Schokoriegel (Twix) | HINWEIS: MIT APP 0,20 € REWE BONUS oder Mars Snickers je 5 x 50-g-Riegel-Pckg. | 1,99 € · App 0,20 | 50 g | 7,96/kg
+Schweine-Filet | gefroren/aufgetaut, je 100 g | 0,88 € | 100 g | 8,80/kg
+Schweine-Nacken | ohne Knochen, am Stück oder in Scheiben, je 100 g | 0,88 € | 100 g | 8,80/kg
+Schweinefilet (Meat Classics) | schonend gegart, in versch. Stücken, je 700-g-Pckg. | 8,99 € | 700 g | 12,84/kg
+Schweineleber (Vinzenzmurr) | schlachtfrische 100 g | 0,37 € | 100 g | 3,70/kg
+Seelachsfilets | ideal zum Braten, je 100 g | 1,89 € | 100 g | 18,90/kg
+Serrano Schinken (Campofrio) | HINWEIS: MIT APP 15% REWE BONUS je 100 g | 2,29 € | 100 g | 22,90/kg
+Servierschüssel-Set (Tupperware) | Details im Prospekt | 14,99 € | 3 × 1 Stk | 5,00/Stk
+Smarties & Joghurt (Nestlé) | versch. Sorten, je 120-g-Becher | 0,69 € | 120 g | 5,75/kg
+So Good - so Veggie (Andros) | aus Kokosmilch, je 350-g-Becher | 1,49 € | 350 g | 4,26/kg
+Soba Cup Noddles Classic (Nissin) | je 90-g-Becher | 1,29 € | 90 g | 14,33/kg
+Sonntagsknödel (Burgis) | je 500-g-Pckg. | 1,79 € | 500 g | 3,58/kg
+Sonntagsknödel Vegan (Burgis) | je 500-g-Pckg. | 1,79 € | 500 g | 3,58/kg
+Soße (Knorr) | versch. Sorten, ausreichend für 3 x 250 ml, je Pckg. | 0,89 € | 250 ml | 1,19/l
+Soßenbinder (Mondamin) | versch. Sorten, je 250-g-Pckg. | 1,29 € | 250 g | 5,16/kg
+Soßenbinder (Mondamin) | versch. Sorten, je 250-g-Pckg. | 1,29 € | 250 g | 5,16/l
+Spanferkel-Keule gebraten (Beck) | gewürzt und gebraten, mit Soße, SB-verpackt, je 1 kg | 11,99 € | 1 kg | 11,99/kg
+Spezi (Paulaner) | Spezi Zero, Cola oder Limo versch. Sorten, teilw. koffeinhaltig, je 0,33-l-Dose zzgl. 0.25 Pfand | 0,59 € | 0,33 l | 1,79/l
+Sriracha Sauce Mayoo (Flying Goose Brand) | je 200-ml-Fl. | 1,79 € | 200 ml | 8,95/l
+Steinofen-Pizza Salami (Original Wagner) | tiefgefroren, je 320-g-Pckg. oder Flammkuchen Elsässer Art tiefgefroren, je 300-g-Pckg. | 1,49 € | 320 g | 4,66/kg
+Strauß Merry Moments | versch. Farben, mit Schnittblumennahrung, je Strauß | 15,00 € | 1 Stk | 15,00/Stk
+Stremellachs | versch. Sorten, je 100 g | 3,69 € | 100 g | 36,90/kg
+Strohschwein Krustenbraten | aus der Schulter, ohne Knochen, je 100 g | 0,69 € | 100 g | 6,90/kg
+Suppenliebe (Knorr) | versch. Sorten, ausreichend für 750 ml, je Btl. | 0,69 € | 750 ml | 0,92/l
+Süße Speisezwiebeln (Rewe Feine Welt) | Kl. I, je 1 kg | 2,49 € | 1 kg | 2,49/kg
+Süßkartoffeln | Kl. I, je 1 kg | 2,49 € | 1 kg | 2,49/kg
+Tafelbirnen Abate Fetel (Rewe Beste Wahl) | Kl. I, je 1 kg | 2,99 € | 1 kg | 2,99/kg
+Taft Schaumfestiger (Schwarzkopf) | Volumen, je 150-ml-Dose oder Haarspray Power, je 250-ml-Dose | 2,99 € | 150 ml | 19,93/l
+Taft Schaumfestiger Volumen (Schwarzkopf) | je 150-ml-Dose oder Haarspray Power, je 250-ml-Dose | 2,99 € | 150 ml | 19,93/l
+Tempranillo (Campo Viejo) | DOCa je 0,75-l-Fl. | 4,99 € | 0,75 l | 6,65/l
+Thunfisch-Filets (Saupiquet) | in Olivenöl, mit Zitrone und schwarzem Pfeffer, je 120-g-Dosen-Pckg. oder Thunfischfilets in Olivenöl, 104-g-Abtropfgew… | 2,49 € | 120 g | 20,75/kg
+Thunfisch-Filets in Olivenöl (Saupiquet) | 104-g-Abtropfgew., je 160-g-Dosen-Pckg. oder Thunfischfilets in Olivenöl, mit Zitrone und schwarzem Pfeffer, je 120-g-D… | 2,49 € | 104 g | 23,94/kg
+Tomato-Ketchup (Heinz) | HINWEIS: MIT APP 0.10 € REWE BONUS oder Mayonnaise je 400-ml-Fl. | 1,79 € · App 0,10 | 400 ml | 4,47/l
+Tomato-Ketchup (Heinz) | HINWEIS: MIT APP 0,10 € REWE BONUS oder Mayonnaise je 400-ml-Fl. | 1,79 € · App 0,10 | 400 ml | 4,47/l
+Topfrose | versch. Farben, je Topf | 1,79 € | 1 Stk | 1,79/Stk
+Total Care Mundspülung (Listerine) | versch. Sorten, je 500-ml-Fl. | 3,99 € | 500 ml | 7,98/l
+Touch of Fruit (Volvic) | oder Tee versch. Sorten, je 1,5-l-Fl. zzgl. 0.25 Pfand | 0,99 € | 1,5 l | 0,66/l
+Trinkgenuss (Granini) | HINWEIS: MIT APP 0,20 € REWE BONUS versch. Sorten, je 1-l-Fl. zzgl. 0.25 Pfand. | 1,59 € · App 0,20 | 1 l | 1,59/l
+Trüffel (Rewe Feine Welt) | je 25-g-Glas | 3,49 € | 25 g | 139,60/kg
+Trüffel Carpaccio (Rewe Feine Welt) | je 40-g-Glas | 3,99 € | 40 g | 99,75/kg
+Trüffel-Carpaccio (Rewe Feine Welt) | je 40-g-Glas | 3,99 € | 40 g | 99,75/kg
+Trüffelperle (Käserei Butschwil) | Rahmkäse mit schwarzen Piemont-Trüffeln, 56% Fett i.Tr. 100 g | 3,39 € | 100 g | 33,90/kg
+Unsere Goldstücke 6 Dinkelbrötchen (Coppenrath & Wiese) | HINWEIS: MIT APP 0,20 € REWE BONUS tiefgefroren, je 420-g-Btl. oder Unsere Goldstücke 7 Roggenbrötchen tiefgefroren, je… | 1,99 € · App 0,20 | 420 g | 4,74/kg
+Unsere Goldstücke Dinkelbrötchen (Coppenrath & Wiese) | HINWEIS: MIT APP 0,20 € REWE BONUS 6 Dinkelbrötchen tiefgefroren, je 420-g-Btl. oder Unsere Goldstücke 7 Roggenbrötchen… | 1,99 € · App 0,20 | 420 g | 4,74/kg
+Urtyp roher Lendenschinken (Vinzenzmurr) | extra zart, roh geräuchert, DLG-Gold-prämiert 100 g | 2,39 € | 100 g | 23,90/kg
+Veganer Aufschnitt (Lekka) | versch. Sorten, je 70-g-Pckg. | 1,19 € | 70 g | 17,00/kg
+Veganer Aufschnitt (Lekka) | versch. Sorten, je 70-g-Pckg | 1,19 € | 70 g | 17,00/kg
+Veganer Hirtengenuss (Simply V) | oder Vegane Scheiben Raclette je 150-g-Pckg. | 1,99 € | 150 g | 13,27/kg
+Vin de France (Grand Sud) | versch. Sorten, trocken, je 1-l-Fl. | 2,99 € | 1 l | 2,99/l
+Vino Frizzante (La Gioiosa) | je 0,75-l-Fl. | 2,99 € | 0,75 l | 3,99/l
+Vitello Tonnato | zart gegartes Kalbfleisch in feiner Thunfisch-Kapern-Sauce, hausgemacht 100 g | 3,29 € | 100 g | 32,90/kg
 Vorarlberger Bergkäse | g.U. intensiv-kraftvoller Hartkäse aus bester Heu-Rohmilch, min. 16 Monate Reifezeit, min. 45% Fett i.Tr. 100 g | 2,59 € | 100 g | 25,90/kg
-Weichkäse (Le Grand Rustique) | franz. 46% Fett i.Tr., je 100 g | 1,99 € | 100 g | 19,90/kg
-Weichspüler (Vernel) | Aromatherapie, versch. Sorten, je 1,01-l-Fl. oder Weichspüler Frischer Morgen, je 1,1-l-Fl. | 2,29 € | 1,01 l | 2,27/l
-Weichspüler (Vernel) | Aromatherapie, je 1,01-l-Fl. | 2,29 € | 1,01 l | 2,27/l
-Weichspüler (Softlan) | Ultra versch. Sorten, je 1-l-Fl. | 1,29 € | 1 l | 1,29/l
-Weihnachtskaktus (Rewe Beste Wahl) | Details im Prospekt | 2,29 € | 1 Stk | 2,29/Stk
-Weihnachtskaktus (Rewe Beste Wahl) | versch. Farben, für die Innendekoration, je Topf | 2,29 € | 1 Stk | 2,29/Stk
-Weißkohl | geschnitten je 300-g-Btl. | 0,99 € | 300 g | 3,30/kg
-Weisskohl geschnitten | je 300-g-Btl. | 0,99 € | 300 g | 3,30/kg
+Vorgebackener Pinsa Teig (Pinsami) | je 230-g-Pckg. | 2,99 € | 230 g | 13,00/kg
+Walnusskerne (Farmer's Snack) | je 120-g-Btl. oder Cashewkerne je 175-g-Btl. | 2,99 € | 120 g | 24,92/kg
+Wassersprudler Crystal 3.0 (Sodastream) | Details im Prospekt | 79,00 € | 1 Stk | 79,00/Stk
+Weichkäse (Saint Agur) | oder Etorki frz. Weich- oder Schnittkäse, versch. Sorten, je 100 g | 1,99 € | 100 g | 19,90/kg
+Weichkäse (RocheBaron) | oder Peyrigoux frz. Weichkäse, versch. Sorten, je 100 g | 2,69 € | 100 g | 26,90/kg
+Weichkäse (Saint Andre) | frz. Weichkäse, mind. 75% Fett i.Tr., je 100 g | 1,79 € | 100 g | 17,90/kg
+Westfälischer Pumpernickel (Mestemacher) | je 500-g-Pckg. | 1,49 € | 500 g | 2,98/kg
 Wiener Würstchen (Metzgerei Wilhelm Brandenburg) | heiß und kalt zu genießen, je 100 g | 0,77 € | 100 g | 7,70/kg
-Wild-Preiselbeeren (Odenwald) | je 390-g-Glas | 2,99 € | 390 g | 7,67/kg
-Wildpreiselbeeren (Rewe Feine Welt) | mit Bourbon Vanille je 220-g-Glas | 1,59 € | 220 g | 7,23/kg
-XXL-Bacon (Tulip) | je 3 x 125-g-Pckg. | 4,44 € | 125 g | 11,84/kg
-Zahncreme (Oral-B) | Expert, professioneller Schutz oder Frischer Atem, je 75-ml-Tuben-Pckg. | 3,59 € | 75 ml | 47,87/l
-Zarte Filets vom Hering (Appel) | versch. Sorten, je 200-g-Dose | 1,11 € | 200 g | 5,55/kg
-Ziegenfrischkäse (Chavroux) | 45% Fett i.Tr., je 150-g-Pckg, oder Saint Albray frz. Weichkäse, je 180-g-Pckg. | 2,22 € | 150 g | 14,80/kg
-Ziegenrolle (Der grüne Altenburger) | Natur je 150-g-Pckg. | 2,39 € | 150 g | 15,93/kg
-Zimtschnecken (Rewe Beste Wahl) | mit Apfel-Zimt-Füllung, je 600-g-Pckg. | 2,49 € | 600 g | 4,15/kg
-Zimtschnecken (Rewe Beste Wahl) | mit Apfel-ZimtFüllung im Glas, je 600-g-Pckg. | 2,49 € | 600 g | 4,15/kg
-Zitronen | Sorte: siehe Etikett, Kl. I, je 500-g-Netz | 1,00 € | 500 g | 2,00/kg
-Zitronen | Sorte: siehe Etikett, Kl. I, je 500-g-Netz | 0,99 € | 500 g | 1,98/kg
+Wildkräuter-Salat (Rewe Regional) | je 125-g-Schale | 1,29 € | 125 g | 10,32/kg
+Winter Swirls (Kuchenmeister) | versch. Sorten, je 256-g-Pckg. | 1,59 € | 256 g | 6,21/kg
+Wollwürste (Metzgerei Palmberger) | oder Schweinswürstel je 100 g | 0,99 € | 100 g | 9,90/kg
+Zahncreme Original XXL (Odol-Med 3) | je 125-ml-Tube | 1,39 € | 125 ml | 11,12/l
+Zitrone Pur (Hitchcock) | oder Limette pur 100% direkt gepresst, je 0,2-l-Fl. | 1,29 € | 0,2 l | 6,45/l
+Zum Streichen Backen & Kochen (Rama) | je 400-g-Becher | 1,29 € | 400 g | 3,23/kg
+
+## REWE · 22.12.–22.12.
+Hähnchenbrustfilet (Vinzenzmurr) | zart und saftig, natur 100 g | 1,29 € | 100 g | 12,90/kg
+
+## REWE · 22.12.–24.12.
+Barbarie Entenbrust-Filet (Le Gaulois) | SB-verpackt, je 1 kg | 22,90 € | 1 kg | 22,90/kg
+Frische Junge bayerische Ente | Hkl. A, grillfertig, mit Innereien, SB-verpackt, je 1 kg | 6,99 € | 1 kg | 6,99/kg
+
+## REWE · 23.12.–23.12.
+Premiumsteak (Vinzenzmurr) | aus der Schweinelende, aus kontrollierter bayerischer Aufzucht, extra zart gereift 100 g | 0,79 € | 100 g | 7,90/kg

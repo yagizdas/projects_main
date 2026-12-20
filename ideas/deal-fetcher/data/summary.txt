@@ -1,10 +1,10 @@
-Generated: 2026-12-13
+Generated: 2026-12-20
 Postcode: 80804
-PENNY: 265
-REWE: 347
-EDEKA: 18
-Lidl: 351
-ALDI SÜD: 206
-Offers with normal price: 57/1187
-File size: 117722 bytes
+PENNY: 235
+REWE: 353
+EDEKA: 21
+Lidl: 304
+ALDI SÜD: 164
+Offers with normal price: 57/1077
+File size: 110965 bytes
 Errors: none
